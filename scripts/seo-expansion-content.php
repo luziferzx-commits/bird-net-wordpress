@@ -492,6 +492,230 @@ $seo_expansion_pages = array(
 </div>
 <!-- /wp:html -->',
     ),
+
+    // 8. Price Table & Interactive Calculator Page
+    'bird-net-price' => array(
+        'title' => 'ราคาติดตั้งตาข่ายกันนก หนามกันนก 2026',
+        'seo'   => array(
+            'title' => 'ราคาติดตั้งตาข่ายกันนก หนามกันนก 2026 เริ่ม 350.- + คำนวณราคา | Birds Go Away',
+            'desc'  => 'เช็กราคาติดตาข่ายกันนก HDPE คอนโด บ้าน โรงงาน หนามกันนกสแตนเลส SUS304 เจลไล่นก กันนกโซลาร์เซลล์ เริ่มต้น 350 บาท/ตร.ม. พร้อมเครื่องคำนวณราคาเบื้องต้น ประเมินฟรี โทร 062-996-4994',
+            'focus' => 'ตาข่ายกันนก ราคาเท่าไหร่',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตารางราคาติดตั้งตาข่ายกันนก หนามกันนก 2026 — เริ่มต้น 350 บาท/ตร.ม.</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">เช็กราคากลางติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกโซลาร์เซลล์ พร้อมเครื่องคำนวณงบประมาณเบื้องต้นฟรี ไม่มีค่าใช้จ่ายแอบแฝง โดยช่างติดตาข่ายกันนกมืออาชีพและวิศวกร กว. รับประกันงานติดตั้ง 3 ปี</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+
+<div class="birdnet-calc-box" id="birdnet-calc-form">
+<h2 style="color:#1B4D5C;margin:0 0 0.75rem;font-size:1.25rem;">🧮 เครื่องคำนวณราคาติดตั้งตาข่ายกันนกเบื้องต้น</h2>
+<p style="font-size:0.88rem;color:#555;margin:0 0 1rem;">กรอกขนาดความกว้างและสูงของระเบียง/พื้นที่โดยประมาณ เพื่อดูงบประมาณเบื้องต้นทันที</p>
+<div class="birdnet-calc-grid">
+<div>
+<label for="bn-service">เลือกประเภทบริการ</label>
+<select id="bn-service">
+<option value="hdpe">ตาข่ายกันนก HDPE 2500D (คิดตาม ตร.ม.)</option>
+<option value="spikes">หนามกันนก สแตนเลส SUS304 (คิดตามความยาว/เมตร)</option>
+<option value="solar">ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ (คิดตามรอบแผง/เมตร)</option>
+<option value="gel">เจลไล่นกพิราบ Non-toxic (คิดตามความยาว/เมตร)</option>
+</select>
+</div>
+<div>
+<label for="bn-width">ความกว้าง / ความยาว (เมตร)</label>
+<input type="number" id="bn-width" value="4" min="1" max="500" step="0.5">
+</div>
+<div>
+<label for="bn-height">ความสูง / ความลึก (เมตร)</label>
+<input type="number" id="bn-height" value="2.5" min="0.5" max="100" step="0.5">
+</div>
+</div>
+<div class="birdnet-calc-result" id="bn-calc-result">กรุณาระบุขนาดพื้นที่เพื่อคำนวณราคาเบื้องต้น</div>
+<div style="margin-top:1rem;text-align:center;">
+<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#06C755;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 ส่งรูปหน้างานทาง LINE เพื่อรับราคาสุทธิฟรี</a>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">ตารางเปรียบเทียบราคาบริการป้องกันนกแต่ละประเภท</h2>
+<div style="overflow-x:auto;margin:1rem 0;">
+<table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:12px;text-align:left;border:1px solid #cbd5e1;">ประเภทบริการ</th>
+<th style="padding:12px;text-align:left;border:1px solid #cbd5e1;">ราคาเริ่มต้น</th>
+<th style="padding:12px;text-align:left;border:1px solid #cbd5e1;">อายุการใช้งาน</th>
+<th style="padding:12px;text-align:left;border:1px solid #cbd5e1;">เหมาะกับพื้นที่</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:12px;border:1px solid #cbd5e1;"><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D</strong></a></td>
+<td style="padding:12px;border:1px solid #cbd5e1;">เริ่มต้น 350 บาท / ตร.ม.</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">6-7 ปี (UV-Stabilized)</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">ระเบียงคอนโด บ้าน โรงงาน โกดัง</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:12px;border:1px solid #cbd5e1;"><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a></td>
+<td style="padding:12px;border:1px solid #cbd5e1;">เริ่มต้น 350 บาท / เมตร</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">10+ ปี ไม่เป็นสนิม</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">ขอบหน้าต่าง ราวกันตก คอมแอร์ ชายคา</td>
+</tr>
+<tr>
+<td style="padding:12px;border:1px solid #cbd5e1;"><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a></td>
+<td style="padding:12px;border:1px solid #cbd5e1;">เริ่มต้น 380 บาท / เมตรรอบแผง</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">5-8 ปี (ไม่เจาะแผง)</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">หลังคาบ้าน โซลาร์รูฟท็อปโรงงาน</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:12px;border:1px solid #cbd5e1;"><a href="/service-gel/"><strong>เจลไล่นกพิราบ Non-toxic</strong></a></td>
+<td style="padding:12px;border:1px solid #cbd5e1;">ประเมินตามแนวพื้นที่</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">1-2 ปี (ใส มองไม่เห็น)</td>
+<td style="padding:12px;border:1px solid #cbd5e1;">โรงแรม รีสอร์ท อาคารหรู โชว์รูม</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">ปัจจัยที่มีผลต่อราคาติดตั้งจริง</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>ขนาดพื้นที่รวม (ตร.ม. / เมตร):</strong> พื้นที่ขนาดใหญ่ เช่น โกดังหรือโรงงาน จะได้ราคาต่อตารางเมตรที่ประหยัดลง</li>
+<li><strong>ความสูงและการเข้าถึงหน้างาน:</strong> งานที่สามารถติดตั้งจากระเบียงหรือบันไดได้จะประหยัดกว่างานที่ต้องใช้นั่งร้าน รถกระเช้า หรือทีมโรยตัวที่สูง</li>
+<li><strong>สภาพโครงสร้างและสิ่งกีดขวาง:</strong> เช่น แนวท่อ แผงโซลาร์ คอมเพรสเซอร์แอร์ หรือโครงเหล็กหลังคา</li>
+</ul>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อยเกี่ยวกับราคาตาข่ายกันนก</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ราคาที่เสนอรวมค่าแรงติดตั้งและอุปกรณ์ทั้งหมดแล้วหรือยัง?</summary>
+<p style="margin:8px 0 0;color:#555;">รวมครบทั้งหมดแล้วครับ ทั้งวัสดุตาข่าย HDPE 2500D สลิงสแตนเลส พุกยึด ค่าแรงทีมช่าง และรับประกันงานติดตั้ง 3 ปี ไม่มีบวกเพิ่มหน้างาน</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">มีบริการสำรวจหน้างานและประเมินราคาฟรีไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ฟรีครับ สามารถส่งรูปถ่ายและขนาดคร่าวๆ มาทาง LINE: phanupong_oil เพื่อทราบราคาเบื้องต้นได้ทันที หรือนัดทีมวิศวกรเข้าสำรวจหน้างานจริงได้โดยไม่มีค่าใช้จ่าย</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาสุทธิ — ตอบไวใน 15 นาที!</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">รองรับทั้งลูกค้าบ้าน คอนโด และนิติบุคคล/โรงงาน (ออกใบกำกับภาษีได้)</p>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 กรอกแบบฟอร์มขอใบเสนอราคา</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 9. Building-Type Landing Page: House, Townhome, Roof & Garage
+    'pigeon-control-home' => array(
+        'title' => 'ตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม โรงจอดรถ',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม หลังคา โรงจอดรถ รับประกัน 3 ปี | Birds Go Away',
+            'desc'  => 'บริการติดตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม ใต้หลังคา โรงจอดรถ ระเบียง และคอมเพรสเซอร์แอร์ แก้ปัญหานกพิราบขี้ใส่รถและทำรังใต้ฝ้าถาวร ปลอดภัยต่อคนและสัตว์เลี้ยง เริ่ม 350.-',
+            'focus' => 'ตาข่ายกันนก บ้าน',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม — กันนกใต้หลังคา โรงจอดรถ &amp; คอมแอร์</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">หมดปัญหานกพิราบขี้ใส่รถยนต์ในโรงจอดรถ มุดทำรังใต้หลังคา-ฝ้าชายคา และเกาะหลังคอมเพรสเซอร์แอร์ ด้วยบริการติดตั้งตาข่ายกันนก HDPE และหนามสแตนเลส SUS304 แบบสันติวิธี ปลอดภัยต่อคนและสัตว์เลี้ยงในบ้าน รับประกัน 3 ปี</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">จุดสำคัญรอบบ้านที่นกพิราบชอบมาทำรังและเราช่วยแก้ได้ถาวร</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:1.5rem 0;">
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🚗 โครงหลังคาโรงจอดรถ</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ขึงตาข่าย HDPE แนบใต้โครงหลังคาโรงรถ ป้องกันมูลนกที่มีฤทธิ์กรดกัดสีรถ 100% ลมยังพัดผ่านสบาย</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏠 ใต้ชายคา ฝ้า และจั่วหลังคา</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ปิดช่องโหว่กันนกมุดเข้าไปทำรังเหนือฝ้าเพดาน ลดปัญหาไรนกพิราบและกลิ่นเหม็นเข้าตัวบ้าน</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">❄️ คอมแอร์ &amp; แผงโซลาร์หลังคา</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ติดหนาม SUS304 บนคอมแอร์ และ <a href="/service-solar/">ตาข่ายกันนกโซลาร์เซลล์</a> แบบไม่เจาะแผง</p>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ติดตาข่ายกันนกบ้านและทาวน์โฮม</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตั้งตาข่ายกันนกที่โรงจอดรถหรือบ้านเดี่ยว ใช้เวลากี่ชั่วโมง?</summary>
+<p style="margin:8px 0 0;color:#555;">งานบ้านเดี่ยวหรือทาวน์โฮมทั่วไปใช้เวลาเพียงครึ่งวันถึง 1 วัน (3-6 ชั่วโมง) เก็บงานเรียบร้อยไม่เลอะเทอะครับ</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ถ้าที่บ้านเลี้ยงสุนัขหรือแมว การติดตาข่ายกันนกหรือเจลไล่นกปลอดภัยไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ปลอดภัย 100% ครับ เราไม่ใช้ยาเบื่อหรือสารเคมีอันตราย ทุกวิธีเป็นระบบป้องกันทางกายภาพและสูตร Non-toxic ปลอดภัยทั้งเด็ก ผู้สูงอายุ สัตว์เลี้ยง และนกครับ</p>
+</details>
+
+<p style="margin-top:1.5rem;color:#555;">อ่านเพิ่มเติม: <a href="/stop-birds-nesting-roof-aircon/">นกทำรังใต้หลังคาและคอมแอร์ แก้อย่างไร?</a> | <a href="/bird-net-price/">เช็กราคา &amp; คำนวณราคาเบื้องต้น</a></p>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ส่งรูปจุดที่นกมาเกาะในบ้าน ประเมินราคาฟรี!</h3>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 10. Regional Landing Page: Phuket & Southern Thailand
+    'phuket' => array(
+        'title' => 'ตาข่ายกันนก ภูเก็ต ภาคใต้',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก ภูเก็ต หาดใหญ่ สุราษฎร์ธานี ภาคใต้ ทนไอทะเล | Birds Go Away',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก ภูเก็ต หาดใหญ่ สุราษฎร์ธานี พังงา กระบี่ เหมาะกับพูลวิลล่า โรงแรม รีสอร์ท คอนโด และโรงงาน วัสดุ HDPE + SUS304 ทนไอเกลือทะเล รับประกัน 3 ปี โทร 088-951-4924',
+            'focus' => 'ตาข่ายกันนก ภูเก็ต',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก ภูเก็ต และภาคใต้ — วัสดุทนไอทะเล ไม่เป็นสนิม รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ สำหรับโรงแรม รีสอร์ท พูลวิลล่า คอนโด และโรงงานในจังหวัดภูเก็ต สุราษฎร์ธานี หาดใหญ่ สงขลา กระบี่ และพังงา ออกแบบให้ทนลมมรสุมและไอเกลือทะเลโดยเฉพาะ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:1.5rem 0;">
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🌊 ทนแดด-ฝน-ไอเกลือทะเล</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ใช้อุปกรณ์ยึดและหนามกันนกเกรด SUS304 แท้ พร้อมตาข่าย HDPE UV-Stabilized อายุ 6-7 ปี เหมาะกับสภาพอากาศภาคใต้</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏨 งานโรงแรม รีสอร์ท &amp; พูลวิลล่า</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">เลือกใช้เจลไล่นกใสหรือตาข่ายสี Transparent Black ที่ไม่รบกวนวิวทะเลและภาพลักษณ์รีสอร์ทระดับ 5 ดาว</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ ทีมวิศวกร กว. คุมงานทั่วประเทศ</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">จดทะเบียนนิติบุคคลถูกต้อง ออกใบกำกับภาษี รับประกันงานติดตั้ง 3 ปี</p>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการในภูเก็ตและภาคใต้</h2>
+<p style="color:#555;line-height:1.8;"><strong>จังหวัดภูเก็ต:</strong> เมืองภูเก็ต, ป่าตอง, กะตะ, กะรน, กมลา, บางเทา, เชิงทะเล, ถลาง, กะทู้, ราไวย์</p>
+<p style="color:#555;line-height:1.8;"><strong>ภาคใต้ตอนบน-ล่าง:</strong> พังงา (เขาหลัก), กระบี่, สุราษฎร์ธานี (เกาะสมุย), นครศรีธรรมราช, สงขลา (หาดใหญ่), ชุมพร, ตรัง</p>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก ภูเก็ตและภาคใต้</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานโรงแรม รีสอร์ท หรือคอนโดในภูเก็ตและสมุยไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">รับครับ ทีมงานเดินทางให้บริการทั่วประเทศ รองรับทั้งงานโครงการโรงแรม รีสอร์ท อาคารพาณิชย์ และโรงงานอุตสาหกรรมในภาคใต้ครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก ภูเก็ต-ภาคใต้</h3>
+<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาเบื้องต้น</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
 );
 
 $seo_expansion_posts = array(
@@ -796,6 +1020,102 @@ $seo_expansion_posts = array(
 
 <!-- wp:paragraph -->
 <p>หากไม่แน่ใจว่าจุดไหนของบ้านควรใช้ตาข่ายหรือหนามกันนก สามารถถ่ายรูปจุดที่นกมาเกาะส่งมาปรึกษาทีมวิศวกร Birds Go Away ฟรีทาง LINE: phanupong_oil หรือโทร 062-996-4994 ได้ทุกวันครับ</p>
+<!-- /wp:paragraph -->',
+    ),
+
+    // Article 8: Bird Net vs Cat Net (Huge Thai Condo Search Volume!)
+    'bird-net-for-cat-and-bird' => array(
+        'title' => 'ตาข่ายกันนกกับตาข่ายกันแมวตกตึก ต่างกันอย่างไร? ใช้ร่วมกันได้ไหม?',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก กับ ตาข่ายกันแมวตกตึก ต่างกันอย่างไร? ใช้ร่วมกันได้ไหม | Birds Go Away',
+            'desc'  => 'ไขข้อสงสัยคนเลี้ยงแมวในคอนโด ตาข่ายกันนก HDPE 2500D รับน้ำหนักแมวกระโดดได้ไหม ต่างจากตาข่ายกันแมวตกตึกอย่างไร และควรเลือกสเปคแบบไหนให้ปลอดภัยทั้งกันนกและกันแมว',
+            'focus' => 'ตาข่ายกันนก กันแมว คอนโด',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>เจ้าของห้องคอนโดที่เลี้ยงน้องแมวมักถามเข้ามาบ่อยมากว่า <strong>“ติดตาข่ายกันนกครั้งเดียว ใช้เป็นตาข่ายกันแมวตกตึกไปด้วยเลยได้ไหม?”</strong> คำตอบคือต้องดูที่<strong>สเปคเส้นด้าย แรงดึงขาด และวิธีขึงสลิงขอบ</strong>ครับ เพราะนกกับแมวมีแรงกระแทกต่างกันมาก</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>ความแตกต่างระหว่างตาข่ายกันนกทั่วไป กับตาข่ายกันนก+กันแมว</h2>
+<!-- /wp:heading -->
+<!-- wp:list -->
+<ul>
+<li><strong>แรงดึงขาด (Breaking Strength):</strong> ตาข่ายกันนกราคาถูกตามท้องตลาดมักเป็นเอ็นบางที่แมวสามารถกัดขาดหรือตะกุยจนหลุดได้ ส่วนตาข่าย <strong>HDPE 2500D เกรดอุตสาหกรรม</strong> มีแรงดึงขาดจุดปมสูงถึง 13 กก. เหนียวและทนต่อสภาพอากาศดีกว่ามาก</li>
+<li><strong>ขนาดช่องตาข่าย:</strong> ขนาดตา <strong>18×18 มม.</strong> เล็กพอที่จะกันนกพิราบและนกกระจอก และเล็กกว่าหัวลูกแมว ทำให้แมวไม่สามารถมุดออกไปได้</li>
+<li><strong>ระบบยึดขอบและระยะพุก:</strong> หากต้องการกันแมวด้วย ช่างจะต้อง<strong>เพิ่มความถี่ของพุกยึดสลิงสแตนเลส</strong>รอบกรอบระเบียงและขึงตึงเป็นพิเศษ เพื่อไม่ให้แมวมุดลอดช่องว่างด้านล่างหรือขอบข้างได้</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>ข้อแนะนำสำหรับคอนโดที่ต้องการติดตาข่ายกันนกและกันแมว</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>ก่อนนัดติดตั้ง แนะนำให้แจ้งทีมช่างล่วงหน้าว่า <strong>“มีสัตว์เลี้ยง (แมว) ที่ห้อง”</strong> เพื่อวางแผนระยะจุดยึดขอบให้แน่นหนาเป็นพิเศษ ดูรายละเอียดบริการระเบียงคอนโดได้ที่ <a href="/condo-bird-net/">ตาข่ายกันนก คอนโด ระเบียงคอนโด</a> หรือ <a href="/bird-net-price/">คำนวณราคาติดตั้งเบื้องต้น</a></p>
+<!-- /wp:paragraph -->',
+    ),
+
+    // Article 9: Pigeon Mites & Allergies
+    'pigeon-mite-allergies-home' => array(
+        'title' => 'ไรนกพิราบกัดอันตรายไหม? อาการคัน ผื่นแดง และวิธีกำจัดต้นตอให้หมดจากบ้าน',
+        'seo'   => array(
+            'title' => 'ไรนกพิราบกัดอันตรายไหม? อาการคัน ผื่นแดง และวิธีกำจัดต้นตอ | Birds Go Away',
+            'desc'  => 'โดนไรนกพิราบกัดเป็นตุ่มแดงคันมากเกิดจากอะไร รู้จักอาการจากไรนก วิธีสังเกตว่าไรนกมาจากรังนกพิราบใต้หลังคาหรือคอมแอร์ และวิธีกำจัดให้หายขาดถาวร',
+            'focus' => 'ไรนกพิราบ',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>หากคนในบ้านหรือคอนโดจู่ๆ มี<strong>ตุ่มแดงคันยิบๆ คล้ายยุงกัดหรือหมัดกัด</strong> โดยเฉพาะช่วงกลางคืน หรือเห็นแมลงจุดเล็กจิ๋วสีเทา-น้ำตาลไต่ตามขอบหน้าต่าง ผนัง และโต๊ะทำงานใกล้ช่องแอร์ เป็นไปได้สูงว่าคุณกำลังเจอกับ <strong>“ไรนกพิราบ” (Bird Mites)</strong> ที่อพยพมาจากรังนกพิราบใกล้ตัวบ้านครับ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>ทำไมไรนกพิราบถึงบุกเข้ามาในบ้าน?</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>ไรนกพิราบอาศัยและแพร่พันธุ์อยู่ในรังนกตามใต้หลังคา ฝ้าชายคา หรือหลังคอมเพรสเซอร์แอร์ เมื่อลูกนกโตและบินออกจากรัง (หรือเมื่อเจ้าของบ้านรื้อรังนกออกโดยไม่ป้องกัน) ไรนกนับพันตัวที่ไม่มีแหล่งอาหารจะไต่ลอดขอบหน้าต่าง ช่องสายไฟ และช่องท่อแอร์เข้ามาในห้องเพื่อหาอาหารทันที</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>3 ขั้นตอนกำจัดไรนกพิราบให้หายขาดจากบ้าน</h2>
+<!-- /wp:heading -->
+<!-- wp:list {"ordered":true} -->
+<ol>
+<li><strong>กำจัดรังนกและมูลนกอย่างปลอดภัย</strong> — สวมหน้ากากและถุงมือ ฉีดพรมน้ำยาฆ่าเชื้อก่อนเก็บเศษรังนกใส่ถุงมัดปากแน่น (ดูวิธีทำที่ <a href="/how-to-clean-pigeon-droppings-safely/">วิธีทำความสะอาดขี้นกพิราบอย่างปลอดภัย</a>)</li>
+<li><strong>พ่นน้ำยากำจัดปรสิตและดูดฝุ่นทำความสะอาดภายในห้อง</strong> — ซักผ้าปูที่นอนและผ้าม่านด้วยน้ำร้อน ซีลปิดรอยรั่วรอบท่อแอร์</li>
+<li><strong>ตัดต้นตอไม่ให้นกกลับมาทำรังซ้ำ</strong> — หากไม่ปิดพื้นที่ นกจะกลับมาสร้างรังใหม่และนำไรนกกลับมาอีกภายในไม่กี่สัปดาห์ ควรติดตั้ง <a href="/pigeon-control-home/">ตาข่ายกันนก HDPE</a> หรือ <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> ปิดช่องใต้หลังคาและคอมแอร์ให้จบถาวรครับ</li>
+</ol>
+<!-- /wp:list -->',
+    ),
+
+    // Article 10: Bird Control for Hotels, Hospitals, Gov Buildings & Temples
+    'bird-control-hotel-hospital-temple' => array(
+        'title' => 'วิธีป้องกันนกพิราบสำหรับโรงแรม โรงพยาบาล อาคารราชการ และวัด แบบไม่ทำร้ายนก',
+        'seo'   => array(
+            'title' => 'วิธีป้องกันนกพิราบ โรงแรม โรงพยาบาล อาคารราชการ และวัด สันติวิธี | Birds Go Away',
+            'desc'  => 'แนวทางแก้ปัญหานกพิราบแบบสันติวิธี 100% สำหรับโรงแรม โรงพยาบาล มหาวิทยาลัย หน่วยงานราชการ และวัด ไม่ทำร้ายนก รักษาภาพลักษณ์อาคาร พร้อมใบรับรองมาตรฐาน Safety',
+            'focus' => 'ป้องกันนกพิราบ โรงแรม โรงพยาบาล',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>อาคารขนาดใหญ่และสถานที่สาธารณะ เช่น <strong>โรงแรม รีสอร์ท โรงพยาบาล มหาวิทยาลัย อาคารราชการ และวัด</strong> มีข้อจำกัดที่สำคัญกว่าอาคารทั่วไปคือ ต้องแก้ปัญหานกพิราบให้จบจริงโดย <strong>ไม่ทำร้ายหรือฆ่านก (สันติวิธี 100%)</strong> และต้องรักษาความสวยงามทางสถาปัตยกรรมของอาคารด้วย</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>เลือกวิธีป้องกันนกให้เหมาะกับอาคารแต่ละประเภท</h2>
+<!-- /wp:heading -->
+<!-- wp:list -->
+<ul>
+<li><strong>โรงแรม &amp; รีสอร์ท:</strong> เน้นความสวยงามและไม่บังวิว แนะนำ <a href="/service-gel/">เจลไล่นกพิราบ Non-toxic</a> บริเวณขอบบัวด้านหน้าอาคาร และ <a href="/service-hdpe/">ตาข่ายกันนกสี Transparent Black</a> บริเวณระเบียงหรือโซนงานระบบ</li>
+<li><strong>โรงพยาบาล &amp; สถานศึกษา:</strong> เน้นสุขอนามัยปลอดเชื้อราจากมูลนก ป้องกันนกทำรังบริเวณทางเดินเชื่อมอาคาร โถงจอดรถ และช่องระบายอากาศด้วยตาข่าย HDPE 2500D และหนามสแตนเลส SUS304</li>
+<li><strong>วัด &amp; โบราณสถาน:</strong> ใช้วิธีสันติวิธี 100% ด้วยตาข่ายโปร่งแสงปิดใต้ช่อฟ้า โครงหลังคาศาลา หรือติดหนามปลายมนไม่ให้นกเกาะพระพุทธรูปและซุ้มประตู โดยไม่ก่อให้เกิดอันตรายต่อนก</li>
+</ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>มาตรฐานการรับงานองค์กรและภาครัฐของ Birds Go Away</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>บริษัท รีเช็ค บิ้วดิ้ง จำกัด (Birds Go Away) ได้รับความไว้วางใจจากหน่วยงานชั้นนำกว่า 32+ โปรเจกต์ อาทิ สำนักงาน ป.ป.ช. ภาค 4, มหาวิทยาลัยขอนแก่น, โรงพยาบาลสิรินธร และกรมอู่ทหารเรือ พร้อมออกเอกสารเสนอราคา-จัดซื้อจัดจ้าง เอกสาร Safety ที่สูง และรับประกันผลงาน 3 ปีเต็ม ดูตัวอย่างผลงานได้ที่ <a href="/portfolio/">หน้าผลงานของเรา</a></p>
 <!-- /wp:paragraph -->',
     ),
 );

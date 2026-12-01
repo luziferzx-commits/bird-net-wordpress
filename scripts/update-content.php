@@ -2471,12 +2471,12 @@ if (file_exists($seo_expansion_file)) {
 // ===== SEO CONFIGURATION (Yoast SEO) =====
 echo "=== Configuring SEO ===\n";
 
-// SEO meta data for each page (keyword-rich titles & high-CTR meta descriptions)
+// SEO meta data for each page (keyword-rich titles & high-CTR meta descriptions tuned with real GSC queries)
 $seo_data = array(
     'home' => array(
-        'title' => 'รับติดตั้งตาข่ายกันนก หนามกันนก แก้นกพิราบถาวร ทั่วประเทศ | Birds Go Away',
-        'desc'  => 'บริการติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส SUS304 เจลไล่นก กันนกโซลาร์เซลล์ โดยวิศวกร กว. รับประกัน 3 ปี เริ่มต้น 350 บาท/ตร.ม. ขอนแก่น กรุงเทพฯ เชียงใหม่ ชลบุรี โทร 062-996-4994',
-        'focus' => 'ตาข่ายกันนก',
+        'title' => 'รับติดตั้งตาข่ายกันนก ใกล้ฉัน ช่างติดตาข่ายกันนก หนามกันนก | Birds Go Away',
+        'desc'  => 'บริการรับติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส SUS304 เจลไล่นก กันนกโซลาร์เซลล์ โดยช่างติดตาข่ายกันนกและวิศวกร กว. รับประกัน 3 ปี เริ่มต้น 350.-/ตร.ม. ทั่วประเทศ โทร 062-996-4994',
+        'focus' => 'รับติดตั้งตาข่ายกันนก',
     ),
     'services' => array(
         'title' => 'บริการติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์ ราคา | Birds Go Away',
@@ -2514,8 +2514,8 @@ $seo_data = array(
         'focus' => 'ตาข่ายกันนก ขอนแก่น',
     ),
     'chiang-mai' => array(
-        'title' => 'ตาข่ายกันนก เชียงใหม่ ลำพูน ภาคเหนือ รับประกัน 3 ปี | Birds Go Away',
-        'desc'  => 'บริการรับติดตาข่ายกันนก เชียงใหม่ นิมมาน หางดง สันทราย ลำพูน ลำปาง คอนโด บ้าน โรงงาน หนามกันนกสแตนเลส เจลไล่นก ทีมช่างประจำเชียงใหม่ ประเมินฟรี โทร 093-641-5623',
+        'title' => 'ตาข่ายกันนก เชียงใหม่ ไล่นกพิราบ หนามกันนก รับประกัน 3 ปี | Birds Go Away',
+        'desc'  => 'บริการรับติดตาข่ายกันนก เชียงใหม่ ไล่นกพิราบ นิมมาน หางดง สันทราย ลำพูน ลำปาง คอนโด บ้าน โรงงาน หนามกันนกสแตนเลส เจลไล่นก ทีมช่างประจำเชียงใหม่ ประเมินฟรี โทร 093-641-5623',
         'focus' => 'ตาข่ายกันนก เชียงใหม่',
     ),
     'chonburi' => array(
@@ -2529,9 +2529,9 @@ $seo_data = array(
         'focus' => 'ตาข่ายกันนก HDPE',
     ),
     'service-spikes' => array(
-        'title' => 'หนามกันนก สแตนเลส SUS304 90 ขา/เมตร ไม่เป็นสนิม 10+ ปี | Birds Go Away',
-        'desc'  => 'ติดตั้งหนามกันนกสแตนเลสแท้ SUS304 ถี่พิเศษ 90 ขา/เมตร ปรับองศาได้ ทนแดดฝนไม่เป็นสนิม ปลายมนไม่ทำร้ายนก เหมาะขอบหน้าต่าง ราวระเบียง ป้าย ชายคา ประเมินราคาฟรี',
-        'focus' => 'หนามกันนก สแตนเลส',
+        'title' => 'บริษัทติดตั้งหนามกันนก สแตนเลส SUS304 90 ขา/เมตร ไม่เป็นสนิม | Birds Go Away',
+        'desc'  => 'บริการติดตั้งหนามกันนกสแตนเลสแท้ SUS304 ถี่พิเศษ 90 ขา/เมตร ปรับองศาได้ ทนแดดฝนไม่เป็นสนิม 10+ ปี ปลายมนไม่ทำร้ายนก เหมาะขอบหน้าต่าง ราวระเบียง ป้าย ชายคา ประเมินราคาฟรี',
+        'focus' => 'บริการติดตั้งหนามกันนก',
     ),
     'service-gel' => array(
         'title' => 'เจลไล่นกพิราบ Non-toxic มองไม่เห็น ปลอดภัย 100% | Birds Go Away',
@@ -2638,10 +2638,18 @@ update_option('wpseo', array_merge(
     )
 ));
 
-// Flush rewrite rules and custom sitemap transient for immediate discovery of new SEO pages/posts
+// Enforce clean evergreen SEO permalink structure (/%postname%/) and flush rewrite rules + sitemap cache
+if (get_option('permalink_structure') !== '/%postname%/') {
+    update_option('permalink_structure', '/%postname%/');
+    global $wp_rewrite;
+    if ($wp_rewrite) {
+        $wp_rewrite->set_permalink_structure('/%postname%/');
+    }
+    echo "Updated permalink structure to /%postname%/\n";
+}
 flush_rewrite_rules();
 delete_transient('birdnet_sitemap_xml');
-echo "Sitemap enabled at: {$site_url}/sitemap_index.xml\n";
+echo "Sitemap enabled at: {$site_url}/sitemap.xml\n";
 
 // Add schema.org LocalBusiness structured data via custom meta
 $home_page = get_page_by_path('home');

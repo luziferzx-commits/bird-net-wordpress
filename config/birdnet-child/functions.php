@@ -504,6 +504,8 @@ function birdnet_schema_jsonld() {
         'service-solar' => array('name' => 'บริการติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์', 'desc' => 'ตะแกรง/ตาข่ายกันนกใต้แผงโซลาร์เซลล์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน ป้องกันนกทำรังและสายไฟลัดวงจร', 'price' => '350'),
         'condo-bird-net' => array('name' => 'บริการติดตั้งตาข่ายกันนก คอนโด ระเบียงคอนโด', 'desc' => 'ติดตาข่ายกันนกคอนโดสีใสโปร่งแสง ไม่บังวิว ผ่านกฎนิติบุคคล ติดตั้งเสร็จใน 2-4 ชม. รับประกัน 3 ปี', 'price' => '350'),
         'factory-bird-net' => array('name' => 'บริการติดตั้งตาข่ายกันนก โรงงาน โกดัง คลังสินค้า', 'desc' => 'ติดตั้งตาข่ายกันนกโรงงานอุตสาหกรรม โกดังสินค้า รองรับมาตรฐาน GMP/HACCP ทีม Safety + วิศวกร กว. คุมงานทุกไซต์', 'price' => '350'),
+        'pigeon-control-home' => array('name' => 'บริการติดตั้งตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม โรงจอดรถ', 'desc' => 'ติดตาข่ายกันนกบ้านเดี่ยว ทาวน์โฮม ใต้หลังคา โรงจอดรถ และคอมเพรสเซอร์แอร์ แก้นกพิราบถาวร รับประกัน 3 ปี', 'price' => '350'),
+        'bird-net-price' => array('name' => 'ตารางราคาติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์', 'desc' => 'ราคาติดตั้งตาข่ายกันนกเริ่มต้น 350 บาท/ตร.ม. พร้อมเครื่องคำนวณราคาประเมินเบื้องต้นและบริการสำรวจหน้างานฟรีทั่วประเทศ', 'price' => '350'),
     );
     if (is_page() && isset($service_meta_map[$post_slug])) {
         $sm = $service_meta_map[$post_slug];
@@ -557,11 +559,42 @@ function birdnet_schema_jsonld() {
         }
     }
 
-    if (is_front_page()) {
-        $schema = get_post_meta(get_the_ID(), '_schema_json_ld', true);
-        if ($schema) {
-            echo '<script type="application/ld+json">' . $schema . '</script>' . "\n";
+    // VideoObject schema on portfolio page (unlocks Google Video Rich Results for 10 real installation reels)
+    if (is_page('portfolio')) {
+        $assets = $site_url . '/wp-content/uploads/birdnet-assets';
+        $video_titles = $is_en ? array(
+            '01' => 'HDPE Bird Net Installation on Condo Balcony — Birds Go Away',
+            '02' => 'Professional Bird Netting High-Rise Rope Access Team',
+            '03' => 'Commercial Building Bird Control Net Installation',
+            '04' => 'SUS304 Stainless Steel Bird Spikes Installation Demo',
+            '05' => 'Warehouse & Factory Roof Bird Proofing Netting',
+            '06' => 'Invisible Transparent Black Bird Net Showcase',
+        ) : array(
+            '01' => 'รีวิวหน้างานติดตั้งตาข่ายกันนก HDPE ระเบียงคอนโด — Birds Go Away',
+            '02' => 'ทีมช่างโรยตัวติดตั้งตาข่ายกันนกอาคารสูง มาตรฐาน SAFESIRI',
+            '03' => 'ผลงานติดตั้งตาข่ายกันนกอาคารพาณิชย์และสำนักงาน',
+            '04' => 'ติดตั้งหนามกันนกสแตนเลส SUS304 กันนกพิราบเกาะขอบอาคาร',
+            '05' => 'ติดตั้งตาข่ายกันนกโรงงานและโกดังสินค้า มาตรฐาน GMP',
+            '06' => 'ทดสอบความโปร่งแสงตาข่ายกันนก HDPE สี Transparent Black ไม่บังวิว',
+        );
+        $video_graph = array();
+        $thumb_map = array('01' => '01', '02' => '03', '03' => '05', '04' => '10', '05' => '18', '06' => '07');
+        foreach ($video_titles as $num => $vtitle) {
+            $video_graph[] = array(
+                '@type' => 'VideoObject',
+                'name' => $vtitle,
+                'description' => $vtitle . ($is_en ? ' by Birds Go Away — Recheck Building Co., Ltd.' : ' โดยทีมช่างและวิศวกร Birds Go Away บริษัท รีเช็ค บิ้วดิ้ง จำกัด'),
+                'thumbnailUrl' => $assets . '/birdnet-' . $thumb_map[$num] . '.webp',
+                'contentUrl' => $assets . '/reel-' . $num . '.mp4',
+                'uploadDate' => '2026-05-15T08:00:00+07:00',
+                'publisher' => array('@id' => $site_url . '/#organization'),
+            );
         }
+        $video_schema = json_encode(array(
+            '@context' => 'https://schema.org',
+            '@graph' => $video_graph,
+        ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        echo '<script type="application/ld+json">' . $video_schema . '</script>' . "\n";
     }
     // FAQ Schema on FAQ page (both TH and EN)
     if (is_page('faq')) {
@@ -837,10 +870,12 @@ function birdnet_custom_footer() {
                     <li><a href="/service-solar/">ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a></li>
                     <li><a href="/condo-bird-net/">ตาข่ายกันนก คอนโด / ระเบียง</a></li>
                     <li><a href="/factory-bird-net/">ตาข่ายกันนก โรงงาน / โกดัง GMP</a></li>
+                    <li><a href="/pigeon-control-home/">ตาข่ายกันนก บ้านเดี่ยว / โรงจอดรถ</a></li>
+                    <li><a href="/bird-net-price/">ตารางราคา &amp; คำนวณราคาฟรี</a></li>
                     <?php endif; ?>
                 </ul>
                 <?php if ($is_en) : ?>
-                <p style="margin-top:12px;"><strong>Service Areas:</strong><br>Nationwide coverage — Khon Kaen, Bangkok, Chiang Mai, Chonburi, Pattaya, Rayong, Korat, Udon Thani</p>
+                <p style="margin-top:12px;"><strong>Service Areas:</strong><br>Nationwide coverage — Khon Kaen, Bangkok, Chiang Mai, Chonburi, Pattaya, Rayong, Korat, Udon Thani, Phuket</p>
                 <p style="margin-top:8px;color:#E8792E;font-weight:600;">Express service in Khon Kaen area — on-site assessment within 24 hrs.</p>
                 <?php else : ?>
                 <p style="margin-top:12px;"><strong>พื้นที่ให้บริการทั่วประเทศ:</strong></p>
@@ -852,7 +887,8 @@ function birdnet_custom_footer() {
                     <a href="/pattaya/">พัทยา</a> ·
                     <a href="/rayong/">ระยอง</a> ·
                     <a href="/korat/">นครราชสีมา (โคราช)</a> ·
-                    <a href="/udon-thani/">อุดรธานี</a>
+                    <a href="/udon-thani/">อุดรธานี</a> ·
+                    <a href="/phuket/">ภูเก็ต-ภาคใต้</a>
                 </div>
                 <p style="margin-top:8px;color:#E8792E;font-weight:600;">🚀 บริการด่วนในพื้นที่ขอนแก่นและจังหวัดใกล้เคียง — นัดประเมินหน้างานได้ภายใน 24 ชม.</p>
                 <?php endif; ?>
@@ -1114,21 +1150,46 @@ function birdnet_custom_sitemap() {
 
     ob_start();
     $site_url = rtrim(str_replace('http://', 'https://', get_site_url()), '/');
+    $assets = $site_url . '/wp-content/uploads/birdnet-assets';
     $front_id = (int) get_option('page_on_front');
     echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
 
-    // Front page
-    echo '<url><loc>' . esc_url($site_url . '/') . '</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>' . "\n";
+    // Front page with key hero image
+    echo '<url><loc>' . esc_url($site_url . '/') . '</loc><changefreq>weekly</changefreq><priority>1.0</priority>';
+    echo '<image:image><image:loc>' . esc_url($assets . '/fb-cover.webp') . '</image:loc><image:title>บริการติดตั้งตาข่ายกันนก Birds Go Away</image:title></image:image>';
+    echo '</url>' . "\n";
+
+    // Map key pages to representative SEO images for Google Images indexing
+    $page_images = array(
+        'services'            => array($assets . '/new-netting-balcony.jpg', 'บริการติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์'),
+        'service-hdpe'        => array($assets . '/new-netting-corner.jpg', 'ตาข่ายกันนก HDPE 2500D โปร่งแสงไม่บังวิว'),
+        'service-spikes'      => array($assets . '/new-spikes-closeup.jpg', 'หนามกันนกสแตนเลส SUS304 90 ขาต่อเมตร'),
+        'service-gel'         => array($assets . '/new-gel-pestman.jpg', 'เจลไล่นกพิราบ Non-toxic มองไม่เห็น'),
+        'service-solar'       => array($assets . '/solar-netting-new.jpg', 'ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ไม่เจาะแผง'),
+        'condo-bird-net'      => array($assets . '/new-netting-balcony.jpg', 'ติดตั้งตาข่ายกันนก ระเบียงคอนโด ไม่บังวิว'),
+        'factory-bird-net'    => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนก โรงงาน โกดัง มาตรฐาน GMP HACCP'),
+        'pigeon-control-home' => array($assets . '/birdnet-03.webp', 'ติดตั้งตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม โรงจอดรถ'),
+        'bird-net-price'      => array($assets . '/birdnet-07.webp', 'ตารางราคาติดตั้งตาข่ายกันนก เริ่มต้น 350 บาทต่อตารางเมตร'),
+        'khon-kaen'           => array($assets . '/birdnet-07.webp', 'ติดตั้งตาข่ายกันนก ขอนแก่น รับประกัน 3 ปี'),
+        'chiang-mai'          => array($assets . '/birdnet-05.webp', 'ติดตั้งตาข่ายกันนก เชียงใหม่ คอนโดและอาคาร'),
+        'chonburi'            => array($assets . '/birdnet-08.webp', 'ติดตั้งตาข่ายกันนก ชลบุรี พัทยา ศรีราชา'),
+        'portfolio'           => array($assets . '/birdnet-01.webp', 'ผลงานติดตั้งตาข่ายกันนก 32 โปรเจกต์ Birds Go Away'),
+    );
 
     // All published pages (skip front page duplicate and empty /en/ parent wrapper)
     $pages = get_pages(array('post_status' => 'publish'));
     foreach ($pages as $page) {
         if ((int) $page->ID === $front_id) continue;
+        if ($page->post_name === 'en' && (int) $page->post_parent === 0) continue;
         $url = str_replace('http://', 'https://', get_permalink($page->ID));
         $mod = get_the_modified_date('Y-m-d', $page->ID);
-        $priority = in_array($page->post_name, array('services', 'khon-kaen', 'bangkok', 'chiang-mai', 'chonburi', 'pattaya', 'rayong', 'korat', 'udon-thani', 'condo-bird-net', 'factory-bird-net'), true) ? '0.9' : '0.8';
-        echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority></url>' . "\n";
+        $priority = in_array($page->post_name, array('services', 'bird-net-price', 'khon-kaen', 'bangkok', 'chiang-mai', 'chonburi', 'pattaya', 'rayong', 'korat', 'udon-thani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
+        echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
+        if (isset($page_images[$page->post_name])) {
+            echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
+        }
+        echo '</url>' . "\n";
     }
 
     // All published posts
@@ -1136,7 +1197,12 @@ function birdnet_custom_sitemap() {
     foreach ($posts as $post) {
         $url = str_replace('http://', 'https://', get_permalink($post->ID));
         $mod = get_the_modified_date('Y-m-d', $post->ID);
-        echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>' . "\n";
+        $thumb = get_the_post_thumbnail_url($post->ID, 'large');
+        echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>';
+        if ($thumb) {
+            echo '<image:image><image:loc>' . esc_url(str_replace('http://', 'https://', $thumb)) . '</image:loc><image:title>' . esc_html(get_the_title($post->ID)) . '</image:title></image:image>';
+        }
+        echo '</url>' . "\n";
     }
 
     echo '</urlset>';
@@ -1169,7 +1235,48 @@ function birdnet_custom_robots_txt($output, $public) {
 }
 add_filter('robots_txt', 'birdnet_custom_robots_txt', 99, 2);
 
-// SEO & UX: Dynamic blog post directory on /blog/ + breadcrumbs, related posts & internal linking on single posts
+// SEO: Clean redirects, legacy spam 410 Gone, and crawl-budget protection
+function birdnet_seo_redirects_and_410() {
+    if (is_admin() || empty($_SERVER['REQUEST_URI'])) return;
+    $path = strtok($_SERVER['REQUEST_URI'], '?');
+    $trimmed = rtrim($path, '/');
+
+    // 1. Redirect empty /en wrapper page to /en/home/
+    if ($trimmed === '/en') {
+        wp_redirect(home_url('/en/home/'), 301);
+        exit;
+    }
+
+    // 2. 301 redirect old date-based blog post URLs (/YYYY/MM/DD/slug/) -> clean /slug/
+    if (preg_match('#^/20[0-9]{2}/[0-9]{2}/[0-9]{2}/([^/]+)/?$#', $path, $m)) {
+        $slug = sanitize_title($m[1]);
+        $post = get_page_by_path($slug, OBJECT, 'post');
+        if ($post && $post->post_status === 'publish') {
+            wp_redirect(get_permalink($post->ID), 301);
+            exit;
+        }
+    }
+
+    // 3. Return HTTP 410 Gone for legacy pre-ownership spam paths (e.g. /shopdetail/...)
+    if (preg_match('#^/(shopdetail|shopbrand|item|goods|product_info)/#i', $path)) {
+        status_header(410);
+        header('X-Robots-Tag: noindex, nofollow');
+        header('Cache-Control: public, max-age=86400');
+        echo '<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>410 Gone</title></head><body><h1>410 Gone</h1><p>หน้านี้ไม่มีอยู่แล้ว — ไปยังหน้าหลัก <a href="/">Birds Go Away ตาข่ายกันนก</a></p></body></html>';
+        exit;
+    }
+}
+add_action('template_redirect', 'birdnet_seo_redirects_and_410', 0);
+
+// SEO: Prevent indexing of thin WordPress archives (category/uncategorized, tag, author, date, search)
+function birdnet_noindex_thin_archives() {
+    if (is_category() || is_tag() || is_author() || is_date() || is_search()) {
+        echo '<meta name="robots" content="noindex, follow">' . "\n";
+    }
+}
+add_action('wp_head', 'birdnet_noindex_thin_archives', 1);
+
+// SEO & UX: Dynamic blog post directory on /blog/ + breadcrumbs, TOC, related posts & internal linking on single posts
 function birdnet_enhance_blog_and_posts($content) {
     if (is_admin() || !in_the_loop() || !is_main_query()) return $content;
 
@@ -1209,10 +1316,12 @@ function birdnet_enhance_blog_and_posts($content) {
         }
         // Add regional & building-type SEO hub links on /blog/
         $content .= '<section class="birdnet-seo-hub">'
-            . '<h3>บริการติดตั้งตาข่ายกันนกตามประเภทอาคารและพื้นที่</h3>'
+            . '<h3>บริการติดตั้งตาข่ายกันนกตามประเภทอาคาร ราคา และพื้นที่</h3>'
             . '<div class="birdnet-hub-chips">'
+            . '<a href="/bird-net-price/">ตารางราคา &amp; คำนวณราคา</a>'
             . '<a href="/condo-bird-net/">ตาข่ายกันนก คอนโด</a>'
             . '<a href="/factory-bird-net/">ตาข่ายกันนก โรงงาน/โกดัง</a>'
+            . '<a href="/pigeon-control-home/">ตาข่ายกันนก บ้าน/โรงจอดรถ</a>'
             . '<a href="/service-hdpe/">ตาข่ายกันนก HDPE</a>'
             . '<a href="/service-spikes/">หนามกันนก สแตนเลส SUS304</a>'
             . '<a href="/service-solar/">ตาข่ายกันนกโซลาร์เซลล์</a>'
@@ -1225,11 +1334,12 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/rayong/">ตาข่ายกันนก ระยอง</a>'
             . '<a href="/korat/">ตาข่ายกันนก โคราช</a>'
             . '<a href="/udon-thani/">ตาข่ายกันนก อุดรธานี</a>'
+            . '<a href="/phuket/">ตาข่ายกันนก ภูเก็ต-ภาคใต้</a>'
             . '</div></section>';
         return $content;
     }
 
-    // On single blog posts: add visible breadcrumb + related posts + regional internal links + CTA
+    // On single blog posts: add visible breadcrumb + auto Table of Contents + related posts + regional internal links + CTA
     if (is_single() && get_post_type() === 'post') {
         $current_id = get_the_ID();
         $breadcrumb = '<nav class="birdnet-breadcrumb" aria-label="Breadcrumb">'
@@ -1237,6 +1347,31 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/blog/">บทความ</a> <span>›</span> '
             . '<span>' . esc_html(get_the_title($current_id)) . '</span>'
             . '</nav>';
+
+        // Auto-generate Table of Contents when post has 2+ H2 headings (enables Google jump-link sitelinks)
+        $toc_html = '';
+        if (preg_match_all('/<h2([^>]*)>(.*?)<\/h2>/is', $content, $h2_matches, PREG_SET_ORDER) && count($h2_matches) >= 2) {
+            $toc_items = '';
+            $idx = 0;
+            $content = preg_replace_callback('/<h2([^>]*)>(.*?)<\/h2>/is', function($m) use (&$idx, &$toc_items) {
+                $idx++;
+                $anchor = 'section-' . $idx;
+                $label = trim(wp_strip_all_tags($m[2]));
+                if ($label !== '') {
+                    $toc_items .= '<li><a href="#' . $anchor . '">' . esc_html($label) . '</a></li>';
+                }
+                if (stripos($m[1], 'id=') !== false) {
+                    return $m[0];
+                }
+                return '<h2 id="' . $anchor . '"' . $m[1] . '>' . $m[2] . '</h2>';
+            }, $content);
+            if ($toc_items !== '') {
+                $toc_html = '<nav class="birdnet-toc" aria-label="สารบัญบทความ">'
+                    . '<div class="birdnet-toc-title">📑 สารบัญในบทความนี้</div>'
+                    . '<ol>' . $toc_items . '</ol>'
+                    . '</nav>';
+            }
+        }
 
         $related = get_posts(array(
             'post_type' => 'post',
@@ -1263,7 +1398,7 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<div class="birdnet-post-cta-btns">'
             . '<a href="tel:0629964994" class="cta-call">📞 โทรเลย 062-996-4994</a>'
             . '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" class="cta-line">💬 ส่งรูปประเมินราคาทาง LINE</a>'
-            . '<a href="/contact/" class="cta-form">📋 ขอใบเสนอราคาฟรี</a>'
+            . '<a href="/bird-net-price/" class="cta-form">🧮 คำนวณราคาเบื้องต้น</a>'
             . '</div>'
             . '<div class="birdnet-hub-chips" style="margin-top:1rem;">'
             . '<a href="/bangkok/">กรุงเทพฯ</a>'
@@ -1274,11 +1409,13 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/rayong/">ระยอง</a>'
             . '<a href="/korat/">โคราช</a>'
             . '<a href="/udon-thani/">อุดรธานี</a>'
+            . '<a href="/phuket/">ภูเก็ต-ภาคใต้</a>'
             . '<a href="/condo-bird-net/">ติดตาข่ายคอนโด</a>'
             . '<a href="/factory-bird-net/">ติดตาข่ายโรงงาน</a>'
+            . '<a href="/pigeon-control-home/">ติดตาข่ายบ้าน</a>'
             . '</div></section>';
 
-        return $breadcrumb . $content . $related_html . $area_cta;
+        return $breadcrumb . $toc_html . $content . $related_html . $area_cta;
     }
 
     return $content;
@@ -1429,15 +1566,79 @@ function birdnet_remove_page_title_h1() {
 }
 add_action('wp', 'birdnet_remove_page_title_h1');
 
-// Performance: Add cache headers for static assets served by WP
+// Performance: Defer non-critical scripts (AOS & flipbook) for better Core Web Vitals (FCP/LCP)
+function birdnet_defer_scripts($tag, $handle) {
+    if (in_array($handle, array('aos-js', 'page-flip-js'), true) && strpos($tag, 'defer') === false) {
+        return str_replace(' src=', ' defer src=', $tag);
+    }
+    return $tag;
+}
+add_filter('script_loader_tag', 'birdnet_defer_scripts', 10, 2);
+
+// Performance: Add cache headers for static assets served by WP (never cache 404 or search responses)
 function birdnet_cache_headers() {
-    if (is_admin()) return;
-    if (!is_user_logged_in() && !headers_sent()) {
+    if (is_admin() || headers_sent()) return;
+    if (is_404() || is_search()) {
+        header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+        return;
+    }
+    if (!is_user_logged_in()) {
         header('Cache-Control: public, max-age=300, s-maxage=600');
         header_remove('Pragma');
     }
 }
 add_action('send_headers', 'birdnet_cache_headers');
+
+// Interactive Price Estimator JS (injected via wp_footer on /bird-net-price/ because WP strips <script> from post content)
+function birdnet_price_calculator_js() {
+    if (!is_page('bird-net-price')) return;
+    ?>
+    <script>
+    (function() {
+        var form = document.getElementById('birdnet-calc-form');
+        if (!form) return;
+        function updateEstimate() {
+            var w = parseFloat(document.getElementById('bn-width').value) || 0;
+            var h = parseFloat(document.getElementById('bn-height').value) || 0;
+            var svc = document.getElementById('bn-service').value;
+            var area = Math.max(0, w * h);
+            var minPrice = 0, maxPrice = 0, unitText = '';
+            if (svc === 'hdpe') {
+                minPrice = Math.max(2500, Math.round(area * 350));
+                maxPrice = Math.max(3500, Math.round(area * 550));
+                unitText = area.toFixed(1) + ' ตร.ม.';
+            } else if (svc === 'spikes') {
+                minPrice = Math.max(2000, Math.round(w * 350));
+                maxPrice = Math.max(3000, Math.round(w * 550));
+                unitText = w.toFixed(1) + ' เมตร';
+            } else if (svc === 'solar') {
+                var perimeter = (w + h) * 2;
+                minPrice = Math.max(3500, Math.round(perimeter * 380));
+                maxPrice = Math.max(5000, Math.round(perimeter * 580));
+                unitText = 'รอบแผงประมาณ ' + perimeter.toFixed(1) + ' เมตร';
+            } else {
+                minPrice = Math.max(2500, Math.round(w * 400));
+                maxPrice = Math.max(3800, Math.round(w * 650));
+                unitText = w.toFixed(1) + ' เมตร';
+            }
+            var out = document.getElementById('bn-calc-result');
+            if (out) {
+                out.innerHTML = '<strong>พื้นที่โดยประมาณ:</strong> ' + unitText + '<br>'
+                    + '<span style="font-size:1.35rem;color:#E8792E;font-weight:700;">ประมาณ ' + minPrice.toLocaleString() + ' – ' + maxPrice.toLocaleString() + ' บาท</span><br>'
+                    + '<span style="font-size:0.82rem;color:#64748b;">*ราคาเบื้องต้น รวมวัสดุ + ทีมช่างติดตั้ง + รับประกัน 3 ปี (ส่งรูปหน้างานเพื่อรับราคาสุทธิฟรี)</span>';
+            }
+        }
+        ['bn-width', 'bn-height', 'bn-service'].forEach(function(id) {
+            var el = document.getElementById(id);
+            if (el) el.addEventListener('input', updateEstimate);
+            if (el) el.addEventListener('change', updateEstimate);
+        });
+        updateEstimate();
+    })();
+    </script>
+    <?php
+}
+add_action('wp_footer', 'birdnet_price_calculator_js');
 
 // Facebook Auto Poster
 require_once get_stylesheet_directory() . '/facebook-auto-poster.php';

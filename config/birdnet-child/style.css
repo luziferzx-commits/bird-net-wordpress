@@ -2023,6 +2023,75 @@ body.birdnet-en .birdnet-top-bar { font-size: 0.78rem; }
   border-color: var(--bn-orange);
 }
 
+.birdnet-toc {
+  background: #f0f7fa;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid var(--bn-teal);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin: 0 0 1.75rem;
+}
+.birdnet-toc-title {
+  font-weight: 700;
+  color: var(--bn-teal);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+.birdnet-toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.birdnet-toc li {
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+.birdnet-toc a {
+  color: var(--bn-teal);
+  text-decoration: none;
+}
+.birdnet-toc a:hover {
+  color: var(--bn-orange);
+  text-decoration: underline;
+}
+
+.birdnet-calc-box {
+  background: #f8fafc;
+  border: 2px solid #1B4D5C;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin: 1.75rem 0;
+}
+.birdnet-calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 1rem;
+}
+.birdnet-calc-box label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1B4D5C;
+  margin-bottom: 6px;
+}
+.birdnet-calc-box input,
+.birdnet-calc-box select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fff;
+}
+.birdnet-calc-result {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #E8792E;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  line-height: 1.7;
+}
+
 /* ===== Print Styles ===== */
 @media print {
   .birdnet-floating, .site-header, .site-footer, .birdnet-top-bar { display: none !important; }
