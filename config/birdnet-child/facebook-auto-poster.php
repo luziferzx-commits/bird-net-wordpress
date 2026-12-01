@@ -156,17 +156,24 @@ function birdnet_sync_facebook_posts() {
 
             // Create Content
             $content = nl2br(esc_html($message));
-            $content .= "\n\n<p><a href='" . esc_url($permalink) . "' target='_blank'>ดูโพสต์ต้นฉบับบน Facebook</a></p>";
+            $content .= "\n\n<p><a href='" . esc_url($permalink) . "' target='_blank' rel='noopener noreferrer'>ดูโพสต์ต้นฉบับบน Facebook</a></p>";
+
+            // Build SEO meta description from Facebook message
+            $clean_msg = trim(preg_replace('/\s+/', ' ', wp_strip_all_tags($message)));
+            $meta_desc = mb_strlen($clean_msg) > 155 ? mb_substr($clean_msg, 0, 152) . '...' : $clean_msg;
 
             // Insert Post
             $post_data = [
                 'post_title'    => $title,
                 'post_content'  => $content,
+                'post_excerpt'  => $meta_desc,
                 'post_status'   => 'publish',
                 'post_author'   => birdnet_fb_default_author_id(),
                 'post_type'     => 'post',
                 'meta_input'    => [
-                    'fb_post_id' => $fb_post_id
+                    'fb_post_id'            => $fb_post_id,
+                    '_yoast_wpseo_title'    => $title . ' | Birds Go Away',
+                    '_yoast_wpseo_metadesc' => $meta_desc,
                 ]
             ];
 
@@ -180,9 +187,12 @@ function birdnet_sync_facebook_posts() {
             if ($new_post_id && !is_wp_error($new_post_id)) {
                 $imported++;
 
-                // Handle Featured Image
+                // Handle Featured Image (use post title as descriptive SEO alt text)
                 if (!empty($picture)) {
-                    birdnet_sideload_image($picture, $new_post_id, "รูปภาพจาก Facebook");
+                    $img_id = birdnet_sideload_image($picture, $new_post_id, $title);
+                    if ($img_id) {
+                        update_post_meta($img_id, '_wp_attachment_image_alt', $title . ' — ตาข่ายกันนก Birds Go Away');
+                    }
                 }
             } else {
                 $skipped++;

@@ -1568,48 +1568,58 @@ foreach ($en_pages as $slug => $page_data) {
 // Set EN home page SEO
 $en_home = get_page_by_path('en/home');
 if ($en_home) {
-    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Thailand | Birds Go Away');
-    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Professional bird net installation across Thailand. HDPE nets, stainless steel spikes, bird gel. Free on-site assessment. 3-year warranty. Call 062-996-4994');
+    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Thailand — Pigeon Control & Spikes | Birds Go Away');
+    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Professional bird net installation across Thailand (Bangkok, Pattaya, Chiang Mai, Khon Kaen, Chonburi). HDPE balcony nets, SUS304 spikes, solar guards. 3-year warranty. Call 062-996-4994');
+    update_post_meta($en_home->ID, '_yoast_wpseo_focuskw', 'bird net installation Thailand');
     echo "Set EN home SEO meta\n";
 }
 
 // SEO for EN pages
 $en_seo = array(
     'en/services' => array(
-        'title' => 'Bird Control Services | Birds Go Away Thailand',
-        'desc'  => 'HDPE bird nets, stainless steel spikes, bird repellent gel, solar panel guards. Professional installation with 3-year warranty. Free assessment.',
+        'title' => 'Bird Control Services Thailand — Netting, Spikes & Solar Guards | Birds Go Away',
+        'desc'  => 'Complete humane pigeon control in Thailand: HDPE bird nets for condos & factories, SUS304 stainless steel spikes, invisible bird gel, solar panel bird mesh. 3-year warranty.',
+        'focus' => 'bird control services Thailand',
     ),
     'en/portfolio' => array(
-        'title' => 'Our Portfolio — 31+ Bird Net Projects | Birds Go Away',
-        'desc'  => 'View our completed bird control projects across Thailand. Government buildings, universities, hospitals, condos, and factories.',
+        'title' => 'Bird Netting Portfolio — 32+ Projects Across Thailand | Birds Go Away',
+        'desc'  => 'Real bird control installations across Thailand: condo balconies, hotels, factories, warehouses, hospitals & universities in Bangkok, Pattaya, Chiang Mai, Khon Kaen.',
+        'focus' => 'bird net portfolio Thailand',
     ),
     'en/about' => array(
-        'title' => 'About Birds Go Away | Professional Bird Control Thailand',
-        'desc'  => 'Recheck Building Co., Ltd. — Thailand\'s bird control specialists. Licensed engineers, safety-certified team, 31+ projects, 3-year warranty.',
+        'title' => 'About Birds Go Away — Licensed Bird Control Company Thailand',
+        'desc'  => 'Recheck Building Co., Ltd. — Registered bird netting specialists in Thailand. Licensed civil engineers, SAFESIRI rope-access certified technicians, 3-year warranty.',
+        'focus' => 'bird control company Thailand',
     ),
     'en/contact' => array(
-        'title' => 'Contact Us | Birds Go Away Thailand',
-        'desc'  => 'Get a free on-site assessment and quote. Call 062-996-4994 or send photos via LINE for instant pricing. Serving Khon Kaen, Chiang Mai, Chonburi, nationwide.',
+        'title' => 'Contact Birds Go Away — Free Bird Netting Quote Thailand',
+        'desc'  => 'Free on-site assessment and quote across Thailand. Call 062-996-4994 / 088-951-4924 or send photos on LINE (phanupong_oil) for instant balcony or factory pricing.',
+        'focus' => 'bird net quote Thailand',
     ),
     'en/faq' => array(
-        'title' => 'FAQ — Bird Net Installation | Birds Go Away',
-        'desc'  => 'Frequently asked questions about bird net installation, pricing, warranty, and service areas. Starting from 350 THB/sq.m.',
+        'title' => 'Bird Net Installation FAQ — Pricing, Warranty & Materials | Birds Go Away',
+        'desc'  => 'Answers about balcony bird netting prices (from 350 THB/sq.m.), HDPE UV lifespan, condo juristic approval, humane methods, and 3-year warranty in Thailand.',
+        'focus' => 'bird net price Thailand',
     ),
     'en/service-hdpe' => array(
-        'title' => 'HDPE Bird Net — Premium Netting Solution | Birds Go Away',
-        'desc'  => 'UV-stabilized HDPE bird netting for condos, factories, warehouses. Nearly invisible, 5-7 year lifespan. 3-year warranty. Free assessment.',
+        'title' => 'HDPE Bird Netting Thailand — Condo Balcony & Factory Nets | Birds Go Away',
+        'desc'  => 'UV-stabilized Transparent Black HDPE 2500D bird netting. Nearly invisible, 6-7 year lifespan, 3-year warranty. Ideal for Bangkok, Pattaya, Chiang Mai & Khon Kaen condos.',
+        'focus' => 'HDPE bird net Thailand',
     ),
     'en/service-spikes' => array(
-        'title' => 'Stainless Steel Bird Spikes | Birds Go Away Thailand',
-        'desc'  => 'SUS304 stainless steel bird spikes for ledges, railings, signage. Rust-proof, humane, 5+ year lifespan. Professional installation with warranty.',
+        'title' => 'Stainless Steel Bird Spikes SUS304 Thailand — Anti-Pigeon | Birds Go Away',
+        'desc'  => 'Heavy-duty SUS304 stainless steel bird spikes (90 pins/m) for window ledges, railings, AC units & signs. Rust-proof for coastal Pattaya & nationwide. 10+ year lifespan.',
+        'focus' => 'stainless steel bird spikes Thailand',
     ),
     'en/service-gel' => array(
-        'title' => 'Bird Repellent Gel — Invisible Deterrent | Birds Go Away',
-        'desc'  => 'Invisible bird repellent gel for luxury buildings, heritage sites, shopfronts. Non-toxic, UV-resistant. Preserves building aesthetics.',
+        'title' => 'Bird Repellent Gel Thailand — Invisible Pigeon Deterrent | Birds Go Away',
+        'desc'  => 'Non-toxic, UV-resistant transparent bird repellent gel for luxury hotels, resorts, showrooms & heritage buildings in Thailand. Zero visual impact.',
+        'focus' => 'bird repellent gel Thailand',
     ),
     'en/service-solar' => array(
-        'title' => 'Solar Panel Bird Net — Protect Solar Panels | Birds Go Away',
-        'desc'  => 'Clip-on bird guard for solar panels. No drilling, no warranty void. Prevents nesting, wire damage, and fire risk. 5+ year durability.',
+        'title' => 'Solar Panel Bird Proofing Mesh Thailand — Clip-On, No Drilling | Birds Go Away',
+        'desc'  => 'Protect rooftop solar panels from pigeon nesting and wire damage with clip-on bird mesh. Zero drilling, preserves panel warranty. Residential & factory installations.',
+        'focus' => 'solar panel bird proofing Thailand',
     ),
 );
 
@@ -1618,6 +1628,11 @@ foreach ($en_seo as $path => $seo) {
     if ($page) {
         update_post_meta($page->ID, '_yoast_wpseo_title', $seo['title']);
         update_post_meta($page->ID, '_yoast_wpseo_metadesc', $seo['desc']);
+        if (!empty($seo['focus'])) {
+            update_post_meta($page->ID, '_yoast_wpseo_focuskw', $seo['focus']);
+        }
+        update_post_meta($page->ID, '_yoast_wpseo_opengraph-title', $seo['title']);
+        update_post_meta($page->ID, '_yoast_wpseo_opengraph-description', $seo['desc']);
         echo "Set SEO for: {$path}\n";
     }
 }

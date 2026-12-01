@@ -60,6 +60,7 @@ RUN { \
 # Copy scripts
 COPY scripts/entrypoint.sh /usr/local/bin/entrypoint.sh
 COPY scripts/update-content.php /tmp/update-content.php
+COPY scripts/seo-expansion-content.php /tmp/seo-expansion-content.php
 COPY scripts/update-content-en.php /tmp/update-content-en.php
 COPY scripts/enable-wp-super-cache.php /tmp/enable-wp-super-cache.php
 RUN chmod +x /usr/local/bin/entrypoint.sh
