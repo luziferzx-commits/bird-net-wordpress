@@ -716,6 +716,184 @@ $seo_expansion_pages = array(
 </div>
 <!-- /wp:html -->',
     ),
+
+    // 11. Nonthaburi & Pathum Thani (Directly backed by GSC query "in pathum thani")
+    'nonthaburi-pathumthani' => array(
+        'title' => 'ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต แจ้งวัฒนะ ปากเกร็ด รับประกัน 3 ปี | Birds Go Away',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต ปากเกร็ด บางใหญ่ ลำลูกกา นวนคร คอนโด บ้านจัดสรร โรงงาน หนามกันนก SUS304 เริ่มต้น 350.-/ตร.ม. รับประกัน 3 ปี โทร 088-951-4924',
+            'focus' => 'ตาข่ายกันนก นนทบุรี ปทุมธานี',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต — คอนโด บ้านเดี่ยว โรงงาน รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">รับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ครอบคลุมทั่วจังหวัดนนทบุรีและปทุมธานี แจ้งวัฒนะ ปากเกร็ด รัตนาธิเบศร์ บางใหญ่ บางบัวทอง รังสิต คลองหลวง ลำลูกกา และนิคมฯ นวนคร โดยทีมช่างมืออาชีพและวิศวกร กว. รับประกัน 3 ปี</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">บริการยอดนิยมในพื้นที่นนทบุรีและปทุมธานี</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก คอนโดแจ้งวัฒนะ-งามวงศ์วาน-รังสิต</strong></a> — สีดำโปร่งแสง ไม่บังวิว ผ่านกฎนิติบุคคล ติดเสร็จใน 2-4 ชม.</li>
+<li><a href="/pigeon-control-home/"><strong>ตาข่ายกันนก บ้านเดี่ยว-ทาวน์โฮม โซนบางใหญ่-ราชพฤกษ์-ลำลูกกา</strong></a> — ปิดใต้หลังคา โรงจอดรถ และกันนกเกาะคอมแอร์</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์บนหลังคาบ้านและโรงงาน ไม่เจาะแผง ไม่เสียประกัน</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและโกดัง นวนคร-บางกะดี-คลองหลวง</strong></a> — ทีม Safety ครบชุด รองรับมาตรฐาน GMP/HACCP</li>
+</ul>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
+<p style="color:#555;line-height:1.8;"><strong>นนทบุรี:</strong> เมืองนนทบุรี, งามวงศ์วาน, แจ้งวัฒนะ, ปากเกร็ด, เมืองทองธานี, รัตนาธิเบศร์, ราชพฤกษ์, บางใหญ่, บางบัวทอง, ไทรน้อย</p>
+<p style="color:#555;line-height:1.8;"><strong>ปทุมธานี:</strong> รังสิต, ฟิวเจอร์พาร์ค, คลองหลวง, ธัญบุรี, ลำลูกกา, สามโคก, นิคมอุตสาหกรรมนวนคร, สวนอุตสาหกรรมบางกะดี, <a href="/bangkok/">กรุงเทพฯ</a></p>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก นนทบุรี ปทุมธานี</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนกบ้านจัดสรรหรือคอนโดแถวแจ้งวัฒนะ รังสิต บางใหญ่ ราคาเท่าไหร่?</summary>
+<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. สามารถลองคำนวณงบเบื้องต้นได้ที่ <a href="/bird-net-price/">หน้าตารางราคาและเครื่องคำนวณ</a> หรือส่งรูปทาง LINE เพื่อรับราคาสุทธิฟรีครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! ตาข่ายกันนก นนทบุรี-ปทุมธานี</h3>
+<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 12. Samut Prakan & Bangna-Bangplee Industrial Belt
+    'samut-prakan' => array(
+        'title' => 'ตาข่ายกันนก สมุทรปราการ บางนา บางพลี',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก สมุทรปราการ บางนา บางพลี เทพารักษ์ บางปู | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก สมุทรปราการ บางนา บางพลี เทพารักษ์ ศรีนครินทร์ นิคมฯ บางปู บางพลี คอนโด บ้าน โรงงาน โกดัง มาตรฐาน GMP รับประกัน 3 ปี โทร 088-951-4924',
+            'focus' => 'ตาข่ายกันนก สมุทรปราการ',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก สมุทรปราการ บางนา บางพลี — คอนโด บ้าน &amp; โรงงานบางปู รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ผู้เชี่ยวชาญติดตั้งตาข่ายกันนก HDPE ทนไอทะเล หนามกันนกสแตนเลส SUS304 และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ทั่วสมุทรปราการ บางนา-ตราด บางพลี เทพารักษ์ ศรีนครินทร์ สุขุมวิทสายเก่า และนิคมอุตสาหกรรมบางปู-บางพลี-ลาดกระบัง</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">บริการป้องกันนกครบวงจรในสมุทรปราการ</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและคลังสินค้าบางพลี-บางปู-บางเสาธง</strong></a> — กันนกเข้าโครงหลังคาโรงงาน ผ่าน Audit GMP/HACCP พร้อมใบ จป. และใบเซอร์โรยตัว</li>
+<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก คอนโดแบริ่ง-ลาซาล-สำโรง-ปากน้ำ</strong></a> — โปร่งแสงไม่บังวิว ติดเสร็จใน 2-4 ชม.</li>
+<li><a href="/pigeon-control-home/"><strong>ตาข่ายกันนก บ้านเดี่ยว-ทาวน์โฮม โซนบางนา-เทพารักษ์-กิ่งแก้ว</strong></a> — ป้องกันนกทำรังใต้หลังคาและโรงจอดรถ</li>
+<li><a href="/service-spikes/"><strong>หนามกันนกสแตนเลส SUS304</strong></a> — ทนไอเค็มโซนบางปู-ปากน้ำ ไม่เป็นสนิม 10+ ปี</li>
+</ul>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
+<p style="color:#555;line-height:1.8;">เมืองสมุทรปราการ, ปากน้ำ, สำโรง, แบริ่ง, ลาซาล, บางนา, ศรีนครินทร์, เทพารักษ์, บางพลี, กิ่งแก้ว, บางเสาธง, พระประแดง, พระสมุทรเจดีย์, นิคมฯ บางปู, นิคมฯ บางพลี, <a href="/bangkok/">กรุงเทพฯ</a>, <a href="/chonburi/">ชลบุรี</a></p>
+
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานติดตั้งตาข่ายกันนกโกดังและโรงงานในนิคมฯ บางปูและบางพลีไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">รับครับ ทีมงานพร้อมเอกสาร Safety ครบชุด ใบ จป.หัวหน้างาน วิศวกร กว. และสามารถนัดติดตั้งช่วงวันหยุดโรงงานได้ครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก สมุทรปราการ-บางนา</h3>
+<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 13. Phitsanulok & Lower North (Directly backed by GSC query "สาขาพิษณุโลก")
+    'phitsanulok' => array(
+        'title' => 'ตาข่ายกันนก พิษณุโลก ภาคเหนือตอนล่าง',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก พิษณุโลก ไล่นกพิราบ นครสวรรค์ สุโขทัย รับประกัน 3 ปี | Birds Go Away',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก พิษณุโลก ไล่นกพิราบ นครสวรรค์ สุโขทัย พิจิตร อุตรดิตถ์ เพชรบูรณ์ คอนโด บ้าน โรงงาน หน่วยงานราชการ หนามกันนก SUS304 รับประกัน 3 ปี โทร 093-641-5623',
+            'focus' => 'ตาข่ายกันนก พิษณุโลก',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก พิษณุโลก และภาคเหนือตอนล่าง — บริการไล่นกพิราบ รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ในจังหวัดพิษณุโลก สุโขทัย พิจิตร อุตรดิตถ์ กำแพงเพชร เพชรบูรณ์ และนครสวรรค์ โดยทีมช่างมืออาชีพจากภาคเหนือและวิศวกร กว. คุมงาน รับประกัน 3 ปี</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">บริการป้องกันนกครบวงจรในพิษณุโลกและจังหวัดใกล้เคียง</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D</strong></a> — เหมาะกับคอนโด หอพักรอบมหาวิทยาลัยนเรศวร อาคารพาณิชย์ และโกดังสินค้า</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกพิราบเกาะชายคา ป้ายร้าน ขอบหน้าต่าง และปั๊มน้ำมัน ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน</li>
+<li><a href="/service-gel/"><strong>เจลไล่นกพิราบ Non-toxic</strong></a> — สำหรับโรงแรม โรงพยาบาล วัด และอาคารที่เน้นความสวยงาม</li>
+</ul>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
+<p style="color:#555;line-height:1.8;"><strong>พิษณุโลก:</strong> อ.เมืองพิษณุโลก, ท่าโพธิ์ (โซน ม.นเรศวร), อรัญญิก, หัวรอ, วังทอง, พรหมพิราม, บางระกำ</p>
+<p style="color:#555;line-height:1.8;"><strong>ภาคเหนือตอนล่าง:</strong> สุโขทัย, พิจิตร, อุตรดิตถ์, กำแพงเพชร, เพชรบูรณ์, นครสวรรค์, <a href="/chiang-mai/">เชียงใหม่</a></p>
+
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ทีมช่างเข้าติดตั้งในจังหวัดพิษณุโลกและนครสวรรค์ได้จริงไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ได้ครับ เรามีทีมช่างให้บริการครอบคลุมทั้งภาคเหนือและภาคอีสาน สามารถนัดสำรวจและเข้าติดตั้งในพิษณุโลกและจังหวัดใกล้เคียงได้โดยตรง พร้อมรับประกัน 3 ปีครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ปรึกษาฟรี! ตาข่ายกันนก พิษณุโลก-ภาคเหนือตอนล่าง</h3>
+<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 093-641-5623</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 14. Maha Sarakham, Roi Et & Kalasin (Central Isan near Khon Kaen HQ)
+    'maha-sarakham' => array(
+        'title' => 'ตาข่ายกันนก มหาสารคาม ร้อยเอ็ด กาฬสินธุ์',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก มหาสารคาม ร้อยเอ็ด กาฬสินธุ์ บริการด่วนจากขอนแก่น | Birds Go Away',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก มหาสารคาม ร้อยเอ็ด กาฬสินธุ์ หอพัก มมส. คอนโด บ้าน โรงงาน หนามกันนก SUS304 โดยสำนักงานใหญ่ขอนแก่น เข้าหน้างานไว รับประกัน 3 ปี โทร 062-996-4994',
+            'focus' => 'ตาข่ายกันนก มหาสารคาม',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก มหาสารคาม ร้อยเอ็ด กาฬสินธุ์ — เข้าหน้างานไว รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ในจังหวัดมหาสารคาม (รวมโซน มมส. กันทรวิชัย) ร้อยเอ็ด และกาฬสินธุ์ เดินทางสะดวกจากสำนักงานใหญ่ขอนแก่น วิศวกร กว. คุมงาน รับประกัน 3 ปีเต็ม</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">บริการยอดนิยมในมหาสารคาม ร้อยเอ็ด และกาฬสินธุ์</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก หอพัก อพาร์ตเมนต์ และคอนโด (โซน มมส. / ตัวเมือง)</strong></a> — กันนกพิราบขี้เต็มระเบียงหอพัก ติดตั้งเร็ว ราคาย่อมเยา</li>
+<li><a href="/pigeon-control-home/"><strong>ตาข่ายกันนก บ้านเดี่ยว โรงจอดรถ และใต้หลังคา</strong></a> — หมดปัญหามูลนกกัดสีรถและนกทำรังเหนือฝ้า</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์บนหลังคาบ้าน อาคารราชการ และโรงสี/โรงงาน</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — เหมาะกับอาคารพาณิชย์ ป้ายร้านค้า และปั๊มน้ำมัน</li>
+</ul>
+
+<p style="color:#555;line-height:1.8;"><strong>พื้นที่ให้บริการภาคอีสานตอนกลาง:</strong> อ.เมืองมหาสารคาม, กันทรวิชัย (ขามเรียง มมส.), โกสุมพิสัย, เชียงยืน, อ.เมืองร้อยเอ็ด, เกษตรวิสัย, โพนทอง, อ.เมืองกาฬสินธุ์, ยางตลาด, กมลาไสย, <a href="/khon-kaen/">ขอนแก่น</a></p>
+
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">อยู่หอพักหรือบ้านในมหาสารคาม ร้อยเอ็ด กาฬสินธุ์ นัดประเมินหน้างานฟรีไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ฟรีครับ สำนักงานใหญ่เราอยู่ขอนแก่น เดินทางเข้ามหาสารคาม-ร้อยเอ็ด-กาฬสินธุ์ได้รวดเร็ว ส่งรูปมาประเมินราคาทาง LINE ได้ทันทีครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">บริการด่วน! ตาข่ายกันนก มหาสารคาม-ร้อยเอ็ด-กาฬสินธุ์</h3>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
 );
 
 $seo_expansion_posts = array(

@@ -1533,6 +1533,107 @@ if ($en_parent) {
     echo "Created EN parent page (ID: {$en_parent_id})\n";
 }
 
+// English Local SEO Landing Pages (Expats, Condos, Hotels & Factories in Thailand)
+$en_bangkok_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Bangkok — Condo Balcony, Villa &amp; Factory Pigeon Control</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Professional humane pigeon net installation across Bangkok, Nonthaburi, Pathum Thani, and Samut Prakan. Nearly invisible Transparent Black HDPE 2500D netting approved by condo juristic offices, SUS304 stainless steel spikes, and solar panel bird mesh. Starting from 350 THB/sq.m. with a 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Why Bangkok Condo Owners &amp; Businesses Choose Birds Go Away</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Invisible HDPE 2500D Netting:</strong> Transparent Black UV-stabilized mesh preserves your Bangkok skyline view and meets strict condo juristic regulations.</li>
+<li><strong>Fast 2–4 Hour Balcony Installation:</strong> Clean, quiet service across Sukhumvit, Asok, Thonglor, Phrom Phong, Sathorn, Silom, Rama 9, Bangna, and Ari.</li>
+<li><strong>Factory &amp; Warehouse GMP/HACCP Bird Proofing:</strong> Licensed civil engineers &amp; SAFESIRI rope-access certified crew for Pathum Thani, Samut Prakan, and Bangplee industrial estates.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">How much does balcony bird net installation cost in Bangkok?</summary>
+<p style="margin:8px 0 0;color:#555;">Installation starts from 350 THB/sq.m. including HDPE 2500D net, stainless steel wire frame, labor, and a 3-year warranty. Send balcony photos via LINE (phanupong_oil) for a free instant quote.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Get a Free Bangkok Bird Netting Quote</h3>
+<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 088-951-4924</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/contact/" style="color:#fff;">📋 Request Free Quote</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
+$en_pattaya_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Pattaya &amp; Jomtien — Seafront Condo &amp; Hotel Pigeon Control</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Salt-resistant HDPE 2500D bird netting and SUS304 stainless steel bird spikes for seafront condos, hotels, pool villas, and resorts across Pattaya, Jomtien, Pratumnak, Wongamat, Naklua, and Sriracha. Zero sea-view obstruction and 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Built for Pattaya Coastal Winds &amp; Salt Air</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Zero View Obstruction:</strong> Ultra-thin Transparent Black HDPE blends into the background so your ocean view remains crystal clear.</li>
+<li><strong>Marine-Grade SUS304 Hardware:</strong> Rust-proof stainless steel cables, anchors, and bird spikes withstand coastal humidity and sea breeze.</li>
+<li><strong>Remote Owner Support:</strong> Live abroad? We coordinate directly with your condo juristic office or property agent and send detailed before/after photos.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Can you install bird netting on high-floor beachfront condos in Pattaya?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes. Our certified high-rise team uses tensioned stainless steel perimeter cables and 13 kg knot-strength HDPE nets engineered for high coastal winds.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Quote — Pattaya &amp; Chonburi Bird Control</h3>
+<a href="tel:0956292488" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 095-629-2488</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/contact/" style="color:#fff;">📋 Request Free Quote</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
+$en_chiangmai_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Chiang Mai — Condos, Villas &amp; Hotels Pigeon Control</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Local Chiang Mai bird control team serving Nimman, Old City, Hang Dong, Sansai, San Kamphaeng, Mae Rim, and Lamphun. Humane HDPE balcony netting, SUS304 bird spikes, transparent hotel bird gel, and solar panel guards with a 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Trusted by Chiang Mai Homeowners, Condos &amp; Resorts</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Local Chiang Mai Technicians:</strong> Fast on-site assessment and installation without waiting for Bangkok crews.</li>
+<li><strong>100% Humane Bird Proofing:</strong> Keeps pigeons off balconies, roofs, AC units, and solar panels without harming birds or pets.</li>
+<li><strong>Starting from 350 THB/sq.m.:</strong> Free photo estimate via LINE or free on-site survey.</li>
+</ul>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Quote — Chiang Mai Bird Netting</h3>
+<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 093-641-5623</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/contact/" style="color:#fff;">📋 Request Free Quote</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
+$en_phuket_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Phuket — Pool Villas, Resorts &amp; Seafront Condos</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Marine-grade, rust-proof bird control solutions for Phuket luxury villas, resorts, condos, and commercial buildings across Patong, Kamala, Bang Tao, Cherng Talay, Kata, Karon, Rawai, and Phuket Town. UV-stabilized HDPE nets, SUS304 spikes, and invisible bird gel backed by a 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Humane, Aesthetic Bird Proofing for Phuket Properties</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Designed for Tropical Monsoon &amp; Salt Air:</strong> SUS304 stainless steel fittings and UV-treated HDPE 2500D mesh last 6–7+ years outdoors.</li>
+<li><strong>Invisible Options for 5-Star Resorts:</strong> Choose non-toxic clear bird gel or nearly invisible Transparent Black netting to protect architecture and views.</li>
+<li><strong>Solar Roof Protection:</strong> Clip-on solar panel bird mesh prevents nesting and DC cable damage without voiding panel warranties.</li>
+</ul>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Request a Free Phuket Bird Control Quote</h3>
+<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 088-951-4924</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/contact/" style="color:#fff;">📋 Request Free Quote</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -1545,6 +1646,10 @@ $en_pages = array(
     'service-spikes' => array('title' => 'Stainless Steel Bird Spikes', 'content' => $en_service_spikes_content),
     'service-gel'    => array('title' => 'Bird Repellent Gel',        'content' => $en_service_gel_content),
     'service-solar'  => array('title' => 'Solar Panel Bird Net',      'content' => $en_service_solar_content),
+    'bangkok'        => array('title' => 'Bird Net Installation Bangkok',    'content' => $en_bangkok_content),
+    'pattaya'        => array('title' => 'Bird Net Installation Pattaya',    'content' => $en_pattaya_content),
+    'chiang-mai'     => array('title' => 'Bird Net Installation Chiang Mai', 'content' => $en_chiangmai_content),
+    'phuket'         => array('title' => 'Bird Net Installation Phuket',     'content' => $en_phuket_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -1621,6 +1726,26 @@ $en_seo = array(
         'desc'  => 'Protect rooftop solar panels from pigeon nesting and wire damage with clip-on bird mesh. Zero drilling, preserves panel warranty. Residential & factory installations.',
         'focus' => 'solar panel bird proofing Thailand',
     ),
+    'en/bangkok' => array(
+        'title' => 'Bird Net Installation Bangkok — Condo Balcony & Factory Pigeon Control | Birds Go Away',
+        'desc'  => 'Invisible HDPE balcony bird nets, SUS304 bird spikes & solar panel guards in Bangkok, Nonthaburi, Pathum Thani & Samut Prakan. Juristic-approved, 3-year warranty. From 350 THB/sq.m.',
+        'focus' => 'bird net installation Bangkok',
+    ),
+    'en/pattaya' => array(
+        'title' => 'Bird Net Installation Pattaya & Jomtien — Seafront Condo Pigeon Net | Birds Go Away',
+        'desc'  => 'Salt-resistant HDPE bird netting & SUS304 stainless steel spikes for Pattaya & Jomtien beachfront condos, hotels & villas. Zero view obstruction, 3-year warranty. Call 095-629-2488',
+        'focus' => 'bird net Pattaya',
+    ),
+    'en/chiang-mai' => array(
+        'title' => 'Bird Net Installation Chiang Mai — Condo, Villa & Hotel Pigeon Control | Birds Go Away',
+        'desc'  => 'Local Chiang Mai bird netting specialists (Nimman, Old City, Hang Dong, Sansai). Invisible HDPE nets, SUS304 spikes & hotel bird gel. 3-year warranty. Call 093-641-5623',
+        'focus' => 'bird net Chiang Mai',
+    ),
+    'en/phuket' => array(
+        'title' => 'Bird Net Installation Phuket — Pool Villa, Resort & Condo Bird Proofing | Birds Go Away',
+        'desc'  => 'Marine-grade HDPE bird netting, rust-proof SUS304 spikes & invisible bird gel for Phuket luxury villas, resorts & condos. 3-year warranty. Free quote: 088-951-4924',
+        'focus' => 'bird net Phuket',
+    ),
 );
 
 foreach ($en_seo as $path => $seo) {
@@ -1637,4 +1762,5 @@ foreach ($en_seo as $path => $seo) {
     }
 }
 
+delete_transient('birdnet_sitemap_xml');
 echo "=== English pages completed ===\n";

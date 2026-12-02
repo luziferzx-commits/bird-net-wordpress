@@ -5,12 +5,11 @@
  Author:       Birds Go Away Team
  Author URI:   https://birdsgoaway.com
  Template:     astra
- Version:      14.7.0
+ Version:      14.8.0
  Text Domain:  birdnet-child
 */
 
-/* ===== Google Fonts Import ===== */
-@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap');
+/* Google Fonts loaded once via wp_enqueue_style in functions.php (removed duplicate render-blocking @import) */
 
 /* ===== CSS Variables — Orange Brand (matching Facebook Page) ===== */
 :root {

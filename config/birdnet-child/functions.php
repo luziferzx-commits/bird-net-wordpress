@@ -41,11 +41,11 @@ add_filter('safe_style_css', 'birdnet_allow_css_properties');
 function birdnet_enqueue_styles() {
     wp_enqueue_style('astra-parent-style', get_template_directory_uri() . '/style.css');
     wp_enqueue_style('birdnet-child-style', get_stylesheet_directory_uri() . '/style.css', array('astra-parent-style'), wp_get_theme()->get('Version'));
-    
-    // Google Fonts - Prompt + Inter + Noto Sans Thai
-    wp_enqueue_style('google-fonts-brand', 'https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap', array(), null);
-    
-    // AOS - Animate on Scroll library
+
+    // Google Fonts — single lean Prompt family (covers both Thai & Latin) for faster mobile FCP/LCP
+    wp_enqueue_style('google-fonts-brand', 'https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap', array(), null);
+
+    // AOS - Animate on Scroll library (loaded non-render-blocking via style_loader_tag & script_loader_tag)
     wp_enqueue_style('aos-css', 'https://unpkg.com/aos@2.3.4/dist/aos.css', array(), '2.3.4');
     wp_enqueue_script('aos-js', 'https://unpkg.com/aos@2.3.4/dist/aos.js', array(), '2.3.4', true);
 
@@ -55,6 +55,15 @@ function birdnet_enqueue_styles() {
     }
 }
 add_action('wp_enqueue_scripts', 'birdnet_enqueue_styles');
+
+// Performance: Load non-critical AOS CSS asynchronously so it does not block First Contentful Paint
+function birdnet_async_noncritical_css($html, $handle) {
+    if ($handle === 'aos-css') {
+        return str_replace("media='all'", "media='print' onload=\"this.media='all'\"", $html);
+    }
+    return $html;
+}
+add_filter('style_loader_tag', 'birdnet_async_noncritical_css', 10, 2);
 
 // Hide page title on front page
 function birdnet_hide_front_page_title() {
@@ -95,6 +104,10 @@ function birdnet_get_lang_urls() {
         '/service-spikes/' => '/en/service-spikes/',
         '/service-gel/'    => '/en/service-gel/',
         '/service-solar/'  => '/en/service-solar/',
+        '/bangkok/'        => '/en/bangkok/',
+        '/pattaya/'        => '/en/pattaya/',
+        '/chiang-mai/'     => '/en/chiang-mai/',
+        '/phuket/'         => '/en/phuket/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -353,8 +366,8 @@ function birdnet_schema_jsonld() {
     $cover_url = $site_url . '/wp-content/uploads/birdnet-assets/fb-cover.webp';
     $fb_url = 'https://www.facebook.com/people/%E0%B8%95%E0%B8%B2%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%81-%E0%B8%82%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-by-Birds-Go-Away/61554258339668/';
 
-    $served_cities_th = array('ขอนแก่น', 'กรุงเทพมหานคร', 'เชียงใหม่', 'ชลบุรี', 'พัทยา', 'ระยอง', 'นครราชสีมา', 'อุดรธานี', 'มหาสารคาม', 'ร้อยเอ็ด', 'นนทบุรี', 'ปทุมธานี', 'สมุทรปราการ');
-    $served_cities_en = array('Khon Kaen', 'Bangkok', 'Chiang Mai', 'Chonburi', 'Pattaya', 'Rayong', 'Nakhon Ratchasima', 'Udon Thani', 'Thailand');
+    $served_cities_th = array('ขอนแก่น', 'กรุงเทพมหานคร', 'นนทบุรี', 'ปทุมธานี', 'สมุทรปราการ', 'เชียงใหม่', 'พิษณุโลก', 'ชลบุรี', 'พัทยา', 'ระยอง', 'นครราชสีมา', 'อุดรธานี', 'มหาสารคาม', 'ร้อยเอ็ด', 'ภูเก็ต');
+    $served_cities_en = array('Khon Kaen', 'Bangkok', 'Nonthaburi', 'Pathum Thani', 'Samut Prakan', 'Chiang Mai', 'Phitsanulok', 'Chonburi', 'Pattaya', 'Rayong', 'Nakhon Ratchasima', 'Udon Thani', 'Phuket', 'Thailand');
     $area_served_nodes = array();
     foreach (($is_en ? $served_cities_en : $served_cities_th) as $city) {
         $area_served_nodes[] = array('@type' => 'City', 'name' => $city);
@@ -445,8 +458,8 @@ function birdnet_schema_jsonld() {
         $breadcrumb_items[] = array('@type' => 'ListItem', 'position' => 2, 'name' => 'บทความ', 'item' => $site_url . '/blog/');
         $breadcrumb_items[] = array('@type' => 'ListItem', 'position' => 3, 'name' => get_the_title(), 'item' => str_replace('http://', 'https://', get_permalink()));
     } elseif (!is_front_page() && is_page()) {
-        $service_slugs = array('service-hdpe', 'service-spikes', 'service-gel', 'service-solar', 'condo-bird-net', 'factory-bird-net');
-        $regional_slugs = array('khon-kaen', 'chiang-mai', 'chonburi', 'bangkok', 'korat', 'udon-thani', 'rayong', 'pattaya');
+        $service_slugs = array('service-hdpe', 'service-spikes', 'service-gel', 'service-solar', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home', 'bird-net-price');
+        $regional_slugs = array('khon-kaen', 'chiang-mai', 'chonburi', 'bangkok', 'korat', 'udon-thani', 'rayong', 'pattaya', 'phuket', 'nonthaburi-pathumthani', 'samut-prakan', 'phitsanulok', 'maha-sarakham');
         if (in_array($post_slug, $service_slugs, true) || in_array($post_slug, $regional_slugs, true)) {
             $breadcrumb_items[] = array(
                 '@type' => 'ListItem',
@@ -595,6 +608,30 @@ function birdnet_schema_jsonld() {
             '@graph' => $video_graph,
         ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         echo '<script type="application/ld+json">' . $video_schema . '</script>' . "\n";
+    }
+
+    // ItemList schema on /blog/ (helps Google understand all guides & articles as a structured collection)
+    if (is_page('blog')) {
+        $blog_items = array();
+        $pos = 1;
+        $blog_list = get_posts(array('post_type' => 'post', 'post_status' => 'publish', 'numberposts' => 30, 'orderby' => 'date', 'order' => 'DESC'));
+        foreach ($blog_list as $bp) {
+            $blog_items[] = array(
+                '@type' => 'ListItem',
+                'position' => $pos++,
+                'name' => get_the_title($bp->ID),
+                'url' => str_replace('http://', 'https://', get_permalink($bp->ID)),
+            );
+        }
+        if (!empty($blog_items)) {
+            $itemlist_schema = json_encode(array(
+                '@context' => 'https://schema.org',
+                '@type' => 'ItemList',
+                'name' => 'บทความความรู้วิธีไล่นกพิราบและตาข่ายกันนก — Birds Go Away',
+                'itemListElement' => $blog_items,
+            ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+            echo '<script type="application/ld+json">' . $itemlist_schema . '</script>' . "\n";
+        }
     }
     // FAQ Schema on FAQ page (both TH and EN)
     if (is_page('faq')) {
@@ -875,19 +912,31 @@ function birdnet_custom_footer() {
                     <?php endif; ?>
                 </ul>
                 <?php if ($is_en) : ?>
-                <p style="margin-top:12px;"><strong>Service Areas:</strong><br>Nationwide coverage — Khon Kaen, Bangkok, Chiang Mai, Chonburi, Pattaya, Rayong, Korat, Udon Thani, Phuket</p>
+                <p style="margin-top:12px;"><strong>Service Areas Across Thailand:</strong></p>
+                <div class="footer-area-links">
+                    <a href="/en/bangkok/">Bangkok</a> ·
+                    <a href="/en/pattaya/">Pattaya</a> ·
+                    <a href="/en/chiang-mai/">Chiang Mai</a> ·
+                    <a href="/en/phuket/">Phuket</a> ·
+                    <a href="/khon-kaen/">Khon Kaen</a> ·
+                    <a href="/chonburi/">Chonburi</a>
+                </div>
                 <p style="margin-top:8px;color:#E8792E;font-weight:600;">Express service in Khon Kaen area — on-site assessment within 24 hrs.</p>
                 <?php else : ?>
                 <p style="margin-top:12px;"><strong>พื้นที่ให้บริการทั่วประเทศ:</strong></p>
                 <div class="footer-area-links">
                     <a href="/khon-kaen/">ขอนแก่น</a> ·
-                    <a href="/bangkok/">กรุงเทพฯ-ปริมณฑล</a> ·
+                    <a href="/bangkok/">กรุงเทพฯ</a> ·
+                    <a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี</a> ·
+                    <a href="/samut-prakan/">สมุทรปราการ</a> ·
                     <a href="/chiang-mai/">เชียงใหม่</a> ·
+                    <a href="/phitsanulok/">พิษณุโลก</a> ·
                     <a href="/chonburi/">ชลบุรี</a> ·
                     <a href="/pattaya/">พัทยา</a> ·
                     <a href="/rayong/">ระยอง</a> ·
-                    <a href="/korat/">นครราชสีมา (โคราช)</a> ·
+                    <a href="/korat/">โคราช</a> ·
                     <a href="/udon-thani/">อุดรธานี</a> ·
+                    <a href="/maha-sarakham/">มหาสารคาม-ร้อยเอ็ด</a> ·
                     <a href="/phuket/">ภูเก็ต-ภาคใต้</a>
                 </div>
                 <p style="margin-top:8px;color:#E8792E;font-weight:600;">🚀 บริการด่วนในพื้นที่ขอนแก่นและจังหวัดใกล้เคียง — นัดประเมินหน้างานได้ภายใน 24 ชม.</p>
@@ -1184,7 +1233,7 @@ function birdnet_custom_sitemap() {
         if ($page->post_name === 'en' && (int) $page->post_parent === 0) continue;
         $url = str_replace('http://', 'https://', get_permalink($page->ID));
         $mod = get_the_modified_date('Y-m-d', $page->ID);
-        $priority = in_array($page->post_name, array('services', 'bird-net-price', 'khon-kaen', 'bangkok', 'chiang-mai', 'chonburi', 'pattaya', 'rayong', 'korat', 'udon-thani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
+        $priority = in_array($page->post_name, array('services', 'bird-net-price', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'chiang-mai', 'phitsanulok', 'chonburi', 'pattaya', 'rayong', 'korat', 'udon-thani', 'maha-sarakham', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
         if (isset($page_images[$page->post_name])) {
             echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
@@ -1276,9 +1325,137 @@ function birdnet_noindex_thin_archives() {
 }
 add_action('wp_head', 'birdnet_noindex_thin_archives', 1);
 
-// SEO & UX: Dynamic blog post directory on /blog/ + breadcrumbs, TOC, related posts & internal linking on single posts
+// GEO / AI Search Optimization: Serve structured /llms.txt for AI crawlers (Google AI Overviews, ChatGPT, Perplexity, Gemini)
+function birdnet_llms_txt() {
+    if (empty($_SERVER['REQUEST_URI'])) return;
+    $uri = rtrim(strtok($_SERVER['REQUEST_URI'], '?'), '/');
+    if ($uri !== '/llms.txt') return;
+
+    header('Content-Type: text/plain; charset=utf-8');
+    header('Cache-Control: public, max-age=3600');
+    $site = rtrim(str_replace('http://', 'https://', get_site_url()), '/');
+
+    echo "# Birds Go Away — บริษัท รีเช็ค บิ้วดิ้ง จำกัด (Recheck Building Co., Ltd.)\n\n";
+    echo "> Thailand's professional humane bird control & bird net installation specialist (ติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก กันนกโซลาร์เซลล์ ทั่วประเทศ).\n\n";
+    echo "## Company Facts & Credentials\n";
+    echo "- Legal Entity: Recheck Building Co., Ltd. (บริษัท รีเช็ค บิ้วดิ้ง จำกัด), Registration No. 0405567000088\n";
+    echo "- Certifications: Licensed Civil Engineers (กว. สภาวิศวกร), SAFESIRI High-Rise Rope Access Certification, Safety Officer (จป.หัวหน้างาน)\n";
+    echo "- Warranty: 3-Year Installation Warranty (รับประกันงานติดตั้ง 3 ปี ซ่อมฟรี)\n";
+    echo "- Starting Price: 350 THB / sq.m. (ราคาเริ่มต้น 350 บาท/ตร.ม.) — Free on-site survey & LINE photo quote\n";
+    echo "- Head Office: 88/38 Klever Village Soi 5, Ban Pet, Mueang Khon Kaen 40000, Thailand\n";
+    echo "- Contact Phones: Khon Kaen/Isan 062-996-4994 | Bangkok/Central 088-951-4924 | Chiang Mai/North 093-641-5623 | Chonburi/East 095-629-2488\n";
+    echo "- LINE Official: https://line.me/ti/p/~phanupong_oil (ID: phanupong_oil)\n";
+    echo "- Email: birdsgoaway.th@gmail.com\n\n";
+    echo "## Core Services\n";
+    echo "- [All Services]({$site}/services/)\n";
+    echo "- [HDPE 2500D Bird Netting — Transparent Black, UV-Stabilized, 6-7 yr lifespan]({$site}/service-hdpe/)\n";
+    echo "- [SUS304 Stainless Steel Bird Spikes — 90 pins/m, rust-proof 10+ yrs]({$site}/service-spikes/)\n";
+    echo "- [Non-toxic Transparent Bird Repellent Gel]({$site}/service-gel/)\n";
+    echo "- [Solar Panel Bird Proofing Mesh — Clip-on, no drilling, no warranty void]({$site}/service-solar/)\n";
+    echo "- [Condo Balcony Bird Netting — Invisible, juristic-approved]({$site}/condo-bird-net/)\n";
+    echo "- [Factory & Warehouse Bird Control — GMP/HACCP compliant]({$site}/factory-bird-net/)\n";
+    echo "- [House, Townhome, Roof & Garage Bird Proofing]({$site}/pigeon-control-home/)\n";
+    echo "- [2026 Price Table & Interactive Price Calculator]({$site}/bird-net-price/)\n\n";
+    echo "## Regional Service Areas (Thai)\n";
+    echo "- [ขอนแก่น (Khon Kaen HQ)]({$site}/khon-kaen/)\n";
+    echo "- [กรุงเทพฯ และปริมณฑล (Bangkok)]({$site}/bangkok/)\n";
+    echo "- [นนทบุรี ปทุมธานี รังสิต]({$site}/nonthaburi-pathumthani/)\n";
+    echo "- [สมุทรปราการ บางนา บางพลี]({$site}/samut-prakan/)\n";
+    echo "- [เชียงใหม่ ลำพูน ภาคเหนือ]({$site}/chiang-mai/)\n";
+    echo "- [พิษณุโลก ภาคเหนือตอนล่าง]({$site}/phitsanulok/)\n";
+    echo "- [ชลบุรี ศรีราชา บางแสน]({$site}/chonburi/)\n";
+    echo "- [พัทยา จอมเทียน คอนโดริมทะเล]({$site}/pattaya/)\n";
+    echo "- [ระยอง นิคมฯ EEC]({$site}/rayong/)\n";
+    echo "- [นครราชสีมา โคราช ปากช่อง]({$site}/korat/)\n";
+    echo "- [อุดรธานี หนองคาย อีสานตอนบน]({$site}/udon-thani/)\n";
+    echo "- [มหาสารคาม ร้อยเอ็ด กาฬสินธุ์]({$site}/maha-sarakham/)\n";
+    echo "- [ภูเก็ต หาดใหญ่ ภาคใต้]({$site}/phuket/)\n\n";
+    echo "## English Service Pages (Expats & International Clients)\n";
+    echo "- [Bird Net Installation Thailand (EN Home)]({$site}/en/home/)\n";
+    echo "- [Bangkok Bird Netting & Balcony Pigeon Control]({$site}/en/bangkok/)\n";
+    echo "- [Pattaya Seafront Condo Bird Netting]({$site}/en/pattaya/)\n";
+    echo "- [Chiang Mai Bird Netting & Pigeon Control]({$site}/en/chiang-mai/)\n";
+    echo "- [Phuket Villa, Hotel & Condo Bird Netting]({$site}/en/phuket/)\n\n";
+    echo "## Knowledge Base & Guides\n";
+    echo "- [Blog Directory]({$site}/blog/)\n";
+    echo "- [Portfolio (32+ Projects & Videos)]({$site}/portfolio/)\n";
+    echo "- [FAQ]({$site}/faq/)\n";
+    exit;
+}
+add_action('template_redirect', 'birdnet_llms_txt', 1);
+
+// SEO & UX: Homepage internal-link hub, dynamic blog directory, breadcrumbs, TOC, related posts & CTA
 function birdnet_enhance_blog_and_posts($content) {
     if (is_admin() || !in_the_loop() || !is_main_query()) return $content;
+
+    // On Thai Front Page: append high-value internal-link hub (direct PageRank from / to all money pages & latest guides)
+    if (is_front_page() && !birdnet_is_english()) {
+        $latest_posts = get_posts(array(
+            'post_type' => 'post',
+            'post_status' => 'publish',
+            'numberposts' => 4,
+            'orderby' => 'date',
+            'order' => 'DESC',
+        ));
+        $posts_html = '';
+        foreach ($latest_posts as $lp) {
+            $posts_html .= '<a class="birdnet-related-card" href="' . esc_url(get_permalink($lp->ID)) . '">'
+                . '<strong>' . esc_html(get_the_title($lp->ID)) . '</strong>'
+                . '<span>อ่านบทความ →</span></a>';
+        }
+        $home_hub = '<section class="birdnet-seo-hub" style="margin-top:2.5rem;">'
+            . '<h3>บริการติดตั้งตาข่ายกันนกตามประเภทอาคาร &amp; เช็กราคา</h3>'
+            . '<div class="birdnet-hub-chips" style="margin-bottom:1.25rem;">'
+            . '<a href="/bird-net-price/">🧮 ตารางราคา &amp; คำนวณราคาฟรี</a>'
+            . '<a href="/condo-bird-net/">🏢 ตาข่ายกันนก คอนโด / ระเบียง</a>'
+            . '<a href="/factory-bird-net/">🏭 ตาข่ายกันนก โรงงาน / โกดัง GMP</a>'
+            . '<a href="/pigeon-control-home/">🏠 ตาข่ายกันนก บ้าน / โรงจอดรถ</a>'
+            . '<a href="/service-hdpe/">ตาข่ายกันนก HDPE 2500D</a>'
+            . '<a href="/service-spikes/">หนามกันนก สแตนเลส SUS304</a>'
+            . '<a href="/service-solar/">ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a>'
+            . '<a href="/service-gel/">เจลไล่นกพิราบ Non-toxic</a>'
+            . '</div>'
+            . '<h3>พื้นที่ให้บริการติดตั้งตาข่ายกันนกทั่วประเทศ</h3>'
+            . '<div class="birdnet-hub-chips">'
+            . '<a href="/khon-kaen/">ขอนแก่น (สำนักงานใหญ่)</a>'
+            . '<a href="/bangkok/">กรุงเทพฯ</a>'
+            . '<a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี</a>'
+            . '<a href="/samut-prakan/">สมุทรปราการ-บางนา</a>'
+            . '<a href="/chiang-mai/">เชียงใหม่</a>'
+            . '<a href="/phitsanulok/">พิษณุโลก</a>'
+            . '<a href="/chonburi/">ชลบุรี</a>'
+            . '<a href="/pattaya/">พัทยา</a>'
+            . '<a href="/rayong/">ระยอง-EEC</a>'
+            . '<a href="/korat/">นครราชสีมา (โคราช)</a>'
+            . '<a href="/udon-thani/">อุดรธานี</a>'
+            . '<a href="/maha-sarakham/">มหาสารคาม-ร้อยเอ็ด</a>'
+            . '<a href="/phuket/">ภูเก็ต-ภาคใต้</a>'
+            . '</div>';
+        if ($posts_html !== '') {
+            $home_hub .= '<h3 style="margin-top:1.5rem;">บทความความรู้และวิธีไล่นกพิราบล่าสุด</h3>'
+                . '<div class="birdnet-related-grid">' . $posts_html . '</div>'
+                . '<p style="text-align:right;margin:0.85rem 0 0;"><a href="/blog/" style="color:#E8792E;font-weight:600;text-decoration:none;">ดูบทความทั้งหมด →</a></p>';
+        }
+        $home_hub .= '</section>';
+        return $content . $home_hub;
+    }
+
+    // On English Home (/en/home/): append EN service & city hub
+    if (birdnet_is_english() && is_page('home')) {
+        $en_hub = '<section class="birdnet-seo-hub" style="margin-top:2.5rem;">'
+            . '<h3>Bird Netting Service Areas Across Thailand</h3>'
+            . '<div class="birdnet-hub-chips">'
+            . '<a href="/en/bangkok/">Bangkok Bird Netting</a>'
+            . '<a href="/en/pattaya/">Pattaya Condo Bird Nets</a>'
+            . '<a href="/en/chiang-mai/">Chiang Mai Bird Control</a>'
+            . '<a href="/en/phuket/">Phuket Villa &amp; Hotel Nets</a>'
+            . '<a href="/en/service-hdpe/">HDPE Bird Netting</a>'
+            . '<a href="/en/service-spikes/">SUS304 Bird Spikes</a>'
+            . '<a href="/en/service-solar/">Solar Panel Bird Mesh</a>'
+            . '<a href="/en/service-gel/">Bird Repellent Gel</a>'
+            . '</div></section>';
+        return $content . $en_hub;
+    }
 
     // On /blog/ page: append all published posts not already linked in static content (new SEO guides + FB auto-posts)
     if (is_page('blog')) {
