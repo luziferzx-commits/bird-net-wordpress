@@ -37,12 +37,11 @@ function birdnet_allow_css_properties($styles) {
 }
 add_filter('safe_style_css', 'birdnet_allow_css_properties');
 
-// Enqueue parent and child theme styles
+// Enqueue child theme styles (Astra parent already loads main.min.css; skip redundant render-blocking astra/style.css stub)
 function birdnet_enqueue_styles() {
-    wp_enqueue_style('astra-parent-style', get_template_directory_uri() . '/style.css');
-    wp_enqueue_style('birdnet-child-style', get_stylesheet_directory_uri() . '/style.css', array('astra-parent-style'), wp_get_theme()->get('Version'));
+    wp_enqueue_style('birdnet-child-style', get_stylesheet_directory_uri() . '/style.css', array(), wp_get_theme()->get('Version'));
 
-    // Google Fonts — single lean Prompt family (covers both Thai & Latin) for faster mobile FCP/LCP
+    // Google Fonts — single lean Prompt family loaded non-render-blocking via style_loader_tag
     wp_enqueue_style('google-fonts-brand', 'https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap', array(), null);
 
     // AOS - Animate on Scroll library (loaded non-render-blocking via style_loader_tag & script_loader_tag)
@@ -56,14 +55,27 @@ function birdnet_enqueue_styles() {
 }
 add_action('wp_enqueue_scripts', 'birdnet_enqueue_styles');
 
-// Performance: Load non-critical AOS CSS asynchronously so it does not block First Contentful Paint
+// Performance: Load non-critical CSS (AOS & Google Fonts) asynchronously to eliminate mobile LCP render delay
 function birdnet_async_noncritical_css($html, $handle) {
-    if ($handle === 'aos-css') {
-        return str_replace("media='all'", "media='print' onload=\"this.media='all'\"", $html);
+    if (in_array($handle, array('aos-css', 'google-fonts-brand'), true)) {
+        $async = str_replace("media='all'", "media='print' onload=\"this.media='all'\"", $html);
+        return $async . '<noscript>' . $html . '</noscript>';
     }
     return $html;
 }
 add_filter('style_loader_tag', 'birdnet_async_noncritical_css', 10, 2);
+
+// Performance & Fix 404 console error: Serve optimized 27KB retina transparent logo directly with explicit width/height
+function birdnet_custom_logo_html($html) {
+    $is_en = birdnet_is_english();
+    $home = $is_en ? home_url('/en/home/') : home_url('/');
+    $logo_url = home_url('/wp-content/uploads/birdnet-assets/logo-new-transparent.png?v=240');
+    $alt = $is_en ? 'Birds Go Away — Professional Bird Net Installation Thailand' : 'Birds Go Away — บริการติดตั้งตาข่ายกันนก';
+    return '<a href="' . esc_url($home) . '" class="custom-logo-link" rel="home">'
+        . '<img src="' . esc_url($logo_url) . '" class="custom-logo" alt="' . esc_attr($alt) . '" width="46" height="40" decoding="async" fetchpriority="high" />'
+        . '</a>';
+}
+add_filter('get_custom_logo', 'birdnet_custom_logo_html', 20);
 
 // Hide page title on front page
 function birdnet_hide_front_page_title() {
@@ -488,7 +500,8 @@ function birdnet_schema_jsonld() {
             $post_desc = wp_trim_words(wp_strip_all_tags(get_post_field('post_content', $pid)), 30, '...');
         }
         $thumb_url = get_the_post_thumbnail_url($pid, 'large');
-        $article_img = $thumb_url ? str_replace('http://', 'https://', $thumb_url) : $cover_url;
+        $topic_img = !$thumb_url ? birdnet_get_topic_image($post_slug) : null;
+        $article_img = $thumb_url ? str_replace('http://', 'https://', $thumb_url) : ($topic_img ? $topic_img[0] : $cover_url);
         $article_schema = json_encode(array(
             '@context' => 'https://schema.org',
             '@type' => 'BlogPosting',
@@ -991,7 +1004,7 @@ remove_action('wp_head', 'wlwmanifest_link');
 remove_action('wp_head', 'rsd_link');
 remove_action('wp_head', 'wp_shortlink_wp_head');
 
-// Optimize image loading: eager + fetchpriority="high" for hero LCP image, lazy + decoding="async" for others
+// Optimize image loading: eager + fetchpriority="high" + explicit dimensions for hero LCP image, lazy + decoding="async" for others
 function birdnet_lazy_load_images($content) {
     if (is_admin()) return $content;
     $content = preg_replace_callback('/<img\b[^>]*>/i', function($matches) {
@@ -1001,6 +1014,9 @@ function birdnet_lazy_load_images($content) {
             $tag = preg_replace('/\s+loading=["\']lazy["\']/i', '', $tag);
             if (stripos($tag, 'fetchpriority=') === false) {
                 $tag = preg_replace('/<img/i', '<img fetchpriority="high"', $tag, 1);
+            }
+            if (stripos($tag, 'width=') === false) {
+                $tag = preg_replace('/<img/i', '<img width="960" height="355"', $tag, 1);
             }
         } else {
             if (stripos($tag, 'loading=') === false) {
@@ -1248,9 +1264,12 @@ function birdnet_custom_sitemap() {
         $url = str_replace('http://', 'https://', get_permalink($post->ID));
         $mod = get_the_modified_date('Y-m-d', $post->ID);
         $thumb = get_the_post_thumbnail_url($post->ID, 'large');
+        $topic_img = !$thumb ? birdnet_get_topic_image($post->post_name) : null;
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>';
         if ($thumb) {
             echo '<image:image><image:loc>' . esc_url(str_replace('http://', 'https://', $thumb)) . '</image:loc><image:title>' . esc_html(get_the_title($post->ID)) . '</image:title></image:image>';
+        } elseif ($topic_img) {
+            echo '<image:image><image:loc>' . esc_url($topic_img[0]) . '</image:loc><image:title>' . esc_html($topic_img[1]) . '</image:title></image:image>';
         }
         echo '</url>' . "\n";
     }
@@ -1386,9 +1405,129 @@ function birdnet_llms_txt() {
 }
 add_action('template_redirect', 'birdnet_llms_txt', 1);
 
-// SEO & UX: Homepage internal-link hub, dynamic blog directory, breadcrumbs, TOC, related posts & CTA
+// Helper: Map blog post slugs to curated real installation photos (for hero visual, BlogPosting Schema & Google Images)
+function birdnet_get_topic_image($slug) {
+    $site_url = rtrim(str_replace('http://', 'https://', get_site_url()), '/');
+    $assets = $site_url . '/wp-content/uploads/birdnet-assets';
+    $map = array(
+        'pigeon-net-condo-balcony-guide'      => array($assets . '/new-netting-balcony.jpg', 'ติดตั้งตาข่ายกันนก ระเบียงคอนโด สีโปร่งแสงไม่บังวิว Birds Go Away'),
+        'solar-panel-bird-protection'         => array($assets . '/solar-netting-new.jpg', 'ติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ระบบคลิปไม่เจาะแผง'),
+        'bird-net-hdpe-vs-nylon-vs-wire'      => array($assets . '/new-netting-corner.jpg', 'ตาข่ายกันนก HDPE 2500D UV-Stabilized เกรดส่งออก ทนแดด 6-7 ปี'),
+        'bird-spikes-stainless-vs-plastic'    => array($assets . '/new-spikes-closeup.jpg', 'หนามกันนกสแตนเลส SUS304 90 ขาต่อเมตร ไม่เป็นสนิม'),
+        'factory-warehouse-bird-control-gmp'  => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนก โรงงานและโกดังสินค้า มาตรฐาน GMP HACCP'),
+        'how-to-clean-pigeon-droppings-safely'=> array($assets . '/after-install.webp', 'ระเบียงสะอาดปลอดขี้นกพิราบหลังติดตั้งตาข่ายกันนก HDPE'),
+        'stop-birds-nesting-roof-aircon'      => array($assets . '/team-townhouse.webp', 'ทีมช่างติดตาข่ายกันนกใต้หลังคาและคอมเพรสเซอร์แอร์'),
+        'bird-net-for-cat-and-bird'           => array($assets . '/new-netting-condo.jpg', 'ตาข่ายกันนก HDPE 2500D ขึงตึงระเบียงคอนโด กันนกและเพิ่มความปลอดภัย'),
+        'pigeon-mite-allergies-home'          => array($assets . '/before-install.webp', 'แก้ปัญหาขี้นกพิราบและไรนกพิราบบนระเบียงและใต้หลังคา'),
+        'bird-control-hotel-hospital-temple'  => array($assets . '/birdnet-15.webp', 'ติดตั้งตาข่ายกันนกอาคารขนาดใหญ่ โรงแรม โรงพยาบาล และหน่วยงานราชการ'),
+        'danger-of-pigeon-droppings'          => array($assets . '/before-install.webp', 'อันตรายจากมูลนกพิราบและวิธีป้องกันถาวรด้วยตาข่ายกันนก'),
+        'how-to-get-rid-of-pigeons'           => array($assets . '/after-install.webp', 'วิธีไล่นกพิราบถาวรด้วยตาข่ายกันนก HDPE และหนามสแตนเลส'),
+        'bird-net-pricing-guide'              => array($assets . '/team-balcony-net.webp', 'ประเมินราคาติดตั้งตาข่ายกันนกเริ่มต้น 350 บาทต่อตารางเมตร'),
+    );
+    return $map[$slug] ?? null;
+}
+
+// IndexNow: Verification key file + instant push to Bing, ChatGPT Search, Yandex & Seznam on post publish
+define('BIRDNET_INDEXNOW_KEY', 'bga8f9c2e4d6a1b3c5e7f90123456789');
+
+function birdnet_indexnow_key_endpoint() {
+    if (empty($_SERVER['REQUEST_URI'])) return;
+    $uri = strtok($_SERVER['REQUEST_URI'], '?');
+    if ($uri !== '/' . BIRDNET_INDEXNOW_KEY . '.txt') return;
+    status_header(200);
+    header('Content-Type: text/plain; charset=utf-8');
+    header('Cache-Control: public, max-age=86400');
+    echo BIRDNET_INDEXNOW_KEY;
+    exit;
+}
+add_action('template_redirect', 'birdnet_indexnow_key_endpoint', 1);
+
+function birdnet_indexnow_ping_on_publish($new_status, $old_status, $post) {
+    if ($new_status !== 'publish' || wp_is_post_revision($post->ID)) return;
+    if (!in_array($post->post_type, array('post', 'page'), true)) return;
+    $url = str_replace('http://', 'https://', get_permalink($post->ID));
+    $host = wp_parse_url($url, PHP_URL_HOST);
+    if (!$host || $host === 'localhost') return;
+    wp_remote_post('https://api.indexnow.org/indexnow', array(
+        'timeout'  => 5,
+        'blocking' => false,
+        'headers'  => array('Content-Type' => 'application/json; charset=utf-8'),
+        'body'     => wp_json_encode(array(
+            'host'        => $host,
+            'key'         => BIRDNET_INDEXNOW_KEY,
+            'keyLocation' => 'https://' . $host . '/' . BIRDNET_INDEXNOW_KEY . '.txt',
+            'urlList'     => array($url),
+        )),
+    ));
+}
+add_action('transition_post_status', 'birdnet_indexnow_ping_on_publish', 10, 3);
+
+// SEO & UX: Homepage internal-link hub, real project photo showcases, dynamic blog directory, breadcrumbs, TOC, related posts & CTA
 function birdnet_enhance_blog_and_posts($content) {
     if (is_admin() || !in_the_loop() || !is_main_query()) return $content;
+
+    // On regional & building-type landing pages lacking photos: inject a 3-photo Real Installation Showcase (E-E-A-T + Google Images)
+    if (is_page() && stripos($content, '<img') === false) {
+        $slug = get_post_field('post_name', get_the_ID());
+        $is_en = birdnet_is_english();
+        $site_url = rtrim(str_replace('http://', 'https://', get_site_url()), '/');
+        $assets = $site_url . '/wp-content/uploads/birdnet-assets';
+        $gallery_pages = array(
+            'bangkok'                => 'กรุงเทพฯ ปริมณฑล',
+            'korat'                  => 'นครราชสีมา (โคราช)',
+            'udon-thani'             => 'อุดรธานี',
+            'rayong'                 => 'ระยอง และนิคมฯ EEC',
+            'pattaya'                => 'พัทยา จอมเทียน',
+            'phuket'                 => 'ภูเก็ต และภาคใต้',
+            'nonthaburi-pathumthani' => 'นนทบุรี ปทุมธานี รังสิต',
+            'samut-prakan'           => 'สมุทรปราการ บางนา บางพลี',
+            'phitsanulok'            => 'พิษณุโลก ภาคเหนือตอนล่าง',
+            'maha-sarakham'          => 'มหาสารคาม ร้อยเอ็ด กาฬสินธุ์',
+            'pigeon-control-home'    => 'บ้านเดี่ยว ทาวน์โฮม และโรงจอดรถ',
+            'bird-net-price'         => 'ผลงานติดตั้งตาข่ายกันนกมาตรฐาน',
+        );
+        $en_gallery_pages = array(
+            'bangkok'    => 'Bangkok',
+            'pattaya'    => 'Pattaya & Jomtien',
+            'chiang-mai' => 'Chiang Mai',
+            'phuket'     => 'Phuket',
+        );
+        if (!$is_en && isset($gallery_pages[$slug])) {
+            $loc = $gallery_pages[$slug];
+            $photos = ($slug === 'rayong' || $slug === 'samut-prakan')
+                ? array(
+                    array($assets . '/birdnet-20.webp', "ติดตั้งตาข่ายกันนก โรงงานและโกดัง {$loc}", 'ตาข่ายกันนกโรงงาน-โกดัง มาตรฐาน GMP'),
+                    array($assets . '/team-boom-lift.webp', "ทีมช่างรถกระเช้าติดตาข่ายกันนก {$loc}", 'ทีมช่าง Safety & รถกระเช้าที่สูง'),
+                    array($assets . '/after-install.webp', "ผลงานหลังติดตั้งตาข่ายกันนก {$loc}", 'เรียบร้อย ปลอดขี้นก 100% รับประกัน 3 ปี'),
+                )
+                : array(
+                    array($assets . '/team-balcony-net.webp', "ติดตั้งตาข่ายกันนก คอนโดและระเบียง {$loc}", 'ตาข่าย HDPE โปร่งแสง ไม่บังวิว'),
+                    array($assets . '/after-install.webp', "ผลงานหลังติดตั้งตาข่ายกันนก {$loc}", 'ระเบียงสะอาด ปลอดนกพิราบถาวร'),
+                    array($assets . '/birdnet-18.webp', "ติดตั้งหนามกันนกและตาข่ายกันนก {$loc}", 'อุปกรณ์สแตนเลส SUS304 ไม่เป็นสนิม'),
+                );
+            $showcase = '<section class="birdnet-showcase">'
+                . '<h2>ตัวอย่างผลงานติดตั้งจริง — ' . esc_html($loc) . '</h2>'
+                . '<div class="birdnet-showcase-grid">';
+            foreach ($photos as $ph) {
+                $showcase .= '<figure class="birdnet-showcase-card">'
+                    . '<img src="' . esc_url($ph[0]) . '" alt="' . esc_attr($ph[1]) . '" width="400" height="240" loading="lazy" decoding="async" />'
+                    . '<figcaption>' . esc_html($ph[2]) . '</figcaption>'
+                    . '</figure>';
+            }
+            $showcase .= '</div></section>';
+            $content .= $showcase;
+        } elseif ($is_en && isset($en_gallery_pages[$slug])) {
+            $loc = $en_gallery_pages[$slug];
+            $showcase = '<section class="birdnet-showcase">'
+                . '<h2>Real Bird Netting Installations — ' . esc_html($loc) . '</h2>'
+                . '<div class="birdnet-showcase-grid">'
+                . '<figure class="birdnet-showcase-card"><img src="' . esc_url($assets . '/team-balcony-net.webp') . '" alt="Balcony bird net installation in ' . esc_attr($loc) . '" width="400" height="240" loading="lazy" decoding="async" /><figcaption>Invisible Transparent Black HDPE Netting</figcaption></figure>'
+                . '<figure class="birdnet-showcase-card"><img src="' . esc_url($assets . '/after-install.webp') . '" alt="Clean pigeon-free balcony after installation in ' . esc_attr($loc) . '" width="400" height="240" loading="lazy" decoding="async" /><figcaption>100% Pigeon-Free Balcony — 3-Year Warranty</figcaption></figure>'
+                . '<figure class="birdnet-showcase-card"><img src="' . esc_url($assets . '/team-highrise.webp') . '" alt="Certified high-rise bird control technicians in ' . esc_attr($loc) . '" width="400" height="240" loading="lazy" decoding="async" /><figcaption>SAFESIRI Certified High-Rise Technicians</figcaption></figure>'
+                . '</div></section>';
+            $content .= $showcase;
+        }
+    }
 
     // On Thai Front Page: append high-value internal-link hub (direct PageRank from / to all money pages & latest guides)
     if (is_front_page() && !birdnet_is_english()) {
@@ -1518,14 +1657,26 @@ function birdnet_enhance_blog_and_posts($content) {
         return $content;
     }
 
-    // On single blog posts: add visible breadcrumb + auto Table of Contents + related posts + regional internal links + CTA
+    // On single blog posts: add visible breadcrumb + topic hero image + auto Table of Contents + related posts + regional internal links + CTA
     if (is_single() && get_post_type() === 'post') {
         $current_id = get_the_ID();
+        $post_slug = get_post_field('post_name', $current_id);
         $breadcrumb = '<nav class="birdnet-breadcrumb" aria-label="Breadcrumb">'
             . '<a href="/">หน้าแรก</a> <span>›</span> '
             . '<a href="/blog/">บทความ</a> <span>›</span> '
             . '<span>' . esc_html(get_the_title($current_id)) . '</span>'
             . '</nav>';
+
+        $hero_img_html = '';
+        if (stripos($content, '<img') === false && !has_post_thumbnail($current_id)) {
+            $topic_img = birdnet_get_topic_image($post_slug);
+            if ($topic_img) {
+                $hero_img_html = '<figure class="birdnet-post-hero">'
+                    . '<img src="' . esc_url($topic_img[0]) . '" alt="' . esc_attr($topic_img[1]) . '" width="800" height="420" decoding="async" fetchpriority="high" />'
+                    . '<figcaption>' . esc_html($topic_img[1]) . '</figcaption>'
+                    . '</figure>';
+            }
+        }
 
         // Auto-generate Table of Contents when post has 2+ H2 headings (enables Google jump-link sitelinks)
         $toc_html = '';
@@ -1594,7 +1745,7 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/pigeon-control-home/">ติดตาข่ายบ้าน</a>'
             . '</div></section>';
 
-        return $breadcrumb . $toc_html . $content . $related_html . $area_cta;
+        return $breadcrumb . $hero_img_html . $toc_html . $content . $related_html . $area_cta;
     }
 
     return $content;
@@ -1634,14 +1785,21 @@ function birdnet_nav_menu_en_rewrite($items, $args) {
 }
 add_filter('wp_nav_menu_items', 'birdnet_nav_menu_en_rewrite', 5, 2);
 
-// Add CTA button to nav menu
+// Add high-value SEO nav items (ราคา + บทความ) & CTA button to nav menu
 function birdnet_nav_cta_button($items, $args) {
     if ($args->theme_location === 'primary' || $args->menu === 'Main Menu') {
         $is_en = birdnet_is_english();
         if ($is_en) {
-            $items .= '<li class="menu-item birdnet-nav-cta"><a href="/en/contact" class="nav-cta-btn">Get Quote</a></li>';
+            $items .= '<li class="menu-item"><a href="/en/bangkok/" class="menu-link">Bangkok</a></li>';
+            $items .= '<li class="menu-item birdnet-nav-cta"><a href="/en/contact/" class="nav-cta-btn">Get Quote</a></li>';
         } else {
-            $items .= '<li class="menu-item birdnet-nav-cta"><a href="/contact" class="nav-cta-btn">ขอใบเสนอราคา</a></li>';
+            if (strpos($items, '/bird-net-price') === false) {
+                $items .= '<li class="menu-item"><a href="/bird-net-price/" class="menu-link">ราคา</a></li>';
+            }
+            if (strpos($items, '/blog') === false) {
+                $items .= '<li class="menu-item"><a href="/blog/" class="menu-link">บทความ</a></li>';
+            }
+            $items .= '<li class="menu-item birdnet-nav-cta"><a href="/contact/" class="nav-cta-btn">ขอใบเสนอราคา</a></li>';
         }
     }
     return $items;
