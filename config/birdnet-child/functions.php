@@ -1188,6 +1188,7 @@ function birdnet_custom_sitemap() {
         return;
     }
 
+    status_header(200);
     header('Content-Type: application/xml; charset=utf-8');
     header('X-Robots-Tag: noindex');
 
@@ -1331,6 +1332,7 @@ function birdnet_llms_txt() {
     $uri = rtrim(strtok($_SERVER['REQUEST_URI'], '?'), '/');
     if ($uri !== '/llms.txt') return;
 
+    status_header(200);
     header('Content-Type: text/plain; charset=utf-8');
     header('Cache-Control: public, max-age=3600');
     $site = rtrim(str_replace('http://', 'https://', get_site_url()), '/');
