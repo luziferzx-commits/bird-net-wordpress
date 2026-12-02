@@ -668,7 +668,7 @@ $en_home_content = '
 <!-- wp:column -->
 <div class="wp-block-column" style="text-align:center;border:1px solid rgba(255,255,255,0.06);">
 <h3 class="wp-block-heading">Chonburi</h3>
-<p><a href="tel:0956292488"><strong>095-629-2488</strong></a> — K. Mac</p>
+<p><a href="tel:0956292448"><strong>095-629-2448</strong></a> — K. Mac</p>
 </div>
 <!-- /wp:column -->
 </div>
@@ -989,7 +989,7 @@ $en_about_content = '
 <p style="margin:0 0 8px;"><strong>Service:</strong> Bird control solutions — nets, spikes, gel, solar guards</p>
 <p style="margin:0 0 8px;"><strong>Headquarters:</strong> Khon Kaen, Thailand</p>
 <p style="margin:0 0 8px;"><strong>Email:</strong> <a href="mailto:birdsgoaway.th@gmail.com">birdsgoaway.th@gmail.com</a></p>
-<p style="margin:0;"><strong>Phone:</strong> <a href="tel:0629964994">062-996-4994</a> (Khon Kaen) | <a href="tel:0936415623">093-641-5623</a> (Chiang Mai) | <a href="tel:0956292488">095-629-2488</a> (Chonburi)</p>
+<p style="margin:0;"><strong>Phone:</strong> <a href="tel:0629964994">062-996-4994</a> (Khon Kaen) | <a href="tel:0936415623">093-641-5623</a> (Chiang Mai) | <a href="tel:0956292448">095-629-2448</a> (Chonburi)</p>
 </div>
 <!-- /wp:html -->
 
@@ -1035,7 +1035,7 @@ $en_contact_content = '
 <!-- wp:column -->
 <div class="wp-block-column" style="text-align:center;">
 <h3 class="wp-block-heading">Chonburi</h3>
-<p><a href="tel:0956292488"><strong>095-629-2488</strong></a></p>
+<p><a href="tel:0956292448"><strong>095-629-2448</strong></a></p>
 <p style="font-size:0.85rem;color:#666;">Mon-Sat 08:00-18:00</p>
 </div>
 <!-- /wp:column -->
@@ -1582,7 +1582,7 @@ $en_pattaya_content = '
 </details>
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">Free Quote — Pattaya &amp; Chonburi Bird Control</h3>
-<a href="tel:0956292488" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 095-629-2488</a>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 095-629-2448</a>
 <p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/contact/" style="color:#fff;">📋 Request Free Quote</a></p>
 </div>
 </div>
@@ -1733,7 +1733,7 @@ $en_seo = array(
     ),
     'en/pattaya' => array(
         'title' => 'Bird Net Installation Pattaya & Jomtien — Seafront Condo Pigeon Net | Birds Go Away',
-        'desc'  => 'Salt-resistant HDPE bird netting & SUS304 stainless steel spikes for Pattaya & Jomtien beachfront condos, hotels & villas. Zero view obstruction, 3-year warranty. Call 095-629-2488',
+        'desc'  => 'Salt-resistant HDPE bird netting & SUS304 stainless steel spikes for Pattaya & Jomtien beachfront condos, hotels & villas. Zero view obstruction, 3-year warranty. Call 095-629-2448',
         'focus' => 'bird net Pattaya',
     ),
     'en/chiang-mai' => array(

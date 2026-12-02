@@ -228,7 +228,7 @@ $seo_expansion_pages = array(
         'title' => 'ตาข่ายกันนก ระยอง',
         'seo'   => array(
             'title' => 'ตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง โรงงาน EEC รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการติดตั้งตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง นิคมพัฒนา อีสเทิร์นซีบอร์ด เหมาะกับโรงงาน โกดัง คอนโด บ้าน ทีม Safety ครบชุด รับประกัน 3 ปี โทร 095-629-2488',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง นิคมพัฒนา อีสเทิร์นซีบอร์ด เหมาะกับโรงงาน โกดัง คอนโด บ้าน ทีม Safety ครบชุด รับประกัน 3 ปี โทร 095-629-2448',
             'focus' => 'ตาข่ายกันนก ระยอง',
         ),
         'content' => '
@@ -282,7 +282,7 @@ $seo_expansion_pages = array(
 <div style="margin:2.5rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก ระยอง และ EEC</h3>
 <p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">นัดวิศวกรเข้าสำรวจหน้างานโรงงาน โกดัง หรือที่พักอาศัยในระยองได้ฟรี</p>
-<a href="tel:0956292488" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 095-629-2488</a>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 095-629-2448</a>
 <p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาฟรี</a></p>
 </div>
 </div>
@@ -294,7 +294,7 @@ $seo_expansion_pages = array(
         'title' => 'ตาข่ายกันนก พัทยา',
         'seo'   => array(
             'title' => 'ตาข่ายกันนก พัทยา จอมเทียน ศรีราชา คอนโดริมทะเล รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการติดตาข่ายกันนก พัทยา จอมเทียน นาเกลือ ศรีราชา คอนโดริมทะเล โรงแรม รีสอร์ท ทนลมทะเล ไม่บังวิวทะเล หนามกันนก SUS304 ไม่เป็นสนิม รับประกัน 3 ปี โทร 095-629-2488',
+            'desc'  => 'บริการติดตาข่ายกันนก พัทยา จอมเทียน นาเกลือ ศรีราชา คอนโดริมทะเล โรงแรม รีสอร์ท ทนลมทะเล ไม่บังวิวทะเล หนามกันนก SUS304 ไม่เป็นสนิม รับประกัน 3 ปี โทร 095-629-2448',
             'focus' => 'ตาข่ายกันนก พัทยา',
         ),
         'content' => '
@@ -347,7 +347,7 @@ $seo_expansion_pages = array(
 <div style="margin:2.5rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! ตาข่ายกันนก พัทยา จอมเทียน</h3>
 <p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">ส่งรูประเบียงคอนโดหรืออาคารมาทาง LINE เพื่อรับใบเสนอราคาฟรีได้เลย</p>
-<a href="tel:0956292488" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 095-629-2488</a>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 095-629-2448</a>
 <p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาฟรี</a></p>
 </div>
 </div>

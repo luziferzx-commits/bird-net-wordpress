@@ -897,7 +897,7 @@ $home_content = '
 <!-- wp:column -->
 <div class="wp-block-column" style="text-align:center;border:1px solid rgba(255,255,255,0.06);">
 <h3 class="wp-block-heading">ชลบุรี</h3>
-<p><a href="tel:0956292488"><strong>095-629-2488</strong></a> — คุณแม็ก</p>
+<p><a href="tel:0956292448"><strong>095-629-2448</strong></a> — คุณแม็ก</p>
 </div>
 <!-- /wp:column -->
 </div>
@@ -1537,7 +1537,7 @@ $about_content = '
 <!-- wp:column -->
 <div class="wp-block-column" style="text-align:center;border:1px solid rgba(255,255,255,0.06);">
 <h3 class="wp-block-heading">ชลบุรี</h3>
-<p><a href="tel:0956292488"><strong>095-629-2488</strong></a> — คุณแม็ก</p>
+<p><a href="tel:0956292448"><strong>095-629-2448</strong></a> — คุณแม็ก</p>
 </div>
 <!-- /wp:column -->
 </div>
@@ -1588,8 +1588,8 @@ $contact_content = '
 <strong style="font-size:1rem;color:#E8792E;">088-951-4924</strong> <span style="color:#888;font-size:0.8rem;">— คุณวีวี่ (ส่วนกลาง)</span></a>
 <a href="tel:0936415623" style="display:block;text-decoration:none;color:#1B4D5C;background:#fff;padding:12px 16px;border-radius:10px;border:1px solid #e2e8f0;">
 <strong style="font-size:1rem;color:#E8792E;">093-641-5623</strong> <span style="color:#888;font-size:0.8rem;">— คุณต๊ะ (เชียงใหม่)</span></a>
-<a href="tel:0956292488" style="display:block;text-decoration:none;color:#1B4D5C;background:#fff;padding:12px 16px;border-radius:10px;border:1px solid #e2e8f0;">
-<strong style="font-size:1rem;color:#E8792E;">095-629-2488</strong> <span style="color:#888;font-size:0.8rem;">— คุณแม็ก (ชลบุรี)</span></a>
+<a href="tel:0956292448" style="display:block;text-decoration:none;color:#1B4D5C;background:#fff;padding:12px 16px;border-radius:10px;border:1px solid #e2e8f0;">
+<strong style="font-size:1rem;color:#E8792E;">095-629-2448</strong> <span style="color:#888;font-size:0.8rem;">— คุณแม็ก (ชลบุรี)</span></a>
 </div>
 </div>
 
@@ -2086,7 +2086,7 @@ $chonburi_content = '
 <div style="margin:2.5rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">ปรึกษาฟรี! ประเมินราคาตาข่ายกันนก ชลบุรี</h3>
 <p style="color:#ccc;margin:0 0 16px;font-size:0.9rem;">ส่งรูปหน้างานมาทาง LINE หรือโทรหาเราได้เลย</p>
-<a href="tel:0956292488" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.1rem;">📞 โทรเลย 095-629-2488</a>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.1rem;">📞 โทรเลย 095-629-2448</a>
 <p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a></p>
 </div>
 </div>
@@ -2495,7 +2495,7 @@ $seo_data = array(
     ),
     'contact' => array(
         'title' => 'ติดต่อขอใบเสนอราคา ตาข่ายกันนก ประเมินหน้างานฟรี | Birds Go Away',
-        'desc'  => 'ปรึกษาแก้ปัญหานกพิราบฟรี ส่งรูปหน้างานประเมินราคาทันทีทาง LINE: phanupong_oil หรือโทร 062-996-4994 (ขอนแก่น/อีสาน) 088-951-4924 (กรุงเทพฯ) 093-641-5623 (เชียงใหม่) 095-629-2488 (ชลบุรี)',
+        'desc'  => 'ปรึกษาแก้ปัญหานกพิราบฟรี ส่งรูปหน้างานประเมินราคาทันทีทาง LINE: phanupong_oil หรือโทร 062-996-4994 (ขอนแก่น/อีสาน) 088-951-4924 (กรุงเทพฯ) 093-641-5623 (เชียงใหม่) 095-629-2448 (ชลบุรี)',
         'focus' => 'ติดต่อตาข่ายกันนก',
     ),
     'faq' => array(
@@ -2520,7 +2520,7 @@ $seo_data = array(
     ),
     'chonburi' => array(
         'title' => 'ตาข่ายกันนก ชลบุรี ศรีราชา บางแสน พัทยา รับประกัน 3 ปี | Birds Go Away',
-        'desc'  => 'บริการติดตั้งตาข่ายกันนก ชลบุรี บางแสน ศรีราชา พัทยา อมตะนคร แหลมฉบัง ทนไอทะเล ไม่เป็นสนิม รับประกัน 3 ปี คอนโด โรงงาน โกดัง ประเมินหน้างานฟรี โทร 095-629-2488',
+        'desc'  => 'บริการติดตั้งตาข่ายกันนก ชลบุรี บางแสน ศรีราชา พัทยา อมตะนคร แหลมฉบัง ทนไอทะเล ไม่เป็นสนิม รับประกัน 3 ปี คอนโด โรงงาน โกดัง ประเมินหน้างานฟรี โทร 095-629-2448',
         'focus' => 'ตาข่ายกันนก ชลบุรี',
     ),
     'service-hdpe' => array(
@@ -2638,6 +2638,30 @@ update_option('wpseo', array_merge(
     )
 ));
 
+// Targeted phone fix: ensure existing DB pages/posts (display text & tel: buttons) use 095-629-2448 instead of 095-629-2488
+$all_existing_items = get_posts(array(
+    'post_type'      => array('page', 'post'),
+    'post_status'    => 'any',
+    'posts_per_page' => -1,
+));
+$phone_fixed_count = 0;
+foreach ($all_existing_items as $item) {
+    $old = $item->post_content;
+    if (strpos($old, '095-629-2488') !== false || strpos($old, '0956292488') !== false || strpos($old, '+66956292488') !== false) {
+        $new = str_replace(
+            array('095-629-2488', '0956292488', '+66956292488'),
+            array('095-629-2448', '0956292448', '+66956292448'),
+            $old
+        );
+        wp_update_post(array('ID' => $item->ID, 'post_content' => $new));
+        $phone_fixed_count++;
+        echo "Updated Chonburi phone number on: {$item->post_title} (ID: {$item->ID})\n";
+    }
+}
+if ($phone_fixed_count > 0) {
+    echo "Fixed Chonburi phone number across {$phone_fixed_count} existing pages/posts\n";
+}
+
 // Enforce clean evergreen SEO permalink structure (/%postname%/) and flush rewrite rules + sitemap cache
 if (get_option('permalink_structure') !== '/%postname%/') {
     update_option('permalink_structure', '/%postname%/');
@@ -2661,7 +2685,7 @@ if ($home_page) {
         'description' => 'บริการติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ สำหรับคอนโด บ้าน อาคาร และโรงงาน รับประกัน 3 ปี',
         'url' => $site_url . '/',
         'image' => $assets_base . '/fb-cover.webp',
-        'telephone' => ['+66629964994', '+66889514924', '+66936415623', '+66956292488'],
+        'telephone' => ['+66629964994', '+66889514924', '+66936415623', '+66956292448'],
         'address' => array(
             '@type' => 'PostalAddress',
             'streetAddress' => '88/38 หมู่บ้าน Klever ซอย5 ต.บ้านเป็ด',

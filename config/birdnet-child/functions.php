@@ -430,7 +430,7 @@ function birdnet_schema_jsonld() {
                     array('@type' => 'ContactPoint', 'telephone' => '+66629964994', 'contactType' => 'customer service', 'areaServed' => 'TH', 'availableLanguage' => array('Thai', 'English')),
                     array('@type' => 'ContactPoint', 'telephone' => '+66889514924', 'contactType' => 'sales', 'areaServed' => 'TH', 'availableLanguage' => array('Thai', 'English')),
                     array('@type' => 'ContactPoint', 'telephone' => '+66936415623', 'contactType' => 'sales', 'areaServed' => 'Chiang Mai', 'availableLanguage' => array('Thai')),
-                    array('@type' => 'ContactPoint', 'telephone' => '+66956292488', 'contactType' => 'sales', 'areaServed' => 'Chonburi', 'availableLanguage' => array('Thai')),
+                    array('@type' => 'ContactPoint', 'telephone' => '+66956292448', 'contactType' => 'sales', 'areaServed' => 'Chonburi', 'availableLanguage' => array('Thai')),
                 ),
                 'sameAs' => array(
                     $fb_url,
@@ -871,10 +871,10 @@ function birdnet_custom_footer() {
             </div>
             <div class="footer-col">
                 <h4><?php echo $is_en ? 'Contact Us' : 'ติดต่อเรา'; ?></h4>
-                <p><strong><?php echo $is_en ? 'Khon Kaen:' : 'ขอนแก่น:'; ?></strong> 062-996-4994<br>
-                <strong><?php echo $is_en ? 'Wiwi (Central):' : 'วีวี่ (ส่วนกลาง):'; ?></strong> 088-951-4924<br>
-                <strong><?php echo $is_en ? 'Chiang Mai:' : 'เชียงใหม่:'; ?></strong> 093-641-5623<br>
-                <strong><?php echo $is_en ? 'Chonburi:' : 'ชลบุรี:'; ?></strong> 095-629-2488</p>
+                <p><strong><?php echo $is_en ? 'Khon Kaen:' : 'ขอนแก่น:'; ?></strong> <a href="tel:0629964994">062-996-4994</a><br>
+                <strong><?php echo $is_en ? 'Wiwi (Central):' : 'วีวี่ (ส่วนกลาง):'; ?></strong> <a href="tel:0889514924">088-951-4924</a><br>
+                <strong><?php echo $is_en ? 'Chiang Mai:' : 'เชียงใหม่:'; ?></strong> <a href="tel:0936415623">093-641-5623</a><br>
+                <strong><?php echo $is_en ? 'Chonburi:' : 'ชลบุรี:'; ?></strong> <a href="tel:0956292448">095-629-2448</a></p>
                 <p style="margin-top:8px;">LINE: <a href="https://line.me/ti/p/~phanupong_oil">phanupong_oil</a></p>
                 <div style="margin-top:12px;display:flex;gap:10px;">
                     <a href="https://www.facebook.com/share/1ZAXHsxCft/?mibextid=wwXIfr" target="_blank" rel="noopener" style="color:#fff;text-decoration:none;font-size:1.2rem;" aria-label="Facebook" title="Facebook">📘</a>
@@ -1364,7 +1364,7 @@ function birdnet_llms_txt() {
     echo "- Warranty: 3-Year Installation Warranty (รับประกันงานติดตั้ง 3 ปี ซ่อมฟรี)\n";
     echo "- Starting Price: 350 THB / sq.m. (ราคาเริ่มต้น 350 บาท/ตร.ม.) — Free on-site survey & LINE photo quote\n";
     echo "- Head Office: 88/38 Klever Village Soi 5, Ban Pet, Mueang Khon Kaen 40000, Thailand\n";
-    echo "- Contact Phones: Khon Kaen/Isan 062-996-4994 | Bangkok/Central 088-951-4924 | Chiang Mai/North 093-641-5623 | Chonburi/East 095-629-2488\n";
+    echo "- Contact Phones: Khon Kaen/Isan 062-996-4994 | Bangkok/Central 088-951-4924 | Chiang Mai/North 093-641-5623 | Chonburi/East 095-629-2448\n";
     echo "- LINE Official: https://line.me/ti/p/~phanupong_oil (ID: phanupong_oil)\n";
     echo "- Email: birdsgoaway.th@gmail.com\n\n";
     echo "## Core Services\n";

@@ -637,7 +637,7 @@ if ! wp core is-installed --path=/var/www/html --allow-root 2>/dev/null; then
 <!-- wp:column {"width":"33.33%"} -->
 <div class="wp-block-column" style="flex-basis:33.33%;text-align:center;">
 <h3>ชลบุรี</h3>
-<p style="font-size:1.3rem;font-weight:700;color:#f97316;"><a href="tel:0956292488" style="color:#f97316;">095-629-2488</a></p>
+<p style="font-size:1.3rem;font-weight:700;color:#f97316;"><a href="tel:0956292448" style="color:#f97316;">095-629-2448</a></p>
 <p>สาขาชลบุรี<br>พร้อมให้บริการภาคตะวันออก</p>
 </div>
 <!-- /wp:column -->
@@ -1442,7 +1442,7 @@ if ! wp core is-installed --path=/var/www/html --allow-root 2>/dev/null; then
 <tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">บริการ</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">ตาข่ายกันนก, หนามกันนก, เจลไล่นก, ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</td></tr>
 <tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">พื้นที่ให้บริการ</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">ขอนแก่น, เชียงใหม่, ชลบุรี (และพื้นที่ใกล้เคียง)</td></tr>
 <tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">ที่อยู่</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">88/38, ขอนแก่น, ประเทศไทย</td></tr>
-<tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">โทรศัพท์</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">062-996-4994 / 093-641-5623 / 095-629-2488</td></tr>
+<tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">โทรศัพท์</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">062-996-4994 / 093-641-5623 / 095-629-2448</td></tr>
 <tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">LINE</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">phanupong_oil / phanupong_oil</td></tr>
 <tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">อีเมล</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">admin@birdsgoaway.com</td></tr>
 <tr><td style="padding:12px;border-bottom:1px solid #e2e8f0;font-weight:600;">Facebook</td><td style="padding:12px;border-bottom:1px solid #e2e8f0;">ตาข่ายกันนก by Birds Go Away (3,000+ Followers)</td></tr>
@@ -1503,7 +1503,7 @@ ${FORM_SHORTCODE}
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>📞 <strong>ชลบุรี:</strong> <a href=\"tel:0956292488\">095-629-2488</a></p>
+<p>📞 <strong>ชลบุรี:</strong> <a href=\"tel:0956292448\">095-629-2448</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
