@@ -378,8 +378,8 @@ function birdnet_schema_jsonld() {
     $cover_url = $site_url . '/wp-content/uploads/birdnet-assets/fb-cover.webp';
     $fb_url = 'https://www.facebook.com/people/%E0%B8%95%E0%B8%B2%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%81-%E0%B8%82%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-by-Birds-Go-Away/61554258339668/';
 
-    $served_cities_th = array('ขอนแก่น', 'กรุงเทพมหานคร', 'นนทบุรี', 'ปทุมธานี', 'สมุทรปราการ', 'เชียงใหม่', 'พิษณุโลก', 'ชลบุรี', 'พัทยา', 'ระยอง', 'นครราชสีมา', 'อุดรธานี', 'มหาสารคาม', 'ร้อยเอ็ด', 'ภูเก็ต');
-    $served_cities_en = array('Khon Kaen', 'Bangkok', 'Nonthaburi', 'Pathum Thani', 'Samut Prakan', 'Chiang Mai', 'Phitsanulok', 'Chonburi', 'Pattaya', 'Rayong', 'Nakhon Ratchasima', 'Udon Thani', 'Phuket', 'Thailand');
+    $served_cities_th = array('ขอนแก่น', 'กรุงเทพมหานคร', 'นนทบุรี', 'ปทุมธานี', 'สมุทรปราการ', 'อยุธยา', 'สระบุรี', 'เชียงใหม่', 'เชียงราย', 'ลำพูน', 'พิษณุโลก', 'ชลบุรี', 'พัทยา', 'ระยอง', 'หัวหิน', 'นครราชสีมา', 'อุดรธานี', 'มหาสารคาม', 'อุบลราชธานี', 'ภูเก็ต');
+    $served_cities_en = array('Khon Kaen', 'Bangkok', 'Nonthaburi', 'Pathum Thani', 'Samut Prakan', 'Ayutthaya', 'Saraburi', 'Chiang Mai', 'Chiang Rai', 'Lamphun', 'Phitsanulok', 'Chonburi', 'Pattaya', 'Rayong', 'Hua Hin', 'Nakhon Ratchasima', 'Udon Thani', 'Ubon Ratchathani', 'Phuket', 'Thailand');
     $area_served_nodes = array();
     foreach (($is_en ? $served_cities_en : $served_cities_th) as $city) {
         $area_served_nodes[] = array('@type' => 'City', 'name' => $city);
@@ -471,7 +471,7 @@ function birdnet_schema_jsonld() {
         $breadcrumb_items[] = array('@type' => 'ListItem', 'position' => 3, 'name' => get_the_title(), 'item' => str_replace('http://', 'https://', get_permalink()));
     } elseif (!is_front_page() && is_page()) {
         $service_slugs = array('service-hdpe', 'service-spikes', 'service-gel', 'service-solar', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home', 'bird-net-price');
-        $regional_slugs = array('khon-kaen', 'chiang-mai', 'chonburi', 'bangkok', 'korat', 'udon-thani', 'rayong', 'pattaya', 'phuket', 'nonthaburi-pathumthani', 'samut-prakan', 'phitsanulok', 'maha-sarakham');
+        $regional_slugs = array('khon-kaen', 'chiang-mai', 'chiang-rai-lamphun', 'chonburi', 'bangkok', 'korat', 'udon-thani', 'ubon-ratchathani', 'rayong', 'pattaya', 'phuket', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'hua-hin-prachuap', 'phitsanulok', 'maha-sarakham');
         if (in_array($post_slug, $service_slugs, true) || in_array($post_slug, $regional_slugs, true)) {
             $breadcrumb_items[] = array(
                 '@type' => 'ListItem',
@@ -520,6 +520,37 @@ function birdnet_schema_jsonld() {
             ),
         ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         echo '<script type="application/ld+json">' . $article_schema . '</script>' . "\n";
+
+        // HowTo schema on step-by-step guide articles containing ordered <ol> steps
+        $raw_post = get_post_field('post_content', $pid);
+        if ($raw_post && stripos($raw_post, '<ol') !== false && preg_match('/<ol[^>]*>(.*?)<\/ol>/is', $raw_post, $ol_match)) {
+            if (preg_match_all('/<li[^>]*>(.*?)<\/li>/is', $ol_match[1], $li_matches) && count($li_matches[1]) >= 3) {
+                $steps = array();
+                $step_pos = 1;
+                foreach ($li_matches[1] as $li_html) {
+                    $step_text = trim(preg_replace('/\s+/', ' ', wp_strip_all_tags($li_html)));
+                    if ($step_text !== '') {
+                        $steps[] = array(
+                            '@type' => 'HowToStep',
+                            'position' => $step_pos++,
+                            'name' => mb_substr($step_text, 0, 80),
+                            'text' => $step_text,
+                        );
+                    }
+                }
+                if (count($steps) >= 3) {
+                    $howto_schema = json_encode(array(
+                        '@context' => 'https://schema.org',
+                        '@type' => 'HowTo',
+                        'name' => get_the_title($pid),
+                        'description' => $post_desc,
+                        'image' => $article_img,
+                        'step' => $steps,
+                    ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+                    echo '<script type="application/ld+json">' . $howto_schema . '</script>' . "\n";
+                }
+            }
+        }
     }
 
     // Service + Offer schema on service & use-case landing pages
@@ -942,14 +973,18 @@ function birdnet_custom_footer() {
                     <a href="/bangkok/">กรุงเทพฯ</a> ·
                     <a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี</a> ·
                     <a href="/samut-prakan/">สมุทรปราการ</a> ·
+                    <a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี</a> ·
                     <a href="/chiang-mai/">เชียงใหม่</a> ·
+                    <a href="/chiang-rai-lamphun/">เชียงราย-ลำพูน</a> ·
                     <a href="/phitsanulok/">พิษณุโลก</a> ·
                     <a href="/chonburi/">ชลบุรี</a> ·
                     <a href="/pattaya/">พัทยา</a> ·
                     <a href="/rayong/">ระยอง</a> ·
+                    <a href="/hua-hin-prachuap/">หัวหิน-ชะอำ</a> ·
                     <a href="/korat/">โคราช</a> ·
                     <a href="/udon-thani/">อุดรธานี</a> ·
                     <a href="/maha-sarakham/">มหาสารคาม-ร้อยเอ็ด</a> ·
+                    <a href="/ubon-ratchathani/">อุบลราชธานี</a> ·
                     <a href="/phuket/">ภูเก็ต-ภาคใต้</a>
                 </div>
                 <p style="margin-top:8px;color:#E8792E;font-weight:600;">🚀 บริการด่วนในพื้นที่ขอนแก่นและจังหวัดใกล้เคียง — นัดประเมินหน้างานได้ภายใน 24 ชม.</p>
@@ -1250,7 +1285,7 @@ function birdnet_custom_sitemap() {
         if ($page->post_name === 'en' && (int) $page->post_parent === 0) continue;
         $url = str_replace('http://', 'https://', get_permalink($page->ID));
         $mod = get_the_modified_date('Y-m-d', $page->ID);
-        $priority = in_array($page->post_name, array('services', 'bird-net-price', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'chiang-mai', 'phitsanulok', 'chonburi', 'pattaya', 'rayong', 'korat', 'udon-thani', 'maha-sarakham', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
+        $priority = in_array($page->post_name, array('services', 'bird-net-price', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
         if (isset($page_images[$page->post_name])) {
             echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
@@ -1382,14 +1417,18 @@ function birdnet_llms_txt() {
     echo "- [กรุงเทพฯ และปริมณฑล (Bangkok)]({$site}/bangkok/)\n";
     echo "- [นนทบุรี ปทุมธานี รังสิต]({$site}/nonthaburi-pathumthani/)\n";
     echo "- [สมุทรปราการ บางนา บางพลี]({$site}/samut-prakan/)\n";
+    echo "- [อยุธยา สระบุรี นิคมฯ โรจนะ ไฮเทค บางปะอิน]({$site}/ayutthaya-saraburi/)\n";
     echo "- [เชียงใหม่ ลำพูน ภาคเหนือ]({$site}/chiang-mai/)\n";
+    echo "- [เชียงราย ลำพูน ลำปาง ภาคเหนือตอนบน]({$site}/chiang-rai-lamphun/)\n";
     echo "- [พิษณุโลก ภาคเหนือตอนล่าง]({$site}/phitsanulok/)\n";
     echo "- [ชลบุรี ศรีราชา บางแสน]({$site}/chonburi/)\n";
     echo "- [พัทยา จอมเทียน คอนโดริมทะเล]({$site}/pattaya/)\n";
     echo "- [ระยอง นิคมฯ EEC]({$site}/rayong/)\n";
+    echo "- [หัวหิน ชะอำ เพชรบุรี คอนโดริมทะเล]({$site}/hua-hin-prachuap/)\n";
     echo "- [นครราชสีมา โคราช ปากช่อง]({$site}/korat/)\n";
     echo "- [อุดรธานี หนองคาย อีสานตอนบน]({$site}/udon-thani/)\n";
     echo "- [มหาสารคาม ร้อยเอ็ด กาฬสินธุ์]({$site}/maha-sarakham/)\n";
+    echo "- [อุบลราชธานี ศรีสะเกษ สุรินทร์ อีสานใต้]({$site}/ubon-ratchathani/)\n";
     echo "- [ภูเก็ต หาดใหญ่ ภาคใต้]({$site}/phuket/)\n\n";
     echo "## English Service Pages (Expats & International Clients)\n";
     echo "- [Bird Net Installation Thailand (EN Home)]({$site}/en/home/)\n";
@@ -1420,9 +1459,12 @@ function birdnet_get_topic_image($slug) {
         'bird-net-for-cat-and-bird'           => array($assets . '/new-netting-condo.jpg', 'ตาข่ายกันนก HDPE 2500D ขึงตึงระเบียงคอนโด กันนกและเพิ่มความปลอดภัย'),
         'pigeon-mite-allergies-home'          => array($assets . '/before-install.webp', 'แก้ปัญหาขี้นกพิราบและไรนกพิราบบนระเบียงและใต้หลังคา'),
         'bird-control-hotel-hospital-temple'  => array($assets . '/birdnet-15.webp', 'ติดตั้งตาข่ายกันนกอาคารขนาดใหญ่ โรงแรม โรงพยาบาล และหน่วยงานราชการ'),
-        'danger-of-pigeon-droppings'          => array($assets . '/before-install.webp', 'อันตรายจากมูลนกพิราบและวิธีป้องกันถาวรด้วยตาข่ายกันนก'),
-        'how-to-get-rid-of-pigeons'           => array($assets . '/after-install.webp', 'วิธีไล่นกพิราบถาวรด้วยตาข่ายกันนก HDPE และหนามสแตนเลส'),
-        'bird-net-pricing-guide'              => array($assets . '/team-balcony-net.webp', 'ประเมินราคาติดตั้งตาข่ายกันนกเริ่มต้น 350 บาทต่อตารางเมตร'),
+        'danger-of-pigeon-droppings'            => array($assets . '/before-install.webp', 'อันตรายจากมูลนกพิราบและวิธีป้องกันถาวรด้วยตาข่ายกันนก'),
+        'how-to-get-rid-of-pigeons'             => array($assets . '/after-install.webp', 'วิธีไล่นกพิราบถาวรด้วยตาข่ายกันนก HDPE และหนามสแตนเลส'),
+        'bird-net-pricing-guide'                => array($assets . '/new-netting-balcony.jpg', 'ประเมินราคาติดตั้งตาข่ายกันนกเริ่มต้น 350 บาทต่อตารางเมตร'),
+        'bird-net-for-townhome-and-shophouse'   => array($assets . '/new-netting-commercial.jpg', 'ติดตั้งตาข่ายกันนกอาคารพาณิชย์ ตึกแถว และดาดฟ้า Birds Go Away'),
+        'pigeon-droppings-damage-car-paint-roof'=> array($assets . '/birdnet-03.webp', 'ติดตาข่ายกันนกโรงจอดรถ ป้องกันขี้นกพิราบกัดสีรถและหลังคาเมทัลชีท'),
+        'bird-net-warranty-maintenance-guide'   => array($assets . '/new-netting-corner.jpg', 'ดูแลรักษาตาข่ายกันนก HDPE 2500D ให้ทนแดดฝนได้นาน 6-7 ปีขึ้นไป'),
     );
     return $map[$slug] ?? null;
 }
@@ -1481,6 +1523,10 @@ function birdnet_enhance_blog_and_posts($content) {
             'phuket'                 => 'ภูเก็ต และภาคใต้',
             'nonthaburi-pathumthani' => 'นนทบุรี ปทุมธานี รังสิต',
             'samut-prakan'           => 'สมุทรปราการ บางนา บางพลี',
+            'ayutthaya-saraburi'     => 'อยุธยา สระบุรี นิคมฯ โรจนะ-ไฮเทค',
+            'hua-hin-prachuap'       => 'หัวหิน ชะอำ เพชรบุรี',
+            'ubon-ratchathani'       => 'อุบลราชธานี อีสานใต้',
+            'chiang-rai-lamphun'     => 'เชียงราย ลำพูน ลำปาง',
             'phitsanulok'            => 'พิษณุโลก ภาคเหนือตอนล่าง',
             'maha-sarakham'          => 'มหาสารคาม ร้อยเอ็ด กาฬสินธุ์',
             'pigeon-control-home'    => 'บ้านเดี่ยว ทาวน์โฮม และโรงจอดรถ',
@@ -1494,7 +1540,7 @@ function birdnet_enhance_blog_and_posts($content) {
         );
         if (!$is_en && isset($gallery_pages[$slug])) {
             $loc = $gallery_pages[$slug];
-            $photos = ($slug === 'rayong' || $slug === 'samut-prakan')
+            $photos = in_array($slug, array('rayong', 'samut-prakan', 'ayutthaya-saraburi'), true)
                 ? array(
                     array($assets . '/birdnet-20.webp', "ติดตั้งตาข่ายกันนก โรงงานและโกดัง {$loc}", 'ตาข่ายกันนกโรงงาน-โกดัง มาตรฐาน GMP'),
                     array($assets . '/birdnet-18.webp', "ติดตั้งตาข่ายกันนกและหนามกันนก {$loc}", 'ทีมช่าง Safety & มาตรฐานอุตสาหกรรม'),
@@ -1526,6 +1572,44 @@ function birdnet_enhance_blog_and_posts($content) {
                 . '<figure class="birdnet-showcase-card"><img src="' . esc_url($assets . '/new-spikes-closeup.jpg') . '" alt="SUS304 stainless steel bird spikes installation in ' . esc_attr($loc) . '" width="400" height="240" loading="lazy" decoding="async" /><figcaption>Rust-Proof SUS304 Bird Spikes</figcaption></figure>'
                 . '</div></section>';
             $content .= $showcase;
+        }
+    }
+
+    // Local SEO Neighbor Mesh: cross-link geographically nearby provinces & key service pages on every TH regional page
+    if (is_page() && !birdnet_is_english()) {
+        $reg_slug = get_post_field('post_name', get_the_ID());
+        $neighbor_mesh = array(
+            'khon-kaen'              => array('/maha-sarakham/' => 'มหาสารคาม-ร้อยเอ็ด', '/udon-thani/' => 'อุดรธานี', '/korat/' => 'นครราชสีมา (โคราช)', '/ubon-ratchathani/' => 'อุบลราชธานี'),
+            'korat'                  => array('/khon-kaen/' => 'ขอนแก่น', '/ubon-ratchathani/' => 'อุบลราชธานี', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/bangkok/' => 'กรุงเทพฯ'),
+            'udon-thani'             => array('/khon-kaen/' => 'ขอนแก่น', '/maha-sarakham/' => 'มหาสารคาม-ร้อยเอ็ด', '/korat/' => 'โคราช', '/ubon-ratchathani/' => 'อุบลราชธานี'),
+            'maha-sarakham'          => array('/khon-kaen/' => 'ขอนแก่น', '/udon-thani/' => 'อุดรธานี', '/ubon-ratchathani/' => 'อุบลราชธานี', '/korat/' => 'โคราช'),
+            'ubon-ratchathani'       => array('/korat/' => 'โคราช', '/maha-sarakham/' => 'มหาสารคาม-ร้อยเอ็ด', '/khon-kaen/' => 'ขอนแก่น', '/udon-thani/' => 'อุดรธานี'),
+            'bangkok'                => array('/nonthaburi-pathumthani/' => 'นนทบุรี-ปทุมธานี', '/samut-prakan/' => 'สมุทรปราการ-บางนา', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/hua-hin-prachuap/' => 'หัวหิน-ชะอำ'),
+            'nonthaburi-pathumthani' => array('/bangkok/' => 'กรุงเทพฯ', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/samut-prakan/' => 'สมุทรปราการ', '/chonburi/' => 'ชลบุรี'),
+            'samut-prakan'           => array('/bangkok/' => 'กรุงเทพฯ', '/chonburi/' => 'ชลบุรี', '/pattaya/' => 'พัทยา', '/rayong/' => 'ระยอง-EEC'),
+            'ayutthaya-saraburi'     => array('/nonthaburi-pathumthani/' => 'นนทบุรี-ปทุมธานี', '/bangkok/' => 'กรุงเทพฯ', '/korat/' => 'โคราช', '/phitsanulok/' => 'พิษณุโลก'),
+            'chiang-mai'             => array('/chiang-rai-lamphun/' => 'เชียงราย-ลำพูน-ลำปาง', '/phitsanulok/' => 'พิษณุโลก', '/bangkok/' => 'กรุงเทพฯ', '/khon-kaen/' => 'ขอนแก่น'),
+            'chiang-rai-lamphun'     => array('/chiang-mai/' => 'เชียงใหม่', '/phitsanulok/' => 'พิษณุโลก', '/bangkok/' => 'กรุงเทพฯ', '/khon-kaen/' => 'ขอนแก่น'),
+            'phitsanulok'            => array('/chiang-mai/' => 'เชียงใหม่', '/chiang-rai-lamphun/' => 'เชียงราย-ลำพูน', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/khon-kaen/' => 'ขอนแก่น'),
+            'chonburi'               => array('/pattaya/' => 'พัทยา-จอมเทียน', '/rayong/' => 'ระยอง-EEC', '/samut-prakan/' => 'สมุทรปราการ-บางนา', '/bangkok/' => 'กรุงเทพฯ'),
+            'pattaya'                => array('/chonburi/' => 'ชลบุรี-ศรีราชา', '/rayong/' => 'ระยอง-EEC', '/hua-hin-prachuap/' => 'หัวหิน-ชะอำ', '/phuket/' => 'ภูเก็ต-ภาคใต้'),
+            'rayong'                 => array('/chonburi/' => 'ชลบุรี', '/pattaya/' => 'พัทยา', '/samut-prakan/' => 'สมุทรปราการ', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี'),
+            'hua-hin-prachuap'       => array('/bangkok/' => 'กรุงเทพฯ', '/pattaya/' => 'พัทยา', '/phuket/' => 'ภูเก็ต-ภาคใต้', '/chonburi/' => 'ชลบุรี'),
+            'phuket'                 => array('/hua-hin-prachuap/' => 'หัวหิน-ชะอำ', '/pattaya/' => 'พัทยา', '/bangkok/' => 'กรุงเทพฯ', '/chiang-mai/' => 'เชียงใหม่'),
+        );
+        if (isset($neighbor_mesh[$reg_slug])) {
+            $mesh_html = '<section class="birdnet-seo-hub" aria-label="พื้นที่ให้บริการใกล้เคียง">'
+                . '<h3>พื้นที่ให้บริการใกล้เคียง &amp; เช็กราคาติดตั้ง</h3>'
+                . '<div class="birdnet-hub-chips">';
+            foreach ($neighbor_mesh[$reg_slug] as $n_url => $n_label) {
+                $mesh_html .= '<a href="' . esc_url($n_url) . '">📍 ตาข่ายกันนก ' . esc_html($n_label) . '</a>';
+            }
+            $mesh_html .= '<a href="/bird-net-price/">🧮 คำนวณราคาเบื้องต้น</a>'
+                . '<a href="/condo-bird-net/">🏢 คอนโด/ระเบียง</a>'
+                . '<a href="/factory-bird-net/">🏭 โรงงาน/โกดัง GMP</a>'
+                . '<a href="/pigeon-control-home/">🏠 บ้าน/โรงจอดรถ</a>'
+                . '</div></section>';
+            $content .= $mesh_html;
         }
     }
 
@@ -1562,14 +1646,18 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/bangkok/">กรุงเทพฯ</a>'
             . '<a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี</a>'
             . '<a href="/samut-prakan/">สมุทรปราการ-บางนา</a>'
+            . '<a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี</a>'
             . '<a href="/chiang-mai/">เชียงใหม่</a>'
+            . '<a href="/chiang-rai-lamphun/">เชียงราย-ลำพูน</a>'
             . '<a href="/phitsanulok/">พิษณุโลก</a>'
             . '<a href="/chonburi/">ชลบุรี</a>'
             . '<a href="/pattaya/">พัทยา</a>'
             . '<a href="/rayong/">ระยอง-EEC</a>'
+            . '<a href="/hua-hin-prachuap/">หัวหิน-ชะอำ</a>'
             . '<a href="/korat/">นครราชสีมา (โคราช)</a>'
             . '<a href="/udon-thani/">อุดรธานี</a>'
             . '<a href="/maha-sarakham/">มหาสารคาม-ร้อยเอ็ด</a>'
+            . '<a href="/ubon-ratchathani/">อุบลราชธานี</a>'
             . '<a href="/phuket/">ภูเก็ต-ภาคใต้</a>'
             . '</div>';
         if ($posts_html !== '') {

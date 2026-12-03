@@ -5,7 +5,7 @@
  Author:       Birds Go Away Team
  Author URI:   https://birdsgoaway.com
  Template:     astra
- Version:      14.9.0
+ Version:      14.10.0
  Text Domain:  birdnet-child
 */
 
@@ -1006,8 +1006,8 @@ video {
 }
 
 .footer-bottom p {
-  font-size: 0.75rem !important;
-  color: rgba(255,255,255,0.5) !important;
+  font-size: 0.78rem !important;
+  color: rgba(255,255,255,0.82) !important;
 }
 
 @media (max-width: 768px) {
