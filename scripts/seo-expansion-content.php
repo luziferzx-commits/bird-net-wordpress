@@ -15,13 +15,13 @@ if (!defined('ABSPATH')) {
 }
 
 $seo_expansion_pages = array(
-    // 1. Bangkok & Vicinity
+    // 1. Bangkok & Vicinity (Out-of-area: Commercial / Factory 100,000+ THB projects only)
     'bangkok' => array(
-        'title' => 'ตาข่ายกันนก กรุงเทพฯ ปริมณฑล',
+        'title' => 'ตาข่ายกันนก โรงงาน โกดัง อาคารใหญ่ กรุงเทพฯ ปริมณฑล',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก กรุงเทพฯ ปริมณฑล คอนโด โรงงาน รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการรับติดตั้งตาข่ายกันนก กรุงเทพฯ นนทบุรี ปทุมธานี สมุทรปราการ ติดตาข่ายกันนกคอนโด ระเบียง บ้าน โรงงาน หนามกันนก SUS304 เริ่มต้น 350 บาท/ตร.ม. รับประกัน 3 ปี โทร 088-951-4924',
-            'focus' => 'ตาข่ายกันนก กรุงเทพ',
+            'title' => 'ตาข่ายกันนก โรงงาน โกดัง อาคารใหญ่ กรุงเทพฯ (งานโครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน โกดัง คลังสินค้า อาคารขนาดใหญ่ กรุงเทพฯ ปริมณฑล (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) ผ่าน GMP/HACCP ทีมโรยตัว SAFESIRI + วิศวกร กว. รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน กรุงเทพ',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -86,13 +86,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 2. Nakhon Ratchasima (Korat) — GSC Pos 4.3, 21 impr -> high-CTR title/desc upgrade
+    // 2. Nakhon Ratchasima (Korat) — Out-of-area: 100,000+ THB commercial/factory projects
     'korat' => array(
-        'title' => 'ตาข่ายกันนก นครราชสีมา (โคราช)',
+        'title' => 'ตาข่ายกันนก โรงงาน โครงการ นครราชสีมา (โคราช)',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก โคราช นครราชสีมา เริ่ม 350.-/ตร.ม. ประเมินฟรี ประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'รับติดตั้งตาข่ายกันนก โคราช นครราชสีมา ปากช่อง เขาใหญ่ สีคิ้ว สุรนารี เริ่มต้น 350 บาท/ตร.ม. หนามกันนก SUS304 เจลไล่นก โซลาร์เซลล์ วิศวกร กว. คุมงาน สำรวจฟรี โทร 062-996-4994',
-            'focus' => 'ตาข่ายกันนก โคราช',
+            'title' => 'ตาข่ายกันนก โรงงาน โกดัง โคราช นครราชสีมา (งานโครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน โกดัง รีสอร์ท อาคารขนาดใหญ่ นครราชสีมา โคราช ปากช่อง สุรนารี (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) วิศวกร กว. คุมงาน รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน โคราช',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -157,13 +157,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 3. Udon Thani & Upper Isan
+    // 3. Udon Thani & Upper Isan — Out-of-area: 100,000+ THB projects
     'udon-thani' => array(
-        'title' => 'ตาข่ายกันนก อุดรธานี',
+        'title' => 'ตาข่ายกันนก โรงงาน โครงการ อุดรธานี',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก อุดรธานี หนองคาย สกลนคร รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการติดตั้งตาข่ายกันนก อุดรธานี หนามกันนกสแตนเลส เจลไล่นก กันนกโซลาร์เซลล์ แก้ปัญหานกพิราบถาวร โดยทีมช่างวิศวกรอีสาน รับประกัน 3 ปี เริ่ม 350 บาท/ตร.ม. โทร 062-996-4994',
-            'focus' => 'ตาข่ายกันนก อุดรธานี',
+            'title' => 'ตาข่ายกันนก โรงงาน อาคารใหญ่ อุดรธานี (งานโครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก โรงงาน โกดัง มหาวิทยาลัย อาคารขนาดใหญ่ อุดรธานี หนองคาย สกลนคร (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) วิศวกร กว. คุมงาน รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน อุดรธานี',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -514,9 +514,18 @@ $seo_expansion_pages = array(
 <div style="max-width:860px;margin:2rem auto;">
 
 <div class="birdnet-calc-box" id="birdnet-calc-form">
-<h2 style="color:#1B4D5C;margin:0 0 0.75rem;font-size:1.25rem;">🧮 เครื่องคำนวณราคาติดตั้งตาข่ายกันนกเบื้องต้น</h2>
-<p style="font-size:0.88rem;color:#555;margin:0 0 1rem;">กรอกขนาดความกว้างและสูงของระเบียง/พื้นที่โดยประมาณ เพื่อดูงบประมาณเบื้องต้นทันที</p>
+<h2 style="color:#1B4D5C;margin:0 0 0.75rem;font-size:1.25rem;">🧮 เครื่องคำนวณราคาติดตั้งตาข่ายกันนก &amp; เช็กพื้นที่ให้บริการ</h2>
+<p style="font-size:0.88rem;color:#475569;margin:0 0 1rem;">เลือกจังหวัดหน้างานและขนาดพื้นที่โดยประมาณ เพื่อดูงบประมาณเบื้องต้นและเงื่อนไขการรับงานทันที</p>
 <div class="birdnet-calc-grid">
+<div>
+<label for="bn-province">จังหวัดหน้างาน</label>
+<select id="bn-province">
+<option value="khonkaen">ขอนแก่น / มหาสารคาม (รับทุกขนาดงาน)</option>
+<option value="chiangmai">เชียงใหม่ / ลำพูน (รับทุกขนาดงาน)</option>
+<option value="chonburi">ชลบุรี / พัทยา / ศรีราชา / ระยอง (รับทุกขนาดงาน)</option>
+<option value="other">จังหวัดอื่นๆ (รับเฉพาะงานโครงการ 100,000.- ขึ้นไป)</option>
+</select>
+</div>
 <div>
 <label for="bn-service">เลือกประเภทบริการ</label>
 <select id="bn-service">
@@ -536,8 +545,8 @@ $seo_expansion_pages = array(
 </div>
 </div>
 <div class="birdnet-calc-result" id="bn-calc-result">กรุณาระบุขนาดพื้นที่เพื่อคำนวณราคาเบื้องต้น</div>
-<div style="margin-top:1rem;text-align:center;">
-<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#06C755;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 ส่งรูปหน้างานทาง LINE เพื่อรับราคาสุทธิฟรี</a>
+<div id="bn-calc-cta" style="margin-top:1rem;text-align:center;">
+<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#047857;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 ส่งรูปหน้างานทาง LINE เพื่อรับราคาสุทธิฟรี</a>
 </div>
 </div>
 
@@ -664,13 +673,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 10. Regional Landing Page: Phuket & Southern Thailand
+    // 10. Regional Landing Page: Phuket & Southern Thailand — Out-of-area: 100,000+ THB projects
     'phuket' => array(
-        'title' => 'ตาข่ายกันนก ภูเก็ต ภาคใต้',
+        'title' => 'ตาข่ายกันนก โรงแรม โครงการ ภูเก็ต ภาคใต้',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก ภูเก็ต หาดใหญ่ สุราษฎร์ธานี ภาคใต้ ทนไอทะเล | Birds Go Away',
-            'desc'  => 'บริการติดตั้งตาข่ายกันนก ภูเก็ต หาดใหญ่ สุราษฎร์ธานี พังงา กระบี่ เหมาะกับพูลวิลล่า โรงแรม รีสอร์ท คอนโด และโรงงาน วัสดุ HDPE + SUS304 ทนไอเกลือทะเล รับประกัน 3 ปี โทร 088-951-4924',
-            'focus' => 'ตาข่ายกันนก ภูเก็ต',
+            'title' => 'ตาข่ายกันนก โรงแรม รีสอร์ท โครงการใหญ่ ภูเก็ต (100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงแรม รีสอร์ท อาคารขนาดใหญ่ และโรงงานในภูเก็ต-ภาคใต้ (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) วัสดุ HDPE + SUS304 ทนไอเกลือ รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงแรม ภูเก็ต',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -717,13 +726,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 11. Nonthaburi & Pathum Thani — GSC Pos 6.3 -> high-CTR title/desc upgrade
+    // 11. Nonthaburi & Pathum Thani — Out-of-area: 100,000+ THB factory/commercial projects
     'nonthaburi-pathumthani' => array(
-        'title' => 'ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต',
+        'title' => 'ตาข่ายกันนก โรงงาน โครงการ นนทบุรี ปทุมธานี',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต เริ่ม 350.- ประเมินฟรี ประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'รับติดตั้งตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต แจ้งวัฒนะ ปากเกร็ด บางใหญ่ ลำลูกกา นวนคร เริ่ม 350 บาท/ตร.ม. คอนโด บ้านจัดสรร โรงงาน หนามกันนก SUS304 รับประกัน 3 ปี โทร 088-951-4924',
-            'focus' => 'ตาข่ายกันนก นนทบุรี ปทุมธานี',
+            'title' => 'ตาข่ายกันนก โรงงาน โกดัง นนทบุรี ปทุมธานี นวนคร (งานโครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน โกดัง คลังสินค้า อาคารใหญ่ นนทบุรี ปทุมธานี รังสิต นวนคร บางกะดี (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) ผ่าน GMP/HACCP รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน ปทุมธานี',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -763,13 +772,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 12. Samut Prakan & Bangna-Bangplee Industrial Belt
+    // 12. Samut Prakan & Bangna-Bangplee — Out-of-area: 100,000+ THB industrial projects
     'samut-prakan' => array(
-        'title' => 'ตาข่ายกันนก สมุทรปราการ บางนา บางพลี',
+        'title' => 'ตาข่ายกันนก โรงงาน โกดัง สมุทรปราการ บางพลี บางปู',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก สมุทรปราการ บางนา บางพลี เทพารักษ์ บางปู | Birds Go Away',
-            'desc'  => 'รับติดตั้งตาข่ายกันนก สมุทรปราการ บางนา บางพลี เทพารักษ์ ศรีนครินทร์ นิคมฯ บางปู บางพลี คอนโด บ้าน โรงงาน โกดัง มาตรฐาน GMP รับประกัน 3 ปี โทร 088-951-4924',
-            'focus' => 'ตาข่ายกันนก สมุทรปราการ',
+            'title' => 'ตาข่ายกันนก โรงงาน โกดัง สมุทรปราการ บางพลี บางปู (โครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน คลังสินค้า โกดัง นิคมฯ บางปู บางพลี บางนา (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) ผ่านตรวจ GMP/HACCP ทีม Safety ครบ รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน สมุทรปราการ',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -807,13 +816,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 13. Phitsanulok & Lower North (Directly backed by GSC query "สาขาพิษณุโลก")
+    // 13. Phitsanulok — Out-of-area: 100,000+ THB projects
     'phitsanulok' => array(
-        'title' => 'ตาข่ายกันนก พิษณุโลก ภาคเหนือตอนล่าง',
+        'title' => 'ตาข่ายกันนก โรงงาน โครงการ พิษณุโลก',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก พิษณุโลก ไล่นกพิราบ นครสวรรค์ สุโขทัย รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการติดตั้งตาข่ายกันนก พิษณุโลก ไล่นกพิราบ นครสวรรค์ สุโขทัย พิจิตร อุตรดิตถ์ เพชรบูรณ์ คอนโด บ้าน โรงงาน หน่วยงานราชการ หนามกันนก SUS304 รับประกัน 3 ปี โทร 093-641-5623',
-            'focus' => 'ตาข่ายกันนก พิษณุโลก',
+            'title' => 'ตาข่ายกันนก โรงงาน อาคารใหญ่ พิษณุโลก (งานโครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน โกดัง หน่วยงานราชการ อาคารใหญ่ พิษณุโลก นครสวรรค์ สุโขทัย (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) ทีมวิศวกร กว. คุมงาน รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน พิษณุโลก',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -895,13 +904,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 15. Ayutthaya & Saraburi Industrial Estates
+    // 15. Ayutthaya & Saraburi — Out-of-area: 100,000+ THB industrial projects
     'ayutthaya-saraburi' => array(
-        'title' => 'ตาข่ายกันนก อยุธยา สระบุรี',
+        'title' => 'ตาข่ายกันนก โรงงาน โรจนะ ไฮเทค อยุธยา สระบุรี',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก อยุธยา สระบุรี นิคมฯ โรจนะ ไฮเทค บางปะอิน รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการรับติดตั้งตาข่ายกันนก อยุธยา สระบุรี นิคมอุตสาหกรรมโรจนะ ไฮเทค บางปะอิน วังน้อย หนองแค โรงงาน โกดัง มาตรฐาน GMP/HACCP คอนโด บ้าน หนามกันนก SUS304 โทร 088-951-4924',
-            'focus' => 'ตาข่ายกันนก อยุธยา สระบุรี',
+            'title' => 'ตาข่ายกันนก โรงงาน โกดัง อยุธยา สระบุรี โรจนะ (โครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน โกดัง นิคมฯ โรจนะ ไฮเทค บางปะอิน หนองแค อยุธยา สระบุรี (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) ผ่าน GMP/HACCP ทีม Safety ครบ รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน อยุธยา สระบุรี',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -940,13 +949,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 16. Hua Hin, Cha-am & Prachuap Khiri Khan
+    // 16. Hua Hin & Cha-am — Out-of-area: 100,000+ THB hotel/project jobs
     'hua-hin-prachuap' => array(
-        'title' => 'ตาข่ายกันนก หัวหิน ชะอำ',
+        'title' => 'ตาข่ายกันนก โรงแรม โครงการ หัวหิน ชะอำ',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก หัวหิน ชะอำ คอนโดริมทะเล พูลวิลล่า ทนไอเกลือ | Birds Go Away',
-            'desc'  => 'บริการติดตาข่ายกันนก หัวหิน ชะอำ ปราณบุรี เพชรบุรี คอนโดริมทะเล โรงแรม รีสอร์ท พูลวิลล่า ตาข่าย HDPE โปร่งแสงไม่บังวิวทะเล หนามกันนก SUS304 ไม่เป็นสนิม รับประกัน 3 ปี โทร 088-951-4924',
-            'focus' => 'ตาข่ายกันนก หัวหิน ชะอำ',
+            'title' => 'ตาข่ายกันนก โรงแรม รีสอร์ท โครงการ หัวหิน ชะอำ (100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงแรม รีสอร์ท คอนโดทั้งโครงการ ในหัวหิน ชะอำ เพชรบุรี (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) วัสดุ HDPE + SUS304 ทนไอเกลือทะเล รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงแรม หัวหิน ชะอำ',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -983,13 +992,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 17. Ubon Ratchathani & Southern Isan
+    // 17. Ubon Ratchathani — Out-of-area: 100,000+ THB projects
     'ubon-ratchathani' => array(
-        'title' => 'ตาข่ายกันนก อุบลราชธานี อีสานใต้',
+        'title' => 'ตาข่ายกันนก โรงงาน โครงการ อุบลราชธานี อีสานใต้',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก อุบลราชธานี ศรีสะเกษ สุรินทร์ บุรีรัมย์ รับประกัน 3 ปี | Birds Go Away',
-            'desc'  => 'บริการติดตั้งตาข่ายกันนก อุบลราชธานี วารินชำราบ ศรีสะเกษ สุรินทร์ บุรีรัมย์ ยโสธร อำนาจเจริญ โดยทีมช่างวิศวกรภาคอีสาน รับประกัน 3 ปี เริ่ม 350.-/ตร.ม. โทร 062-996-4994',
-            'focus' => 'ตาข่ายกันนก อุบลราชธานี',
+            'title' => 'ตาข่ายกันนก โรงงาน อาคารใหญ่ อุบลราชธานี (งานโครงการ 100,000.-+) | Birds Go Away',
+            'desc'  => 'รับติดตั้งตาข่ายกันนก โรงงาน โกดัง โรงพยาบาล อาคารใหญ่ อุบลราชธานี ศรีสะเกษ สุรินทร์ บุรีรัมย์ (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป) วิศวกร กว. คุมงาน รับประกัน 3 ปี',
+            'focus' => 'ตาข่ายกันนก โรงงาน อุบลราชธานี',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -1069,82 +1078,83 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 19. National Pillar Hub: "ตาข่ายกันนก ใกล้ฉัน / ต่างจังหวัด ทั่วประเทศ"
+    // 19. National Pillar Hub: Clear 2-Tier Service Policy (3 Provinces + Neighbors ALL Jobs | Other Provinces 100k+ THB Projects)
     'service-areas' => array(
-        'title' => 'พื้นที่ให้บริการติดตั้งตาข่ายกันนก ใกล้ฉัน ทั่วประเทศ',
+        'title' => 'พื้นที่ให้บริการติดตั้งตาข่ายกันนก ขอนแก่น เชียงใหม่ ชลบุรี & งานโครงการ',
         'seo'   => array(
-            'title' => 'รับติดตั้งตาข่ายกันนก ใกล้ฉัน ต่างจังหวัด ทั่วประเทศ เริ่ม 350.- | Birds Go Away',
-            'desc'  => 'ค้นหาทีมช่างติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์ ใกล้ฉัน พร้อมบริการในต่างจังหวัดทั่วประเทศ 4 ภูมิภาค (อีสาน กรุงเทพฯ-กลาง เหนือ ตะวันออก ใต้) รับประกัน 3 ปี โทร 062-996-4994',
+            'title' => 'พื้นที่ให้บริการตาข่ายกันนก ขอนแก่น เชียงใหม่ ชลบุรี (จังหวัดอื่น 100,000.-+) | Birds Go Away',
+            'desc'  => 'เช็กพื้นที่ให้บริการ Birds Go Away: รับงานทุกขนาด (บ้าน คอนโด อาคาร โรงงาน) ใน ขอนแก่น (+มหาสารคาม) เชียงใหม่ (+ลำพูน) ชลบุรี (+พัทยา-ระยอง) | จังหวัดอื่นรับเฉพาะงานโครงการ/โรงงาน 100,000 บาทขึ้นไป',
             'focus' => 'รับติดตั้งตาข่ายกันนก ใกล้ฉัน',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">รับติดตั้งตาข่ายกันนก ใกล้ฉัน &amp; ต่างจังหวัด — บริการครบ 4 ภูมิภาคทั่วประเทศ</h1>
+<h1 class="has-text-align-center wp-block-heading">พื้นที่ให้บริการติดตั้งตาข่ายกันนก — ขอนแก่น · เชียงใหม่ · ชลบุรี &amp; งานโครงการ</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">Birds Go Away (บริษัท รีเช็ค บิ้วดิ้ง จำกัด) มีทีมช่างประจำภูมิภาคพร้อมให้บริการติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกโซลาร์เซลล์ ทั้งในกรุงเทพฯ ปริมณฑล และต่างจังหวัดทั่วประเทศ ราคาเริ่มต้น 350 บาท/ตร.ม. รับประกันงานติดตั้ง 3 ปี</p>
+<p class="has-text-align-center">เพื่อคุณภาพงานติดตั้งและบริการหลังการขายรับประกัน 3 ปีที่เข้าดูแลได้รวดเร็ว Birds Go Away แบ่งขอบเขตการรับงานเป็น 2 กลุ่มชัดเจนดังนี้ครับ:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
-<div style="max-width:900px;margin:2rem auto;">
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:1.5rem 0;">
+<div style="max-width:900px;margin:1.5rem auto;">
 
-<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #1B4D5C;border-radius:12px;padding:1.25rem;">
-<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 ภาคอีสาน (สำนักงานใหญ่ขอนแก่น)</h2>
-<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">นัดสำรวจด่วนใน 24 ชม. — โทร <a href="tel:0629964994"><strong>062-996-4994</strong></a></p>
-<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
-<li><a href="/khon-kaen/">ตาข่ายกันนก ขอนแก่น</a></li>
-<li><a href="/korat/">ตาข่ายกันนก นครราชสีมา (โคราช-ปากช่อง)</a></li>
-<li><a href="/udon-thani/">ตาข่ายกันนก อุดรธานี หนองคาย สกลนคร</a></li>
-<li><a href="/maha-sarakham/">ตาข่ายกันนก มหาสารคาม ร้อยเอ็ด กาฬสินธุ์</a></li>
-<li><a href="/ubon-ratchathani/">ตาข่ายกันนก อุบลราชธานี บุรีรัมย์ สุรินทร์</a></li>
+<div style="background:#f0fdf4;border:2px solid #047857;border-radius:14px;padding:1.5rem;margin-bottom:1.75rem;">
+<h2 style="color:#065f46;margin:0 0 8px;font-size:1.25rem;">✅ โซนรับงานทุกขนาด (บ้านพัก คอนโด อาคารพาณิชย์ โรงงาน)</h2>
+<p style="color:#334155;font-size:0.92rem;margin:0 0 1rem;">ไม่มีขั้นต่ำพื้นที่ เริ่มต้น 350 บาท/ตร.ม. มีทีมช่างประจำพื้นที่เข้าสำรวจและดูแลหลังการขายได้ไว</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;">
+<div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 โซนขอนแก่น &amp; ใกล้เคียง</h3>
+<p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">โทรตรง: <a href="tel:0629964994"><strong>062-996-4994</strong></a></p>
+<ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
+<li><a href="/khon-kaen/">ตาข่ายกันนก ขอนแก่น (สำนักงานใหญ่)</a></li>
+<li><a href="/maha-sarakham/">ตาข่ายกันนก มหาสารคาม และจังหวัดติดกัน</a></li>
 </ul>
 </div>
-
-<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #c85a12;border-radius:12px;padding:1.25rem;">
-<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 กรุงเทพฯ ปริมณฑล &amp; ภาคกลาง</h2>
-<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">ศูนย์ประสานงานส่วนกลาง — โทร <a href="tel:0889514924"><strong>088-951-4924</strong></a></p>
-<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
-<li><a href="/bangkok/">ตาข่ายกันนก กรุงเทพมหานคร ทุกเขต</a></li>
-<li><a href="/nonthaburi-pathumthani/">ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต นวนคร</a></li>
-<li><a href="/samut-prakan/">ตาข่ายกันนก สมุทรปราการ บางนา บางพลี บางปู</a></li>
-<li><a href="/ayutthaya-saraburi/">ตาข่ายกันนก อยุธยา สระบุรี โรจนะ ไฮเทค</a></li>
-<li><a href="/hua-hin-prachuap/">ตาข่ายกันนก หัวหิน ชะอำ เพชรบุรี</a></li>
-</ul>
-</div>
-
-<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #047857;border-radius:12px;padding:1.25rem;">
-<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 ภาคเหนือ (สาขาเชียงใหม่)</h2>
-<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">ทีมช่างประจำภาคเหนือ — โทร <a href="tel:0936415623"><strong>093-641-5623</strong></a></p>
-<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
+<div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 โซนเชียงใหม่ &amp; ใกล้เคียง</h3>
+<p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">โทรตรง: <a href="tel:0936415623"><strong>093-641-5623</strong></a></p>
+<ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
 <li><a href="/chiang-mai/">ตาข่ายกันนก เชียงใหม่ (นิมมาน หางดง สันทราย)</a></li>
-<li><a href="/chiang-rai-lamphun/">ตาข่ายกันนก เชียงราย ลำพูน ลำปาง</a></li>
-<li><a href="/phitsanulok/">ตาข่ายกันนก พิษณุโลก สุโขทัย นครสวรรค์</a></li>
+<li><a href="/chiang-rai-lamphun/">ตาข่ายกันนก ลำพูน และพื้นที่ใกล้เคียง</a></li>
 </ul>
 </div>
-
-<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #0284c7;border-radius:12px;padding:1.25rem;">
-<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 ภาคตะวันออก (EEC) &amp; ภาคใต้</h2>
-<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">ทีมช่างชลบุรี/ตะวันออก — โทร <a href="tel:0956292448"><strong>095-629-2448</strong></a></p>
-<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
+<div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 โซนชลบุรี–พัทยา–ระยอง</h3>
+<p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">โทรตรง: <a href="tel:0956292448"><strong>095-629-2448</strong></a></p>
+<ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
 <li><a href="/chonburi/">ตาข่ายกันนก ชลบุรี ศรีราชา บางแสน</a></li>
-<li><a href="/pattaya/">ตาข่ายกันนก พัทยา จอมเทียน คอนโดริมทะเล</a></li>
-<li><a href="/rayong/">ตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง EEC</a></li>
-<li><a href="/phuket/">ตาข่ายกันนก ภูเก็ต หาดใหญ่ สมุย ภาคใต้</a></li>
+<li><a href="/pattaya/">ตาข่ายกันนก พัทยา จอมเทียน</a></li>
+<li><a href="/rayong/">ตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง</a></li>
 </ul>
 </div>
-
+</div>
 </div>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อยเกี่ยวกับการติดตั้งในต่างจังหวัด</h2>
+<div style="background:#fff7ed;border:2px solid #f97316;border-radius:14px;padding:1.5rem;margin-bottom:1.75rem;">
+<h2 style="color:#9a3412;margin:0 0 8px;font-size:1.25rem;">🏭 จังหวัดอื่นๆ — รับเฉพาะงานโครงการ / โรงงาน / อาคารใหญ่ (มูลค่า 100,000 บาทขึ้นไป)</h2>
+<p style="color:#475569;font-size:0.92rem;margin:0 0 1rem;">สำหรับพื้นที่นอก 3 จังหวัดหลักและจังหวัดติดกัน บริษัทไม่รับงานบ้าน/คอนโดรายห้อง แต่ยินดีให้บริการ<strong>งานโรงงาน โกดัง คลังสินค้า มหาวิทยาลัย โรงพยาบาล โรงแรม หรือโครงการขนาดใหญ่ มูลค่าตั้งแต่ 100,000 บาทขึ้นไป</strong> (กรุณาส่งแบบ/รูปหน้างานประเมินผ่าน LINE ก่อน)</p>
+<div class="birdnet-hub-chips">
+<a href="/bangkok/">กรุงเทพฯ (โครงการ 100,000.-+)</a>
+<a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี (โครงการ 100,000.-+)</a>
+<a href="/samut-prakan/">สมุทรปราการ-บางปู (โครงการ 100,000.-+)</a>
+<a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี โรจนะ (โครงการ 100,000.-+)</a>
+<a href="/korat/">นครราชสีมา โคราช (โครงการ 100,000.-+)</a>
+<a href="/udon-thani/">อุดรธานี (โครงการ 100,000.-+)</a>
+<a href="/ubon-ratchathani/">อุบลราชธานี (โครงการ 100,000.-+)</a>
+<a href="/phitsanulok/">พิษณุโลก (โครงการ 100,000.-+)</a>
+<a href="/hua-hin-prachuap/">หัวหิน-ชะอำ (โครงการ 100,000.-+)</a>
+<a href="/phuket/">ภูเก็ต-ภาคใต้ (โครงการ 100,000.-+)</a>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:1.5rem;">คำถามที่พบบ่อยเรื่องพื้นที่ให้บริการ</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">อยู่ต่างจังหวัด รับติดตั้งตาข่ายกันนกและหนามกันนกไหม?</summary>
-<p style="margin:8px 0 0;color:#475569;">รับติดตั้งทั่วประเทศครับ เรามีศูนย์ทีมช่างหลักในภาคอีสาน (ขอนแก่น), ภาคเหนือ (เชียงใหม่), ภาคตะวันออก (ชลบุรี) และส่วนกลาง (กรุงเทพฯ) จึงเข้าบริการต่างจังหวัดได้รวดเร็วและประหยัดค่าเดินทางครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">อยู่กรุงเทพฯ หรือต่างจังหวัด ต้องการติดตาข่ายระเบียงคอนโด 1 ห้อง รับงานไหม?</summary>
+<p style="margin:8px 0 0;color:#475569;">ขออภัยครับ ปัจจุบันงานบ้านและคอนโดรายห้องรับเฉพาะใน <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เท่านั้น เพื่อดูแลงานรับประกัน 3 ปีได้อย่างทั่วถึง สำหรับจังหวัดอื่นรับเฉพาะงานโครงการ/โรงงานมูลค่า 100,000 บาทขึ้นไปครับ</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ส่งรูปหน้างานประเมินราคาเบื้องต้นก่อนนัดช่างได้ไหม?</summary>
-<p style="margin:8px 0 0;color:#475569;">ได้ครับ เพียงถ่ายรูปจุดที่นกเกาะพร้อมแจ้งจังหวัดทาง LINE: phanupong_oil หรือลองคำนวณงบประมาณเบื้องต้นได้ทันทีที่หน้า <a href="/bird-net-price/">ตารางราคาและเครื่องคำนวณราคา</a></p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">จะรู้ได้อย่างไรว่างานของเราอยู่ในงบ 100,000 บาทขึ้นไปหรือไม่?</summary>
+<p style="margin:8px 0 0;color:#475569;">สามารถลองกรอกขนาดพื้นที่และเลือกจังหวัดที่หน้า <a href="/bird-net-price/">เครื่องคำนวณราคาติดตั้งตาข่ายกันนก</a> ได้ทันทีครับ ระบบจะคำนวณงบเบื้องต้นและเช็กเงื่อนไขพื้นที่ให้โดยอัตโนมัติ</p>
 </details>
 </div>
 <!-- /wp:html -->',
@@ -1867,13 +1877,23 @@ $seo_expansion_posts = array(
     ),
 );
 
-// Create any new SEO expansion pages (never overwrite existing admin-edited pages)
+// Create new SEO expansion pages; only sync live HTML for our interactive/policy tool pages (never overwrite admin-edited pages)
+$sync_content_slugs = array('bird-net-price', 'service-areas');
 echo "=== Creating SEO Expansion Landing Pages ===\n";
 foreach ($seo_expansion_pages as $slug => $page_data) {
     $existing = get_page_by_path($slug);
     if ($existing) {
         $pid = $existing->ID;
-        echo "SEO Landing Page exists: {$page_data['title']} (ID: {$pid})\n";
+        if (in_array($slug, $sync_content_slugs, true)) {
+            wp_update_post(array(
+                'ID'           => $pid,
+                'post_title'   => $page_data['title'],
+                'post_content' => $page_data['content'],
+            ));
+            echo "Synced SEO tool page content: {$page_data['title']} (ID: {$pid})\n";
+        } else {
+            echo "SEO Landing Page exists: {$page_data['title']} (ID: {$pid})\n";
+        }
     } else {
         $pid = wp_insert_post(array(
             'post_title'   => $page_data['title'],

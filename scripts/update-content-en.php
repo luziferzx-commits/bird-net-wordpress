@@ -1673,8 +1673,8 @@ foreach ($en_pages as $slug => $page_data) {
 // Set EN home page SEO
 $en_home = get_page_by_path('en/home');
 if ($en_home) {
-    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Thailand — From 350 THB/sqm, 3-Yr Warranty | Birds Go Away');
-    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Professional bird net & pigeon control installation across Thailand (Bangkok, Pattaya, Chiang Mai, Phuket, Khon Kaen). Invisible HDPE balcony nets, SUS304 spikes & solar guards. Free quote: 062-996-4994');
+    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Khon Kaen, Chiang Mai, Chonburi & Pattaya | Birds Go Away');
+    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Full-service bird net & pigeon spike installation in Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun) & Chonburi (+Pattaya–Rayong). Other provinces: 100,000+ THB commercial projects. 3-yr warranty.');
     update_post_meta($en_home->ID, '_yoast_wpseo_focuskw', 'bird net installation');
     echo "Set EN home SEO meta\n";
 }
@@ -1727,9 +1727,9 @@ $en_seo = array(
         'focus' => 'solar panel bird proofing Thailand',
     ),
     'en/bangkok' => array(
-        'title' => 'Bird Net Installation Bangkok — Condo Balcony & Factory Pigeon Control | Birds Go Away',
-        'desc'  => 'Invisible HDPE balcony bird nets, SUS304 bird spikes & solar panel guards in Bangkok, Nonthaburi, Pathum Thani & Samut Prakan. Juristic-approved, 3-year warranty. From 350 THB/sq.m.',
-        'focus' => 'bird net installation Bangkok',
+        'title' => 'Commercial & Factory Bird Netting Bangkok (100,000+ THB Projects) | Birds Go Away',
+        'desc'  => 'Industrial HDPE bird netting & GMP/HACCP bird control for factories, warehouses & large buildings in Bangkok (Commercial projects from 100,000 THB+ only). 3-year warranty.',
+        'focus' => 'factory bird net Bangkok',
     ),
     'en/pattaya' => array(
         'title' => 'Bird Net Installation Pattaya & Jomtien — Seafront Condo Pigeon Net | Birds Go Away',
@@ -1738,13 +1738,13 @@ $en_seo = array(
     ),
     'en/chiang-mai' => array(
         'title' => 'Bird Net Installation Chiang Mai — Condo, Villa & Hotel Pigeon Control | Birds Go Away',
-        'desc'  => 'Local Chiang Mai bird netting specialists (Nimman, Old City, Hang Dong, Sansai). Invisible HDPE nets, SUS304 spikes & hotel bird gel. 3-year warranty. Call 093-641-5623',
+        'desc'  => 'Local Chiang Mai bird netting specialists (Nimman, Old City, Hang Dong, Sansai & Lamphun). Invisible HDPE nets, SUS304 spikes & hotel bird gel. 3-year warranty. Call 093-641-5623',
         'focus' => 'bird net Chiang Mai',
     ),
     'en/phuket' => array(
-        'title' => 'Bird Net Installation Phuket — Pool Villa, Resort & Condo Bird Proofing | Birds Go Away',
-        'desc'  => 'Marine-grade HDPE bird netting, rust-proof SUS304 spikes & invisible bird gel for Phuket luxury villas, resorts & condos. 3-year warranty. Free quote: 088-951-4924',
-        'focus' => 'bird net Phuket',
+        'title' => 'Hotel & Commercial Bird Netting Phuket (100,000+ THB Projects) | Birds Go Away',
+        'desc'  => 'Marine-grade HDPE bird netting & rust-proof SUS304 spikes for Phuket hotels, resorts & large commercial projects (Projects from 100,000 THB+ only). 3-year warranty.',
+        'focus' => 'commercial bird net Phuket',
     ),
 );
 

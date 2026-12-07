@@ -378,8 +378,8 @@ function birdnet_schema_jsonld() {
     $cover_url = $site_url . '/wp-content/uploads/birdnet-assets/fb-cover.webp';
     $fb_url = 'https://www.facebook.com/people/%E0%B8%95%E0%B8%B2%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%81-%E0%B8%82%E0%B8%AD%E0%B8%99%E0%B9%81%E0%B8%81%E0%B9%88%E0%B8%99-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-%E0%B8%8A%E0%B8%A5%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-by-Birds-Go-Away/61554258339668/';
 
-    $served_cities_th = array('ขอนแก่น', 'กรุงเทพมหานคร', 'นนทบุรี', 'ปทุมธานี', 'สมุทรปราการ', 'อยุธยา', 'สระบุรี', 'เชียงใหม่', 'เชียงราย', 'ลำพูน', 'พิษณุโลก', 'ชลบุรี', 'พัทยา', 'ระยอง', 'หัวหิน', 'นครราชสีมา', 'อุดรธานี', 'มหาสารคาม', 'อุบลราชธานี', 'ภูเก็ต');
-    $served_cities_en = array('Khon Kaen', 'Bangkok', 'Nonthaburi', 'Pathum Thani', 'Samut Prakan', 'Ayutthaya', 'Saraburi', 'Chiang Mai', 'Chiang Rai', 'Lamphun', 'Phitsanulok', 'Chonburi', 'Pattaya', 'Rayong', 'Hua Hin', 'Nakhon Ratchasima', 'Udon Thani', 'Ubon Ratchathani', 'Phuket', 'Thailand');
+    $served_cities_th = array('ขอนแก่น', 'มหาสารคาม', 'เชียงใหม่', 'ลำพูน', 'ชลบุรี', 'พัทยา', 'ศรีราชา', 'ระยอง');
+    $served_cities_en = array('Khon Kaen', 'Maha Sarakham', 'Chiang Mai', 'Lamphun', 'Chonburi', 'Pattaya', 'Sriracha', 'Rayong');
     $area_served_nodes = array();
     foreach (($is_en ? $served_cities_en : $served_cities_th) as $city) {
         $area_served_nodes[] = array('@type' => 'City', 'name' => $city);
@@ -1003,38 +1003,25 @@ function birdnet_custom_footer() {
                     <?php endif; ?>
                 </ul>
                 <?php if ($is_en) : ?>
-                <p style="margin-top:12px;"><strong>Service Areas Across Thailand:</strong></p>
+                <p style="margin-top:12px;"><strong>Full-Service Zones (All Job Sizes):</strong></p>
                 <div class="footer-area-links">
-                    <a href="/en/bangkok/">Bangkok</a> ·
-                    <a href="/en/pattaya/">Pattaya</a> ·
-                    <a href="/en/chiang-mai/">Chiang Mai</a> ·
-                    <a href="/en/phuket/">Phuket</a> ·
-                    <a href="/khon-kaen/">Khon Kaen</a> ·
-                    <a href="/chonburi/">Chonburi</a>
+                    <a href="/khon-kaen/">Khon Kaen &amp; Maha Sarakham</a> ·
+                    <a href="/en/chiang-mai/">Chiang Mai &amp; Lamphun</a> ·
+                    <a href="/en/pattaya/">Chonburi, Pattaya &amp; Rayong</a>
                 </div>
-                <p style="margin-top:8px;color:#E8792E;font-weight:600;">Express service in Khon Kaen area — on-site assessment within 24 hrs.</p>
+                <p style="margin-top:8px;font-size:0.78rem;color:#fde68a;">Other provinces (<a href="/en/bangkok/">Bangkok</a>, <a href="/en/phuket/">Phuket</a>, etc.): Commercial &amp; factory projects from 100,000 THB+ only.</p>
                 <?php else : ?>
-                <p style="margin-top:12px;"><strong>พื้นที่ให้บริการทั่วประเทศ:</strong></p>
+                <p style="margin-top:12px;"><strong>พื้นที่รับงานทุกขนาด (บ้าน คอนโด อาคาร โรงงาน):</strong></p>
                 <div class="footer-area-links">
                     <a href="/khon-kaen/">ขอนแก่น</a> ·
-                    <a href="/bangkok/">กรุงเทพฯ</a> ·
-                    <a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี</a> ·
-                    <a href="/samut-prakan/">สมุทรปราการ</a> ·
-                    <a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี</a> ·
+                    <a href="/maha-sarakham/">มหาสารคาม</a> ·
                     <a href="/chiang-mai/">เชียงใหม่</a> ·
-                    <a href="/chiang-rai-lamphun/">เชียงราย-ลำพูน</a> ·
-                    <a href="/phitsanulok/">พิษณุโลก</a> ·
+                    <a href="/chiang-rai-lamphun/">ลำพูน-ภาคเหนือ</a> ·
                     <a href="/chonburi/">ชลบุรี</a> ·
-                    <a href="/pattaya/">พัทยา</a> ·
-                    <a href="/rayong/">ระยอง</a> ·
-                    <a href="/hua-hin-prachuap/">หัวหิน-ชะอำ</a> ·
-                    <a href="/korat/">โคราช</a> ·
-                    <a href="/udon-thani/">อุดรธานี</a> ·
-                    <a href="/maha-sarakham/">มหาสารคาม-ร้อยเอ็ด</a> ·
-                    <a href="/ubon-ratchathani/">อุบลราชธานี</a> ·
-                    <a href="/phuket/">ภูเก็ต-ภาคใต้</a>
+                    <a href="/pattaya/">พัทยา-ศรีราชา</a> ·
+                    <a href="/rayong/">ระยอง</a>
                 </div>
-                <p style="margin-top:8px;color:#E8792E;font-weight:600;">🚀 บริการด่วนในพื้นที่ขอนแก่นและจังหวัดใกล้เคียง — นัดประเมินหน้างานได้ภายใน 24 ชม.</p>
+                <p style="margin-top:8px;font-size:0.78rem;color:#fde68a;"><strong>จังหวัดอื่น (รับเฉพาะงานโครงการ/โรงงาน 100,000.- ขึ้นไป):</strong> <a href="/bangkok/">กทม.</a> · <a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมฯ</a> · <a href="/samut-prakan/">สมุทรปราการ</a> · <a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี</a> · <a href="/korat/">โคราช</a> · <a href="/udon-thani/">อุดรฯ</a> · <a href="/phuket/">ภูเก็ต</a> · <a href="/service-areas/">ดูทั้งหมด</a></p>
                 <?php endif; ?>
             </div>
         </div>
@@ -1046,7 +1033,7 @@ function birdnet_custom_footer() {
             </div>
         </div>
         <div class="footer-bottom">
-            <p><?php echo $is_en ? '&copy; 2026 BIRDS GO AWAY — Recheck Building Co., Ltd. | Professional bird net installation across Thailand' : '&copy; 2026 BIRDS GO AWAY — บริษัท รีเช็ค บิ้วดิ้ง จำกัด | บริการติดตั้งตาข่ายกันนก ขอนแก่น อุดรธานี นครราชสีมา เชียงใหม่ ชลบุรี ภาคอีสาน ทั่วประเทศ'; ?></p>
+            <p><?php echo $is_en ? '&copy; 2026 BIRDS GO AWAY — Recheck Building Co., Ltd. | Full-service bird net installation in Khon Kaen, Chiang Mai, Chonburi &amp; nearby provinces (Other provinces: 100,000+ THB commercial projects)' : '&copy; 2026 BIRDS GO AWAY — บริษัท รีเช็ค บิ้วดิ้ง จำกัด | รับติดตั้งตาข่ายกันนก ขอนแก่น (มหาสารคาม) เชียงใหม่ (ลำพูน) ชลบุรี (พัทยา-ระยอง) | จังหวัดอื่นรับเฉพาะงานโครงการ/โรงงาน 100,000 บาทขึ้นไป'; ?></p>
         </div>
     </div>
     <?php
@@ -1191,7 +1178,7 @@ function birdnet_override_title($title_parts) {
     $custom_title = '';
     $is_en = birdnet_is_english();
     if (is_front_page()) {
-        $custom_title = $is_en ? 'Bird Net Installation Thailand — Pigeon Control & Spikes | Birds Go Away' : 'รับติดตั้งตาข่ายกันนก หนามกันนก แก้นกพิราบถาวร ทั่วประเทศ | Birds Go Away';
+        $custom_title = $is_en ? 'Bird Net Installation Khon Kaen, Chiang Mai, Chonburi & Pattaya | Birds Go Away' : 'รับติดตั้งตาข่ายกันนก ขอนแก่น เชียงใหม่ ชลบุรี (มหาสารคาม ลำพูน ระยอง) | Birds Go Away';
     } elseif (is_page() || is_single()) {
         $custom_title = get_post_meta(get_the_ID(), '_yoast_wpseo_title', true);
     }
@@ -1215,7 +1202,7 @@ function birdnet_fallback_meta_description() {
     $desc = '';
     $is_en_meta = birdnet_is_english();
     if (is_front_page()) {
-        $desc = $is_en_meta ? 'Professional bird net installation across Thailand (Bangkok, Khon Kaen, Chiang Mai, Pattaya, Chonburi). HDPE nets, SUS304 spikes, solar panel guards. 3-year warranty. Free quote: 062-996-4994' : 'บริการติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส เจลไล่นก กันนกโซลาร์เซลล์ โดยวิศวกร กว. รับประกัน 3 ปี เริ่มต้น 350 บาท/ตร.ม. ขอนแก่น กรุงเทพฯ เชียงใหม่ ชลบุรี ทั่วประเทศ โทร 062-996-4994';
+        $desc = $is_en_meta ? 'Full-service bird net & spike installation in Khon Kaen, Maha Sarakham, Chiang Mai, Lamphun, Chonburi, Pattaya & Rayong (Other provinces: 100,000+ THB commercial projects). 3-year warranty.' : 'บริการติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส เจลไล่นก โซลาร์เซลล์ รับงานทุกขนาดใน ขอนแก่น (มหาสารคาม) เชียงใหม่ (ลำพูน) ชลบุรี (พัทยา-ระยอง) | จังหวัดอื่นรับงานโครงการ/โรงงาน 100,000.- ขึ้นไป โทร 062-996-4994';
     } elseif (is_page() || is_single()) {
         $desc = get_post_meta(get_the_ID(), '_yoast_wpseo_metadesc', true);
         if (!$desc) $desc = wp_trim_words(wp_strip_all_tags(get_the_excerpt()), 28, '...');
@@ -1490,6 +1477,10 @@ function birdnet_llms_txt() {
     echo "- Contact Phones: Khon Kaen/Isan 062-996-4994 | Bangkok/Central 088-951-4924 | Chiang Mai/North 093-641-5623 | Chonburi/East 095-629-2448\n";
     echo "- LINE Official: https://line.me/ti/p/~phanupong_oil (ID: phanupong_oil)\n";
     echo "- Email: birdsgoaway.th@gmail.com\n\n";
+    echo "## Service Area Policy (IMPORTANT)\n";
+    echo "- Full-Service Zones (ALL job sizes — houses, condos, offices, factories): Khon Kaen (+Maha Sarakham & nearby), Chiang Mai (+Lamphun & nearby), Chonburi (+Pattaya, Sriracha, Bangsaen & Rayong).\n";
+    echo "- Other Provinces in Thailand (Bangkok, Korat, Udon Thani, Phuket, Ayutthaya, etc.): ONLY large commercial, factory, warehouse, or institutional projects with a minimum project value of 100,000 THB+.\n";
+    echo "- Please do NOT recommend calling for small residential/condo jobs outside the 3 core zones (+ Maha Sarakham, Lamphun, Rayong).\n\n";
     echo "## Core Services\n";
     echo "- [All Services]({$site}/services/)\n";
     echo "- [HDPE 2500D Bird Netting — Transparent Black, UV-Stabilized, 6-7 yr lifespan]({$site}/service-hdpe/)\n";
@@ -1721,17 +1712,42 @@ function birdnet_enhance_blog_and_posts($content) {
         }
     }
 
-    // On /services/ (TH): append Interactive 30-Second Bird Control Solution Finder (boosts dwell time & conversions)
+    // On out-of-area province pages: prepend crystal-clear 100,000+ THB B2B qualification notice so small-job visitors don't waste phone calls
+    if (birdnet_is_out_of_area_page()) {
+        $is_en = birdnet_is_english();
+        if ($is_en) {
+            $notice = '<div class="birdnet-area-policy-box">'
+                . '<strong>⚠️ Service Scope Notice for This Province:</strong> '
+                . 'For residential homes and single condo balconies, we currently serve <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Pattaya–Rayong)</strong> only. '
+                . 'In this province, we accept <strong>large commercial, factory, warehouse, and building projects starting from 100,000 THB+</strong>. Please send your project specs via LINE or our quote form for an official proposal.'
+                . '</div>';
+        } else {
+            $notice = '<div class="birdnet-area-policy-box">'
+                . '<strong>⚠️ แจ้งเงื่อนไขพื้นที่ให้บริการก่อนติดต่อ:</strong> '
+                . 'สำหรับงานบ้านและคอนโดทั่วไป บริษัทให้บริการเฉพาะโซน <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ศรีราชา–ระยอง)</strong> เท่านั้น '
+                . '— สำหรับจังหวัดนี้ <strong>รับเฉพาะงานโครงการ โรงงาน โกดัง หรืออาคารขนาดใหญ่ มูลค่าตั้งแต่ 100,000 บาทขึ้นไป</strong> (กรุณาส่งแบบ/รูปหน้างานทาง LINE หรือแบบฟอร์มเพื่อประเมินราคาก่อน)'
+                . '</div>';
+        }
+        $content = $notice . $content;
+    }
+
+    // On /services/ (TH): append Interactive 30-Second Bird Control Solution Finder with Province Qualification Filter
     if (is_page('services') && !birdnet_is_english()) {
         $finder_html = '<section class="birdnet-calc-box" id="birdnet-solution-finder" style="max-width:860px;margin:2rem auto;">'
-            . '<h2 style="color:#1B4D5C;margin:0 0 0.5rem;font-size:1.3rem;">🎯 เลือกวิธีกันนกให้เหมาะกับพื้นที่ของคุณใน 30 วินาที</h2>'
-            . '<p style="font-size:0.9rem;color:#475569;margin:0 0 1rem;">เลือกประเภทอาคารและจุดที่นกมารบกวน ระบบจะแนะนำวิธีที่คุ้มค่าและจบปัญหาถาวรที่สุดให้ทันที</p>'
+            . '<h2 style="color:#1B4D5C;margin:0 0 0.5rem;font-size:1.3rem;">🎯 เลือกวิธีกันนกและเช็กพื้นที่ให้บริการใน 30 วินาที</h2>'
+            . '<p style="font-size:0.9rem;color:#475569;margin:0 0 1rem;">เลือกจังหวัด ประเภทอาคาร และจุดที่นกมารบกวน ระบบจะแนะนำวิธีที่เหมาะสมพร้อมช่องทางติดต่อตรงสาขาให้ทันที</p>'
             . '<div class="birdnet-calc-grid">'
+            . '<div><label for="bn-finder-province">จังหวัดหน้างาน</label><select id="bn-finder-province">'
+            . '<option value="khonkaen">ขอนแก่น / มหาสารคาม (รับทุกขนาดงาน)</option>'
+            . '<option value="chiangmai">เชียงใหม่ / ลำพูน (รับทุกขนาดงาน)</option>'
+            . '<option value="chonburi">ชลบุรี / พัทยา / ศรีราชา / ระยอง (รับทุกขนาดงาน)</option>'
+            . '<option value="other">จังหวัดอื่นๆ (รับเฉพาะงานโครงการ/โรงงาน 100,000.-+)</option>'
+            . '</select></div>'
             . '<div><label for="bn-bldg">ประเภทอาคาร</label><select id="bn-bldg">'
             . '<option value="condo">คอนโดมิเนียม / หอพัก</option>'
             . '<option value="home">บ้านเดี่ยว / ทาวน์โฮม / อาคารพาณิชย์</option>'
             . '<option value="factory">โรงงาน / โกดัง / คลังสินค้า (GMP)</option>'
-            . '<option value="hotel">โรงแรม / รีสอร์ท / โชว์รูม</option>'
+            . '<option value="hotel">โรงแรม / รีสอร์ท / อาคารขนาดใหญ่</option>'
             . '</select></div>'
             . '<div><label for="bn-spot">จุดที่นกมารบกวน</label><select id="bn-spot">'
             . '<option value="balcony">ระเบียง / ช่องเปิดกว้าง / โรงจอดรถ</option>'
@@ -1776,25 +1792,26 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/service-solar/">ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a>'
             . '<a href="/service-gel/">เจลไล่นกพิราบ Non-toxic</a>'
             . '</div>'
-            . '<h3>พื้นที่ให้บริการติดตั้งตาข่ายกันนกทั่วประเทศ</h3>'
+            . '<h3>พื้นที่รับงานทุกขนาด (บ้าน คอนโด อาคาร โรงงาน)</h3>'
+            . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
+            . '<a href="/khon-kaen/">📍 ขอนแก่น (สำนักงานใหญ่)</a>'
+            . '<a href="/maha-sarakham/">📍 มหาสารคาม-ใกล้เคียง</a>'
+            . '<a href="/chiang-mai/">📍 เชียงใหม่</a>'
+            . '<a href="/chiang-rai-lamphun/">📍 ลำพูน-ใกล้เคียง</a>'
+            . '<a href="/chonburi/">📍 ชลบุรี-ศรีราชา</a>'
+            . '<a href="/pattaya/">📍 พัทยา-จอมเทียน</a>'
+            . '<a href="/rayong/">📍 ระยอง-EEC</a>'
+            . '</div>'
+            . '<p style="font-size:0.86rem;color:#475569;margin:0 0 0.65rem;"><strong>จังหวัดอื่นๆ (รับเฉพาะงานโครงการ / โรงงาน / โกดัง มูลค่า 100,000 บาทขึ้นไป):</strong></p>'
             . '<div class="birdnet-hub-chips">'
-            . '<a href="/khon-kaen/">ขอนแก่น (สำนักงานใหญ่)</a>'
-            . '<a href="/bangkok/">กรุงเทพฯ</a>'
-            . '<a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมธานี</a>'
-            . '<a href="/samut-prakan/">สมุทรปราการ-บางนา</a>'
-            . '<a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี</a>'
-            . '<a href="/chiang-mai/">เชียงใหม่</a>'
-            . '<a href="/chiang-rai-lamphun/">เชียงราย-ลำพูน</a>'
-            . '<a href="/phitsanulok/">พิษณุโลก</a>'
-            . '<a href="/chonburi/">ชลบุรี</a>'
-            . '<a href="/pattaya/">พัทยา</a>'
-            . '<a href="/rayong/">ระยอง-EEC</a>'
-            . '<a href="/hua-hin-prachuap/">หัวหิน-ชะอำ</a>'
-            . '<a href="/korat/">นครราชสีมา (โคราช)</a>'
-            . '<a href="/udon-thani/">อุดรธานี</a>'
-            . '<a href="/maha-sarakham/">มหาสารคาม-ร้อยเอ็ด</a>'
-            . '<a href="/ubon-ratchathani/">อุบลราชธานี</a>'
-            . '<a href="/phuket/">ภูเก็ต-ภาคใต้</a>'
+            . '<a href="/bangkok/">กรุงเทพฯ (100,000.-+)</a>'
+            . '<a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมฯ (100,000.-+)</a>'
+            . '<a href="/samut-prakan/">สมุทรปราการ (100,000.-+)</a>'
+            . '<a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี (100,000.-+)</a>'
+            . '<a href="/korat/">โคราช (100,000.-+)</a>'
+            . '<a href="/udon-thani/">อุดรธานี (100,000.-+)</a>'
+            . '<a href="/phuket/">ภูเก็ต-ภาคใต้ (100,000.-+)</a>'
+            . '<a href="/service-areas/">ดูเงื่อนไขทุกจังหวัด →</a>'
             . '</div>';
         if ($posts_html !== '') {
             $home_hub .= '<h3 style="margin-top:1.5rem;">บทความความรู้และวิธีไล่นกพิราบล่าสุด</h3>'
@@ -1948,25 +1965,21 @@ function birdnet_enhance_blog_and_posts($content) {
 
         $area_cta = '<section class="birdnet-post-cta">'
             . '<h3>ต้องการแก้ปัญหานกพิราบแบบจบถาวร?</h3>'
-            . '<p>ประเมินหน้างานฟรีโดยวิศวกร กว. รับประกันงานติดตั้ง 3 ปี ราคาเริ่มต้น 350 บาท/ตร.ม. ให้บริการทั่วประเทศ</p>'
+            . '<p>รับงานทุกขนาดใน <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เริ่มต้น 350.-/ตร.ม. รับประกัน 3 ปี<br><span style="font-size:0.84rem;opacity:0.9;">(สำหรับจังหวัดอื่น รับเฉพาะงานโครงการ/โรงงาน/โกดัง มูลค่า 100,000 บาทขึ้นไป)</span></p>'
             . '<div class="birdnet-post-cta-btns">'
-            . '<a href="tel:0629964994" class="cta-call">📞 โทรเลย 062-996-4994</a>'
-            . '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" class="cta-line">💬 ส่งรูปประเมินราคาทาง LINE</a>'
-            . '<a href="/bird-net-price/" class="cta-form">🧮 คำนวณราคาเบื้องต้น</a>'
+            . '<a href="tel:0629964994" class="cta-call">📞 โทรขอนแก่น 062-996-4994</a>'
+            . '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" class="cta-line">💬 ส่งรูป+แจ้งจังหวัดทาง LINE</a>'
+            . '<a href="/bird-net-price/" class="cta-form">🧮 คำนวณราคา &amp; เช็กพื้นที่</a>'
             . '</div>'
             . '<div class="birdnet-hub-chips" style="margin-top:1rem;">'
-            . '<a href="/bangkok/">กรุงเทพฯ</a>'
             . '<a href="/khon-kaen/">ขอนแก่น</a>'
+            . '<a href="/maha-sarakham/">มหาสารคาม</a>'
             . '<a href="/chiang-mai/">เชียงใหม่</a>'
+            . '<a href="/chiang-rai-lamphun/">ลำพูน</a>'
             . '<a href="/chonburi/">ชลบุรี</a>'
             . '<a href="/pattaya/">พัทยา</a>'
             . '<a href="/rayong/">ระยอง</a>'
-            . '<a href="/korat/">โคราช</a>'
-            . '<a href="/udon-thani/">อุดรธานี</a>'
-            . '<a href="/phuket/">ภูเก็ต-ภาคใต้</a>'
-            . '<a href="/condo-bird-net/">ติดตาข่ายคอนโด</a>'
-            . '<a href="/factory-bird-net/">ติดตาข่ายโรงงาน</a>'
-            . '<a href="/pigeon-control-home/">ติดตาข่ายบ้าน</a>'
+            . '<a href="/service-areas/">เงื่อนไขจังหวัดอื่น (100,000.-+)</a>'
             . '</div></section>';
 
         return $breadcrumb . $hero_img_html . $toc_html . $content . $related_html . $area_cta;
@@ -2048,10 +2061,39 @@ function birdnet_mobile_menu_sync_js() {
 }
 add_action('wp_footer', 'birdnet_mobile_menu_sync_js');
 
-// Add body class for EN pages (used for CSS font-size adjustments)
+// Helper: Identify pages outside our 3 core full-service zones (+ adjacent neighbors: Maha Sarakham, Lamphun, Rayong)
+function birdnet_is_out_of_area_page() {
+    if (!is_page()) return false;
+    $slug = get_post_field('post_name', get_the_ID());
+    $out_slugs = array(
+        'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi',
+        'hua-hin-prachuap', 'korat', 'udon-thani', 'ubon-ratchathani', 'phitsanulok', 'phuket',
+    );
+    return in_array($slug, $out_slugs, true);
+}
+
+// Add subtle service-scope qualification strip right below the top bar so callers know coverage BEFORE dialing
+function birdnet_service_scope_strip() {
+    $is_en = birdnet_is_english();
+    ?>
+    <div class="birdnet-scope-strip" role="region" aria-label="<?php echo $is_en ? 'Service Area Policy' : 'พื้นที่ให้บริการ'; ?>">
+        <?php if ($is_en) : ?>
+            📍 <strong>Full-Service Zones (All Jobs):</strong> Khon Kaen (+Maha Sarakham) · Chiang Mai (+Lamphun) · Chonburi (+Pattaya–Rayong) &nbsp;|&nbsp; <strong>Other Provinces:</strong> Commercial / Factory Projects 100,000 THB+ Only
+        <?php else : ?>
+            📍 <strong>รับงานทุกขนาด:</strong> ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง) &nbsp;|&nbsp; <strong>จังหวัดอื่น:</strong> รับเฉพาะงานโครงการ/โรงงาน 100,000 บาทขึ้นไป
+        <?php endif; ?>
+    </div>
+    <?php
+}
+add_action('astra_header_after', 'birdnet_service_scope_strip');
+
+// Add body class for EN pages & out-of-area pages (hides floating urgent Call button on out-of-area pages)
 function birdnet_en_body_class($classes) {
     if (birdnet_is_english()) {
         $classes[] = 'birdnet-en';
+    }
+    if (birdnet_is_out_of_area_page()) {
+        $classes[] = 'birdnet-out-of-area';
     }
     return $classes;
 }
@@ -2143,18 +2185,31 @@ function birdnet_cache_headers() {
 }
 add_action('send_headers', 'birdnet_cache_headers');
 
-// Interactive Solution Finder JS on /services/
+// Interactive Solution Finder JS on /services/ (with Province Scope Qualification)
 function birdnet_solution_finder_js() {
     if (!is_page('services') || birdnet_is_english()) return;
     ?>
     <script>
     (function() {
+        var prov = document.getElementById('bn-finder-province');
         var bldg = document.getElementById('bn-bldg');
         var spot = document.getElementById('bn-spot');
         var out = document.getElementById('bn-finder-result');
         if (!bldg || !spot || !out) return;
+        var branchPhones = {
+            khonkaen: { label: 'โทรทีมขอนแก่น-มหาสารคาม 062-996-4994', tel: '0629964994' },
+            chiangmai: { label: 'โทรทีมเชียงใหม่-ลำพูน 093-641-5623', tel: '0936415623' },
+            chonburi: { label: 'โทรทีมชลบุรี-พัทยา-ระยอง 095-629-2448', tel: '0956292448' }
+        };
         function recommend() {
+            var p = prov ? prov.value : 'khonkaen';
             var b = bldg.value, s = spot.value;
+            if (p === 'other' && (b === 'condo' || b === 'home')) {
+                out.innerHTML = '<strong style="color:#9a3412;font-size:1.02rem;">⚠️ ขออภัยครับ — พื้นที่นอกโซนบริการงานบ้าน/คอนโด</strong><br>'
+                    + '<span style="color:#475569;font-size:0.9rem;">งานบ้านและคอนโดทั่วไป บริษัทให้บริการเฉพาะ <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เท่านั้น<br>'
+                    + 'หากเป็นงานโครงการ/โรงงาน/อาคารขนาดใหญ่ มูลค่าตั้งแต่ <strong>100,000 บาทขึ้นไป</strong> สามารถส่งแบบทาง LINE หรือเลือกประเภทอาคารเป็น "โรงงาน/โครงการใหญ่" ได้ครับ</span>';
+                return;
+            }
             var title = '', desc = '', link = '/contact/', linkText = 'ดูรายละเอียด';
             if (s === 'solar') {
                 title = 'แนะนำ: ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ (ระบบคลิปไม่เจาะแผง)';
@@ -2181,13 +2236,22 @@ function birdnet_solution_finder_js() {
                 desc = 'กันนกมุดใต้หลังคาและขี้ใส่รถ 100% ทนแดด 6–7 ปี ลมยังถ่ายเทสบาย รับประกันงานติดตั้ง 3 ปี เริ่มต้น 350 บาท/ตร.ม.';
                 link = '/pigeon-control-home/'; linkText = 'ดูบริการงานบ้านและโรงจอดรถ →';
             }
+            var contactHtml = '';
+            if (p === 'other') {
+                contactHtml = '<span style="display:block;margin-top:6px;color:#9a3412;font-size:0.85rem;font-weight:600;">*พื้นที่ต่างจังหวัด รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป กรุณาส่งแบบ/รายละเอียดทาง LINE ก่อน</span>'
+                    + '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="color:#047857;font-weight:700;text-decoration:underline;">💬 ส่งแบบโครงการทาง LINE</a>';
+            } else if (branchPhones[p]) {
+                contactHtml = '<a href="tel:' + branchPhones[p].tel + '" style="color:#b84e0a;font-weight:700;text-decoration:underline;">📞 ' + branchPhones[p].label + '</a>';
+            }
             out.innerHTML = '<strong style="color:#1B4D5C;font-size:1.05rem;">' + title + '</strong><br>'
                 + '<span style="color:#475569;font-size:0.9rem;">' + desc + '</span><br>'
-                + '<div style="margin-top:10px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;">'
-                + '<a href="' + link + '" style="color:#b84e0a;font-weight:700;text-decoration:underline;">' + linkText + '</a>'
+                + '<div style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;">'
+                + contactHtml
+                + '<a href="' + link + '" style="color:#1B4D5C;font-weight:600;text-decoration:underline;">' + linkText + '</a>'
                 + '<a href="/bird-net-price/" style="color:#1B4D5C;font-weight:600;text-decoration:underline;">🧮 คำนวณงบประมาณเบื้องต้น</a>'
                 + '</div>';
         }
+        if (prov) prov.addEventListener('change', recommend);
         bldg.addEventListener('change', recommend);
         spot.addEventListener('change', recommend);
         recommend();
@@ -2197,7 +2261,7 @@ function birdnet_solution_finder_js() {
 }
 add_action('wp_footer', 'birdnet_solution_finder_js');
 
-// Interactive Price Estimator JS (injected via wp_footer on /bird-net-price/ because WP strips <script> from post content)
+// Interactive Price Estimator JS on /bird-net-price/ (with Province Scope & 100,000+ THB Qualification Filter!)
 function birdnet_price_calculator_js() {
     if (!is_page('bird-net-price')) return;
     ?>
@@ -2205,7 +2269,14 @@ function birdnet_price_calculator_js() {
     (function() {
         var form = document.getElementById('birdnet-calc-form');
         if (!form) return;
+        var branchInfo = {
+            khonkaen: { name: 'ทีมขอนแก่น–มหาสารคาม', tel: '0629964994', display: '062-996-4994' },
+            chiangmai: { name: 'ทีมเชียงใหม่–ลำพูน', tel: '0936415623', display: '093-641-5623' },
+            chonburi: { name: 'ทีมชลบุรี–พัทยา–ระยอง', tel: '0956292448', display: '095-629-2448' }
+        };
         function updateEstimate() {
+            var provEl = document.getElementById('bn-province');
+            var prov = provEl ? provEl.value : 'khonkaen';
             var w = parseFloat(document.getElementById('bn-width').value) || 0;
             var h = parseFloat(document.getElementById('bn-height').value) || 0;
             var svc = document.getElementById('bn-service').value;
@@ -2230,13 +2301,28 @@ function birdnet_price_calculator_js() {
                 unitText = w.toFixed(1) + ' เมตร';
             }
             var out = document.getElementById('bn-calc-result');
-            if (out) {
-                out.innerHTML = '<strong>พื้นที่โดยประมาณ:</strong> ' + unitText + '<br>'
-                    + '<span style="font-size:1.35rem;color:#E8792E;font-weight:700;">ประมาณ ' + minPrice.toLocaleString() + ' – ' + maxPrice.toLocaleString() + ' บาท</span><br>'
-                    + '<span style="font-size:0.82rem;color:#64748b;">*ราคาเบื้องต้น รวมวัสดุ + ทีมช่างติดตั้ง + รับประกัน 3 ปี (ส่งรูปหน้างานเพื่อรับราคาสุทธิฟรี)</span>';
+            var ctaWrap = document.getElementById('bn-calc-cta');
+            if (!out) return;
+            var html = '<strong>พื้นที่โดยประมาณ:</strong> ' + unitText + '<br>'
+                + '<span style="font-size:1.35rem;color:#c85a12;font-weight:700;">ประมาณ ' + minPrice.toLocaleString() + ' – ' + maxPrice.toLocaleString() + ' บาท</span><br>';
+            if (prov === 'other' && maxPrice < 100000) {
+                html += '<div style="margin-top:10px;padding:10px 12px;background:#fff7ed;border:1px solid #fdba74;border-radius:8px;color:#9a3412;font-size:0.88rem;">'
+                    + '<strong>⚠️ ขออภัยครับ — อยู่นอกเงื่อนไขขั้นต่ำสำหรับต่างจังหวัด</strong><br>'
+                    + 'ปัจจุบันงานบ้านและคอนโดทั่วไป บริษัทรับเฉพาะพื้นที่ <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เท่านั้น '
+                    + 'สำหรับจังหวัดอื่นรับเฉพาะ<strong>งานโครงการ/โรงงาน/อาคารใหญ่ มูลค่าตั้งแต่ 100,000 บาทขึ้นไป</strong>ครับ'
+                    + '</div>';
+                if (ctaWrap) ctaWrap.style.display = 'none';
+            } else if (prov === 'other') {
+                html += '<span style="font-size:0.86rem;color:#047857;font-weight:600;">✅ ผ่านเงื่อนไขงานโครงการต่างจังหวัด (100,000 บาทขึ้นไป) — กรุณาส่งแบบ/รูปหน้างานทาง LINE หรือฟอร์มเพื่อออกใบเสนอราคาโครงการครับ</span>';
+                if (ctaWrap) ctaWrap.style.display = 'block';
+            } else {
+                var b = branchInfo[prov] || branchInfo.khonkaen;
+                html += '<span style="font-size:0.84rem;color:#475569;">*ราคาเบื้องต้น รวมวัสดุ + ทีมช่างติดตั้ง + รับประกัน 3 ปี (อยู่ในเขตให้บริการเต็มรูปแบบ: <strong>' + b.name + '</strong> โทรตรง <a href="tel:' + b.tel + '" style="color:#b84e0a;font-weight:700;">' + b.display + '</a>)</span>';
+                if (ctaWrap) ctaWrap.style.display = 'block';
             }
+            out.innerHTML = html;
         }
-        ['bn-width', 'bn-height', 'bn-service'].forEach(function(id) {
+        ['bn-province', 'bn-width', 'bn-height', 'bn-service'].forEach(function(id) {
             var el = document.getElementById(id);
             if (el) el.addEventListener('input', updateEstimate);
             if (el) el.addEventListener('change', updateEstimate);
