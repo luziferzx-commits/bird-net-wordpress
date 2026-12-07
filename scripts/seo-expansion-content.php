@@ -1068,6 +1068,202 @@ $seo_expansion_pages = array(
 </div>
 <!-- /wp:html -->',
     ),
+
+    // 19. National Pillar Hub: "ตาข่ายกันนก ใกล้ฉัน / ต่างจังหวัด ทั่วประเทศ"
+    'service-areas' => array(
+        'title' => 'พื้นที่ให้บริการติดตั้งตาข่ายกันนก ใกล้ฉัน ทั่วประเทศ',
+        'seo'   => array(
+            'title' => 'รับติดตั้งตาข่ายกันนก ใกล้ฉัน ต่างจังหวัด ทั่วประเทศ เริ่ม 350.- | Birds Go Away',
+            'desc'  => 'ค้นหาทีมช่างติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์ ใกล้ฉัน พร้อมบริการในต่างจังหวัดทั่วประเทศ 4 ภูมิภาค (อีสาน กรุงเทพฯ-กลาง เหนือ ตะวันออก ใต้) รับประกัน 3 ปี โทร 062-996-4994',
+            'focus' => 'รับติดตั้งตาข่ายกันนก ใกล้ฉัน',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">รับติดตั้งตาข่ายกันนก ใกล้ฉัน &amp; ต่างจังหวัด — บริการครบ 4 ภูมิภาคทั่วประเทศ</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Birds Go Away (บริษัท รีเช็ค บิ้วดิ้ง จำกัด) มีทีมช่างประจำภูมิภาคพร้อมให้บริการติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกโซลาร์เซลล์ ทั้งในกรุงเทพฯ ปริมณฑล และต่างจังหวัดทั่วประเทศ ราคาเริ่มต้น 350 บาท/ตร.ม. รับประกันงานติดตั้ง 3 ปี</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:900px;margin:2rem auto;">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:1.5rem 0;">
+
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #1B4D5C;border-radius:12px;padding:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 ภาคอีสาน (สำนักงานใหญ่ขอนแก่น)</h2>
+<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">นัดสำรวจด่วนใน 24 ชม. — โทร <a href="tel:0629964994"><strong>062-996-4994</strong></a></p>
+<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
+<li><a href="/khon-kaen/">ตาข่ายกันนก ขอนแก่น</a></li>
+<li><a href="/korat/">ตาข่ายกันนก นครราชสีมา (โคราช-ปากช่อง)</a></li>
+<li><a href="/udon-thani/">ตาข่ายกันนก อุดรธานี หนองคาย สกลนคร</a></li>
+<li><a href="/maha-sarakham/">ตาข่ายกันนก มหาสารคาม ร้อยเอ็ด กาฬสินธุ์</a></li>
+<li><a href="/ubon-ratchathani/">ตาข่ายกันนก อุบลราชธานี บุรีรัมย์ สุรินทร์</a></li>
+</ul>
+</div>
+
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #c85a12;border-radius:12px;padding:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 กรุงเทพฯ ปริมณฑล &amp; ภาคกลาง</h2>
+<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">ศูนย์ประสานงานส่วนกลาง — โทร <a href="tel:0889514924"><strong>088-951-4924</strong></a></p>
+<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
+<li><a href="/bangkok/">ตาข่ายกันนก กรุงเทพมหานคร ทุกเขต</a></li>
+<li><a href="/nonthaburi-pathumthani/">ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต นวนคร</a></li>
+<li><a href="/samut-prakan/">ตาข่ายกันนก สมุทรปราการ บางนา บางพลี บางปู</a></li>
+<li><a href="/ayutthaya-saraburi/">ตาข่ายกันนก อยุธยา สระบุรี โรจนะ ไฮเทค</a></li>
+<li><a href="/hua-hin-prachuap/">ตาข่ายกันนก หัวหิน ชะอำ เพชรบุรี</a></li>
+</ul>
+</div>
+
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #047857;border-radius:12px;padding:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 ภาคเหนือ (สาขาเชียงใหม่)</h2>
+<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">ทีมช่างประจำภาคเหนือ — โทร <a href="tel:0936415623"><strong>093-641-5623</strong></a></p>
+<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
+<li><a href="/chiang-mai/">ตาข่ายกันนก เชียงใหม่ (นิมมาน หางดง สันทราย)</a></li>
+<li><a href="/chiang-rai-lamphun/">ตาข่ายกันนก เชียงราย ลำพูน ลำปาง</a></li>
+<li><a href="/phitsanulok/">ตาข่ายกันนก พิษณุโลก สุโขทัย นครสวรรค์</a></li>
+</ul>
+</div>
+
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:4px solid #0284c7;border-radius:12px;padding:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.1rem;margin:0 0 8px;">📍 ภาคตะวันออก (EEC) &amp; ภาคใต้</h2>
+<p style="font-size:0.88rem;color:#475569;margin:0 0 10px;">ทีมช่างชลบุรี/ตะวันออก — โทร <a href="tel:0956292448"><strong>095-629-2448</strong></a></p>
+<ul style="margin:0;padding-left:1.2rem;line-height:1.9;font-size:0.9rem;">
+<li><a href="/chonburi/">ตาข่ายกันนก ชลบุรี ศรีราชา บางแสน</a></li>
+<li><a href="/pattaya/">ตาข่ายกันนก พัทยา จอมเทียน คอนโดริมทะเล</a></li>
+<li><a href="/rayong/">ตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง EEC</a></li>
+<li><a href="/phuket/">ตาข่ายกันนก ภูเก็ต หาดใหญ่ สมุย ภาคใต้</a></li>
+</ul>
+</div>
+
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อยเกี่ยวกับการติดตั้งในต่างจังหวัด</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">อยู่ต่างจังหวัด รับติดตั้งตาข่ายกันนกและหนามกันนกไหม?</summary>
+<p style="margin:8px 0 0;color:#475569;">รับติดตั้งทั่วประเทศครับ เรามีศูนย์ทีมช่างหลักในภาคอีสาน (ขอนแก่น), ภาคเหนือ (เชียงใหม่), ภาคตะวันออก (ชลบุรี) และส่วนกลาง (กรุงเทพฯ) จึงเข้าบริการต่างจังหวัดได้รวดเร็วและประหยัดค่าเดินทางครับ</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ส่งรูปหน้างานประเมินราคาเบื้องต้นก่อนนัดช่างได้ไหม?</summary>
+<p style="margin:8px 0 0;color:#475569;">ได้ครับ เพียงถ่ายรูปจุดที่นกเกาะพร้อมแจ้งจังหวัดทาง LINE: phanupong_oil หรือลองคำนวณงบประมาณเบื้องต้นได้ทันทีที่หน้า <a href="/bird-net-price/">ตารางราคาและเครื่องคำนวณราคา</a></p>
+</details>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 20. Dedicated Video Watch Page 1: Condo Balcony HDPE Bird Net
+    'video-condo-bird-net' => array(
+        'title' => 'วิดีโอผลงานติดตั้งตาข่ายกันนก ระเบียงคอนโด HDPE โปร่งแสง ไม่บังวิว',
+        'seo'   => array(
+            'title' => 'วิดีโอรีวิวติดตั้งตาข่ายกันนก ระเบียงคอนโด ไม่บังวิว ผ่านนิติฯ | Birds Go Away',
+            'desc'  => 'ชมวิดีโอหน้างานจริงการติดตั้งตาข่ายกันนก HDPE 2500D สี Transparent Black บนระเบียงคอนโด ขึงตึงเรียบร้อย แทบมองไม่เห็นจากภายนอก รับประกันงานติดตั้ง 3 ปี โทร 062-996-4994',
+            'focus' => 'วิดีโอติดตั้งตาข่ายกันนก คอนโด',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">วิดีโอผลงานติดตั้งตาข่ายกันนก ระเบียงคอนโด — HDPE โปร่งแสง ไม่บังวิว</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ชมภาพหน้างานจริงหลังติดตั้งตาข่ายกันนก HDPE 2500D สี Transparent Black บนระเบียงคอนโด ขึงตึงด้วยสลิงสแตนเลส SUS304 แทบมองไม่เห็น ไม่บดบังทัศนียภาพ ผ่านระเบียบนิติบุคคลคอนโด</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:820px;margin:1.5rem auto;">
+<div class="birdnet-watch-player">
+<video controls playsinline preload="metadata" poster="' . $assets_base . '/new-netting-balcony.jpg" width="800" height="450" style="width:100%;max-height:520px;border-radius:14px;background:#0f172a;display:block;">
+<source src="' . $assets_base . '/reel-06.mp4" type="video/mp4">
+<track kind="captions" srclang="th" label="คำบรรยายภาษาไทย" src="/captions-th.vtt" default>
+</video>
+</div>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem;margin-top:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.15rem;margin:0 0 8px;">รายละเอียดงานในวิดีโอ</h2>
+<ul style="color:#475569;line-height:1.8;margin:0;padding-left:1.25rem;">
+<li><strong>วัสดุ:</strong> ตาข่ายกันนก HDPE 2500D/1ply สี Transparent Black ผสมสารกัน UV อายุใช้งาน 6–7 ปี</li>
+<li><strong>ขนาดช่องตา:</strong> 18 × 18 มม. ป้องกันได้ทั้งนกพิราบและนกกระจอก 100%</li>
+<li><strong>ระยะเวลาติดตั้ง:</strong> 2–4 ชั่วโมงต่อห้อง พร้อมรับประกันงานติดตั้ง 3 ปี</li>
+<li><strong>ราคาเริ่มต้น:</strong> 350 บาท/ตร.ม. — <a href="/bird-net-price/">คำนวณราคาเบื้องต้น</a> | <a href="/condo-bird-net/">ดูรายละเอียดงานคอนโด</a></li>
+</ul>
+</div>
+<p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-factory-bird-net/">วิดีโองานโรงงาน &amp; โรยตัว</a> | <a href="/video-bird-spikes/">วิดีโอติดหนามกันนก SUS304</a> | <a href="/portfolio/">รวมผลงานทั้งหมด 32+ โปรเจกต์</a></p>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 21. Dedicated Video Watch Page 2: Factory & Warehouse Bird Proofing
+    'video-factory-bird-net' => array(
+        'title' => 'วิดีโอผลงานติดตั้งตาข่ายกันนก โรงงาน โกดัง มาตรฐาน GMP/HACCP',
+        'seo'   => array(
+            'title' => 'วิดีโอติดตั้งตาข่ายกันนก โรงงาน โกดัง คลังสินค้า ทีมโรยตัว Safety | Birds Go Away',
+            'desc'  => 'ชมวิดีโอหน้างานจริงทีมช่างติดตั้งตาข่ายกันนกโรงงานและโกดังสินค้า ด้วยระบบความปลอดภัยบนที่สูง SAFESIRI วิศวกร กว. คุมงาน รองรับตรวจประเมิน GMP/HACCP รับประกัน 3 ปี',
+            'focus' => 'วิดีโอติดตั้งตาข่ายกันนก โรงงาน',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">วิดีโอผลงานติดตั้งตาข่ายกันนก โรงงานและโกดังสินค้า — มาตรฐาน GMP / HACCP</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ชมขั้นตอนการทำงานจริงของทีมช่าง Birds Go Away ในพื้นที่โรงงานและโกดังหลังคาสูง สวมอุปกรณ์ Safety ครบชุด คุมงานโดยวิศวกร กว. ปิดกั้นนกพิราบและนกกระจอกไม่ให้ปนเปื้อนสินค้า</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:820px;margin:1.5rem auto;">
+<div class="birdnet-watch-player">
+<video controls playsinline preload="metadata" poster="' . $assets_base . '/birdnet-20.webp" width="800" height="450" style="width:100%;max-height:520px;border-radius:14px;background:#0f172a;display:block;">
+<source src="' . $assets_base . '/reel-05.mp4" type="video/mp4">
+<track kind="captions" srclang="th" label="คำบรรยายภาษาไทย" src="/captions-th.vtt" default>
+</video>
+</div>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem;margin-top:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.15rem;margin:0 0 8px;">มาตรฐานความปลอดภัยและเอกสารสำหรับโรงงาน</h2>
+<ul style="color:#475569;line-height:1.8;margin:0;padding-left:1.25rem;">
+<li><strong>เอกสารครบชุด:</strong> ใบรับรองโรยตัว SAFESIRI, ใบ จป.หัวหน้างาน, ใบ กว. วิศวกร, JSA และใบกำกับภาษี</li>
+<li><strong>วางแผนเข้างานยืดหยุ่น:</strong> สามารถเข้าติดตั้งวันหยุดเสาร์–อาทิตย์เพื่อไม่กระทบไลน์การผลิต</li>
+<li><strong>ดูรายละเอียดเพิ่มเติม:</strong> <a href="/factory-bird-net/">บริการติดตั้งตาข่ายกันนกโรงงาน</a> | <a href="/bird-control-warehouse-loading-dock/">วิธีกันนกบริเวณ Loading Dock</a></li>
+</ul>
+</div>
+<p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a> | <a href="/video-bird-spikes/">วิดีโอติดหนามกันนก SUS304</a> | <a href="/portfolio/">รวมผลงานทั้งหมด</a></p>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 22. Dedicated Video Watch Page 3: SUS304 Stainless Steel Bird Spikes
+    'video-bird-spikes' => array(
+        'title' => 'วิดีโอผลงานติดตั้งหนามกันนก สแตนเลส SUS304 90 ขา/เมตร',
+        'seo'   => array(
+            'title' => 'วิดีโอติดตั้งหนามกันนก สแตนเลส SUS304 กันนกพิราบเกาะขอบอาคาร | Birds Go Away',
+            'desc'  => 'ชมวิดีโอหน้างานจริงการติดตั้งหนามกันนกสแตนเลสแท้ SUS304 ถี่พิเศษ 90 ขาต่อเมตร ไม่เป็นสนิม 10+ ปี ปลายมนไม่ทำร้ายนก เหมาะกับขอบหน้าต่าง คาน ป้าย และคอมแอร์',
+            'focus' => 'วิดีโอติดตั้งหนามกันนก สแตนเลส',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">วิดีโอผลงานติดตั้งหนามกันนก สแตนเลส SUS304 — ไม่เป็นสนิม 10+ ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ชมตัวอย่างงานติดตั้งหนามกันนกสแตนเลส SUS304 แท้ ความถี่ 90 ขา/เมตร ดัดปรับองศาตามแนวขอบอาคาร ป้องกันนกพิราบลงเกาะได้อย่างเด็ดขาดโดยไม่ทำร้ายนก</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:820px;margin:1.5rem auto;">
+<div class="birdnet-watch-player">
+<video controls playsinline preload="metadata" poster="' . $assets_base . '/new-spikes-closeup.jpg" width="800" height="450" style="width:100%;max-height:520px;border-radius:14px;background:#0f172a;display:block;">
+<source src="' . $assets_base . '/reel-08.mp4" type="video/mp4">
+<track kind="captions" srclang="th" label="คำบรรยายภาษาไทย" src="/captions-th.vtt" default>
+</video>
+</div>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem;margin-top:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.15rem;margin:0 0 8px;">จุดเด่นของหนามกันนก SUS304 Birds Go Away</h2>
+<ul style="color:#475569;line-height:1.8;margin:0;padding-left:1.25rem;">
+<li><strong>สแตนเลสแท้ SUS304:</strong> ทนแดด ทนฝน ทนไอเกลือทะเล ไม่กรอบหักเหมือนหนามพลาสติก</li>
+<li><strong>ความถี่ 90 ขา/เมตร:</strong> นกพิราบไม่สามารถแทรกตัวลงเกาะหรือวางกิ่งไม้ทำรังได้</li>
+<li><strong>ดูสเปคและราคา:</strong> <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> | <a href="/bird-net-price/">คำนวณราคาเบื้องต้น</a></li>
+</ul>
+</div>
+<p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a> | <a href="/video-factory-bird-net/">วิดีโองานโรงงาน &amp; โกดัง</a> | <a href="/portfolio/">รวมผลงานทั้งหมด</a></p>
+</div>
+<!-- /wp:html -->',
+    ),
 );
 
 $seo_expansion_posts = array(

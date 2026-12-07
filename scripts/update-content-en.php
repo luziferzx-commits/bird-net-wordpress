@@ -1673,9 +1673,9 @@ foreach ($en_pages as $slug => $page_data) {
 // Set EN home page SEO
 $en_home = get_page_by_path('en/home');
 if ($en_home) {
-    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Thailand — Pigeon Control & Spikes | Birds Go Away');
-    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Professional bird net installation across Thailand (Bangkok, Pattaya, Chiang Mai, Khon Kaen, Chonburi). HDPE balcony nets, SUS304 spikes, solar guards. 3-year warranty. Call 062-996-4994');
-    update_post_meta($en_home->ID, '_yoast_wpseo_focuskw', 'bird net installation Thailand');
+    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Thailand — From 350 THB/sqm, 3-Yr Warranty | Birds Go Away');
+    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Professional bird net & pigeon control installation across Thailand (Bangkok, Pattaya, Chiang Mai, Phuket, Khon Kaen). Invisible HDPE balcony nets, SUS304 spikes & solar guards. Free quote: 062-996-4994');
+    update_post_meta($en_home->ID, '_yoast_wpseo_focuskw', 'bird net installation');
     echo "Set EN home SEO meta\n";
 }
 

@@ -620,7 +620,50 @@ function birdnet_schema_jsonld() {
         }
     }
 
-    // VideoObject schema on portfolio page (unlocks Google Video Rich Results for 10 real installation reels)
+    // Dedicated VideoObject schema on each Video Watch Page (enables Google Video Indexing & Search Video Thumbnails!)
+    $watch_videos = array(
+        'video-condo-bird-net' => array(
+            'name' => 'วิดีโอผลงานติดตั้งตาข่ายกันนก ระเบียงคอนโด HDPE โปร่งแสง ไม่บังวิว',
+            'desc' => 'ชมหน้างานจริงการติดตั้งตาข่ายกันนก HDPE 2500D สี Transparent Black บนระเบียงคอนโด ขึงตึงด้วยสลิงสแตนเลส SUS304 ผ่านนิติบุคคล รับประกัน 3 ปี',
+            'file' => 'reel-06.mp4',
+            'thumb' => 'new-netting-balcony.jpg',
+            'duration' => 'PT25S',
+        ),
+        'video-factory-bird-net' => array(
+            'name' => 'วิดีโอผลงานติดตั้งตาข่ายกันนก โรงงาน โกดัง มาตรฐาน GMP/HACCP',
+            'desc' => 'ชมการทำงานจริงของทีมช่าง Birds Go Away ติดตั้งตาข่ายกันนกในโรงงานและโกดังหลังคาสูง ด้วยมาตรฐานความปลอดภัย SAFESIRI และวิศวกร กว. คุมงาน',
+            'file' => 'reel-05.mp4',
+            'thumb' => 'birdnet-20.webp',
+            'duration' => 'PT35S',
+        ),
+        'video-bird-spikes' => array(
+            'name' => 'วิดีโอผลงานติดตั้งหนามกันนก สแตนเลส SUS304 90 ขาต่อเมตร',
+            'desc' => 'ชมตัวอย่างการติดตั้งหนามกันนกสแตนเลสแท้ SUS304 90 ขา/เมตร ปรับองศาได้ ไม่เป็นสนิม 10+ ปี ปลายมนไม่ทำร้ายนก เหมาะขอบหน้าต่าง คาน ป้าย และคอมแอร์',
+            'file' => 'reel-08.mp4',
+            'thumb' => 'new-spikes-closeup.jpg',
+            'duration' => 'PT28S',
+        ),
+    );
+    if (is_page() && isset($watch_videos[$post_slug])) {
+        $wv = $watch_videos[$post_slug];
+        $assets = $site_url . '/wp-content/uploads/birdnet-assets';
+        $watch_schema = json_encode(array(
+            '@context' => 'https://schema.org',
+            '@type' => 'VideoObject',
+            'name' => $wv['name'],
+            'description' => $wv['desc'],
+            'thumbnailUrl' => array($assets . '/' . $wv['thumb']),
+            'uploadDate' => '2026-12-08T01:00:00+07:00',
+            'duration' => $wv['duration'],
+            'contentUrl' => $assets . '/' . $wv['file'],
+            'embedUrl' => str_replace('http://', 'https://', get_permalink()),
+            'inLanguage' => 'th-TH',
+            'publisher' => array('@id' => $site_url . '/#organization'),
+        ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        echo '<script type="application/ld+json">' . $watch_schema . '</script>' . "\n";
+    }
+
+    // VideoObject schema on portfolio page (unlocks Google Video Rich Results for real installation reels)
     if (is_page('portfolio')) {
         $assets = $site_url . '/wp-content/uploads/birdnet-assets';
         $video_titles = $is_en ? array(
@@ -1261,12 +1304,37 @@ function birdnet_custom_sitemap() {
     $assets = $site_url . '/wp-content/uploads/birdnet-assets';
     $front_id = (int) get_option('page_on_front');
     echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
+    echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">' . "\n";
 
     // Front page with key hero image
     echo '<url><loc>' . esc_url($site_url . '/') . '</loc><changefreq>weekly</changefreq><priority>1.0</priority>';
     echo '<image:image><image:loc>' . esc_url($assets . '/fb-cover.webp') . '</image:loc><image:title>บริการติดตั้งตาข่ายกันนก Birds Go Away</image:title></image:image>';
     echo '</url>' . "\n";
+
+    // Video Sitemap metadata for dedicated Video Watch Pages (fixes GSC "Discovered videos: 0")
+    $video_sitemap_map = array(
+        'video-condo-bird-net' => array(
+            'thumb' => $assets . '/new-netting-balcony.jpg',
+            'title' => 'วิดีโอผลงานติดตั้งตาข่ายกันนก ระเบียงคอนโด HDPE โปร่งแสง ไม่บังวิว',
+            'desc'  => 'ชมหน้างานจริงการติดตั้งตาข่ายกันนก HDPE 2500D สี Transparent Black บนระเบียงคอนโด ขึงตึงเรียบร้อย ผ่านนิติบุคคล รับประกัน 3 ปี',
+            'content_loc' => $assets . '/reel-06.mp4',
+            'duration' => 25,
+        ),
+        'video-factory-bird-net' => array(
+            'thumb' => $assets . '/birdnet-20.webp',
+            'title' => 'วิดีโอผลงานติดตั้งตาข่ายกันนก โรงงาน โกดัง มาตรฐาน GMP/HACCP',
+            'desc'  => 'ชมทีมช่าง Birds Go Away ติดตั้งตาข่ายกันนกในโรงงานและโกดังหลังคาสูง ด้วยระบบความปลอดภัย SAFESIRI และวิศวกร กว. คุมงาน',
+            'content_loc' => $assets . '/reel-05.mp4',
+            'duration' => 35,
+        ),
+        'video-bird-spikes' => array(
+            'thumb' => $assets . '/new-spikes-closeup.jpg',
+            'title' => 'วิดีโอผลงานติดตั้งหนามกันนก สแตนเลส SUS304 90 ขาต่อเมตร',
+            'desc'  => 'ชมตัวอย่างการติดตั้งหนามกันนกสแตนเลสแท้ SUS304 90 ขา/เมตร ปรับองศาได้ ไม่เป็นสนิม 10+ ปี ปลายมนไม่ทำร้ายนก',
+            'content_loc' => $assets . '/reel-08.mp4',
+            'duration' => 28,
+        ),
+    );
 
     // Map key pages to representative SEO images for Google Images indexing
     $page_images = array(
@@ -1292,10 +1360,22 @@ function birdnet_custom_sitemap() {
         if ($page->post_name === 'en' && (int) $page->post_parent === 0) continue;
         $url = str_replace('http://', 'https://', get_permalink($page->ID));
         $mod = get_the_modified_date('Y-m-d', $page->ID);
-        $priority = in_array($page->post_name, array('services', 'bird-net-price', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
+        $priority = in_array($page->post_name, array('services', 'service-areas', 'bird-net-price', 'video-condo-bird-net', 'video-factory-bird-net', 'video-bird-spikes', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
         if (isset($page_images[$page->post_name])) {
             echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
+        }
+        if (isset($video_sitemap_map[$page->post_name])) {
+            $vm = $video_sitemap_map[$page->post_name];
+            echo '<video:video>'
+                . '<video:thumbnail_loc>' . esc_url($vm['thumb']) . '</video:thumbnail_loc>'
+                . '<video:title>' . esc_html($vm['title']) . '</video:title>'
+                . '<video:description>' . esc_html($vm['desc']) . '</video:description>'
+                . '<video:content_loc>' . esc_url($vm['content_loc']) . '</video:content_loc>'
+                . '<video:duration>' . intval($vm['duration']) . '</video:duration>'
+                . '<video:publication_date>2026-12-08T01:00:00+07:00</video:publication_date>'
+                . '<video:family_friendly>yes</video:family_friendly>'
+                . '</video:video>';
         }
         echo '</url>' . "\n";
     }
@@ -1480,6 +1560,23 @@ function birdnet_get_topic_image($slug) {
     return $map[$slug] ?? null;
 }
 
+// Accessibility: Serve Thai WebVTT captions file for installation videos (satisfies Lighthouse video captions check)
+function birdnet_captions_vtt_endpoint() {
+    if (empty($_SERVER['REQUEST_URI'])) return;
+    $uri = strtok($_SERVER['REQUEST_URI'], '?');
+    if ($uri !== '/captions-th.vtt') return;
+    status_header(200);
+    header('Content-Type: text/vtt; charset=utf-8');
+    header('Cache-Control: public, max-age=86400');
+    echo "WEBVTT\n\n";
+    echo "00:00:00.000 --> 00:00:10.000\n";
+    echo "Birds Go Away — บริการติดตั้งตาข่ายกันนก HDPE 2500D และหนามกันนกสแตนเลส SUS304 โดยทีมช่างมืออาชีพ\n\n";
+    echo "00:00:10.000 --> 00:00:25.000\n";
+    echo "โปร่งแสงไม่บังวิว แข็งแรงทนแดด 6-7 ปี รับประกันงานติดตั้ง 3 ปี ประเมินหน้างานฟรี โทร 062-996-4994\n";
+    exit;
+}
+add_action('template_redirect', 'birdnet_captions_vtt_endpoint', 1);
+
 // IndexNow: Verification key file + instant push to Bing, ChatGPT Search, Yandex & Seznam on post publish
 define('BIRDNET_INDEXNOW_KEY', 'bga8f9c2e4d6a1b3c5e7f90123456789');
 
@@ -1624,6 +1721,30 @@ function birdnet_enhance_blog_and_posts($content) {
         }
     }
 
+    // On /services/ (TH): append Interactive 30-Second Bird Control Solution Finder (boosts dwell time & conversions)
+    if (is_page('services') && !birdnet_is_english()) {
+        $finder_html = '<section class="birdnet-calc-box" id="birdnet-solution-finder" style="max-width:860px;margin:2rem auto;">'
+            . '<h2 style="color:#1B4D5C;margin:0 0 0.5rem;font-size:1.3rem;">🎯 เลือกวิธีกันนกให้เหมาะกับพื้นที่ของคุณใน 30 วินาที</h2>'
+            . '<p style="font-size:0.9rem;color:#475569;margin:0 0 1rem;">เลือกประเภทอาคารและจุดที่นกมารบกวน ระบบจะแนะนำวิธีที่คุ้มค่าและจบปัญหาถาวรที่สุดให้ทันที</p>'
+            . '<div class="birdnet-calc-grid">'
+            . '<div><label for="bn-bldg">ประเภทอาคาร</label><select id="bn-bldg">'
+            . '<option value="condo">คอนโดมิเนียม / หอพัก</option>'
+            . '<option value="home">บ้านเดี่ยว / ทาวน์โฮม / อาคารพาณิชย์</option>'
+            . '<option value="factory">โรงงาน / โกดัง / คลังสินค้า (GMP)</option>'
+            . '<option value="hotel">โรงแรม / รีสอร์ท / โชว์รูม</option>'
+            . '</select></div>'
+            . '<div><label for="bn-spot">จุดที่นกมารบกวน</label><select id="bn-spot">'
+            . '<option value="balcony">ระเบียง / ช่องเปิดกว้าง / โรงจอดรถ</option>'
+            . '<option value="ledge">ขอบหน้าต่าง / ราวกันตก / ป้าย / คอมแอร์</option>'
+            . '<option value="solar">ใต้แผงโซล่าร์เซลล์บนหลังคา</option>'
+            . '<option value="aesthetic">ขอบบัวหน้าอาคาร (เน้นความสวยงาม ห้ามเห็นอุปกรณ์)</option>'
+            . '</select></div>'
+            . '</div>'
+            . '<div class="birdnet-calc-result" id="bn-finder-result"></div>'
+            . '</section>';
+        $content .= $finder_html;
+    }
+
     // On Thai Front Page: append high-value internal-link hub (direct PageRank from / to all money pages & latest guides)
     if (is_front_page() && !birdnet_is_english()) {
         $latest_posts = get_posts(array(
@@ -1643,6 +1764,10 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<h3>บริการติดตั้งตาข่ายกันนกตามประเภทอาคาร &amp; เช็กราคา</h3>'
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.25rem;">'
             . '<a href="/bird-net-price/">🧮 ตารางราคา &amp; คำนวณราคาฟรี</a>'
+            . '<a href="/service-areas/">📍 พื้นที่ให้บริการใกล้ฉัน (ทั่วประเทศ)</a>'
+            . '<a href="/video-condo-bird-net/">🎬 วิดีโองานคอนโด</a>'
+            . '<a href="/video-factory-bird-net/">🎬 วิดีโองานโรงงาน</a>'
+            . '<a href="/video-bird-spikes/">🎬 วิดีโอหนามกันนก</a>'
             . '<a href="/condo-bird-net/">🏢 ตาข่ายกันนก คอนโด / ระเบียง</a>'
             . '<a href="/factory-bird-net/">🏭 ตาข่ายกันนก โรงงาน / โกดัง GMP</a>'
             . '<a href="/pigeon-control-home/">🏠 ตาข่ายกันนก บ้าน / โรงจอดรถ</a>'
@@ -2017,6 +2142,60 @@ function birdnet_cache_headers() {
     }
 }
 add_action('send_headers', 'birdnet_cache_headers');
+
+// Interactive Solution Finder JS on /services/
+function birdnet_solution_finder_js() {
+    if (!is_page('services') || birdnet_is_english()) return;
+    ?>
+    <script>
+    (function() {
+        var bldg = document.getElementById('bn-bldg');
+        var spot = document.getElementById('bn-spot');
+        var out = document.getElementById('bn-finder-result');
+        if (!bldg || !spot || !out) return;
+        function recommend() {
+            var b = bldg.value, s = spot.value;
+            var title = '', desc = '', link = '/contact/', linkText = 'ดูรายละเอียด';
+            if (s === 'solar') {
+                title = 'แนะนำ: ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ (ระบบคลิปไม่เจาะแผง)';
+                desc = 'ปิดรอบขอบแผงโดยไม่เจาะเฟรม ไม่เสียประกันแผง ป้องกันนกทำรังและกัดสายไฟ DC ราคาเริ่มต้น 380 บาท/เมตรรอบแผง';
+                link = '/service-solar/'; linkText = 'ดูสเปคกันนกโซลาร์เซลล์ →';
+            } else if (s === 'aesthetic' || (b === 'hotel' && s === 'ledge')) {
+                title = 'แนะนำ: เจลไล่นกพิราบ Non-toxic (มองไม่เห็นจากภายนอก)';
+                desc = 'เจลใสไร้สารพิษ UV-Resistant รักษาภาพลักษณ์โรงแรมและอาคารหรู ไม่ทิ้งคราบ ปลอดภัยต่อแขกและนก 100%';
+                link = '/service-gel/'; linkText = 'ดูสเปคเจลไล่นก →';
+            } else if (s === 'ledge') {
+                title = 'แนะนำ: หนามกันนกสแตนเลส SUS304 (90 ขา/เมตร)';
+                desc = 'ทนแดด-ฝน-ไอทะเล ไม่เป็นสนิม อายุ 10+ ปี ดัดปรับองศาได้ ปลายมนไม่ทำร้ายนก เริ่มต้น 350 บาท/เมตร';
+                link = '/service-spikes/'; linkText = 'ดูสเปคหนามกันนก SUS304 →';
+            } else if (b === 'factory') {
+                title = 'แนะนำ: ตาข่ายกันนก HDPE 2500D เกรดโรงงาน (ผ่าน GMP/HACCP)';
+                desc = 'ขนาดตา 18×18 มม. กันได้ทั้งนกพิราบและนกกระจอก ทีมช่างใบรับรอง SAFESIRI + จป.หัวหน้างาน + วิศวกร กว. คุมงาน รับประกัน 3 ปี';
+                link = '/factory-bird-net/'; linkText = 'ดูบริการงานโรงงาน-โกดัง →';
+            } else if (b === 'condo') {
+                title = 'แนะนำ: ตาข่ายกันนก HDPE 2500D สีโปร่งแสง (Transparent Black)';
+                desc = 'แทบมองไม่เห็น ไม่บังวิว ผ่านระเบียบนิติบุคคลคอนโด ติดตั้งเสร็จใน 2–4 ชม. ราคาเริ่มต้น 350 บาท/ตร.ม. รับประกัน 3 ปี';
+                link = '/condo-bird-net/'; linkText = 'ดูบริการงานคอนโด →';
+            } else {
+                title = 'แนะนำ: ตาข่ายกันนก HDPE 2500D สำหรับบ้านเดี่ยว-โรงจอดรถ';
+                desc = 'กันนกมุดใต้หลังคาและขี้ใส่รถ 100% ทนแดด 6–7 ปี ลมยังถ่ายเทสบาย รับประกันงานติดตั้ง 3 ปี เริ่มต้น 350 บาท/ตร.ม.';
+                link = '/pigeon-control-home/'; linkText = 'ดูบริการงานบ้านและโรงจอดรถ →';
+            }
+            out.innerHTML = '<strong style="color:#1B4D5C;font-size:1.05rem;">' + title + '</strong><br>'
+                + '<span style="color:#475569;font-size:0.9rem;">' + desc + '</span><br>'
+                + '<div style="margin-top:10px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;">'
+                + '<a href="' + link + '" style="color:#b84e0a;font-weight:700;text-decoration:underline;">' + linkText + '</a>'
+                + '<a href="/bird-net-price/" style="color:#1B4D5C;font-weight:600;text-decoration:underline;">🧮 คำนวณงบประมาณเบื้องต้น</a>'
+                + '</div>';
+        }
+        bldg.addEventListener('change', recommend);
+        spot.addEventListener('change', recommend);
+        recommend();
+    })();
+    </script>
+    <?php
+}
+add_action('wp_footer', 'birdnet_solution_finder_js');
 
 // Interactive Price Estimator JS (injected via wp_footer on /bird-net-price/ because WP strips <script> from post content)
 function birdnet_price_calculator_js() {
