@@ -5,7 +5,7 @@
  Author:       Birds Go Away Team
  Author URI:   https://birdsgoaway.com
  Template:     astra
- Version:      14.10.0
+ Version:      14.11.0
  Text Domain:  birdnet-child
 */
 
@@ -2153,6 +2153,55 @@ body.birdnet-en .birdnet-top-bar { font-size: 0.78rem; }
     padding-left: 10px !important;
     padding-right: 10px !important;
     white-space: nowrap;
+  }
+}
+
+/* ===== Accessibility Polish (WCAG AA Contrast, Distinguishable Links, Mobile Touch Targets) ===== */
+.entry-content p a:not(.wp-block-button__link):not(.cta-call):not(.cta-line):not(.cta-form),
+.entry-content li a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.birdnet-blog-more,
+.birdnet-related-card span {
+  color: #b84e0a !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nav-cta-btn,
+.top-bar-cta,
+.birdnet-float-btn.phone,
+.birdnet-post-cta-btns .cta-call {
+  background: #c85a12 !important;
+  color: #ffffff !important;
+}
+
+.birdnet-float-btn.line,
+.sticky-cta-line,
+.birdnet-post-cta-btns .cta-line {
+  background: #047857 !important;
+  color: #ffffff !important;
+}
+
+@media (max-width: 768px) {
+  .birdnet-hub-chips {
+    gap: 10px;
+  }
+  .birdnet-hub-chips a {
+    padding: 9px 14px;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .footer-area-links {
+    line-height: 2.3;
+  }
+  .footer-area-links a {
+    display: inline-block;
+    padding: 4px 6px;
   }
 }
 

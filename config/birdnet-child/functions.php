@@ -65,11 +65,11 @@ function birdnet_async_noncritical_css($html, $handle) {
 }
 add_filter('style_loader_tag', 'birdnet_async_noncritical_css', 10, 2);
 
-// Performance & Fix 404 console error: Serve optimized 27KB retina transparent logo (fresh filename bypasses 1-yr Cloudflare PNG cache)
+// Performance & Fix 404 console error: Serve ultra-light 13.5KB WebP retina logo directly with explicit width/height
 function birdnet_custom_logo_html($html) {
     $is_en = birdnet_is_english();
     $home = $is_en ? home_url('/en/home/') : home_url('/');
-    $logo_url = home_url('/wp-content/uploads/birdnet-assets/logo-retina-240.png');
+    $logo_url = home_url('/wp-content/uploads/birdnet-assets/logo-retina-240.webp');
     $alt = $is_en ? 'Birds Go Away — Professional Bird Net Installation Thailand' : 'Birds Go Away — บริการติดตั้งตาข่ายกันนก';
     return '<a href="' . esc_url($home) . '" class="custom-logo-link" rel="home">'
         . '<img src="' . esc_url($logo_url) . '" class="custom-logo" alt="' . esc_attr($alt) . '" width="46" height="40" decoding="async" fetchpriority="high" />'
@@ -441,10 +441,10 @@ function birdnet_schema_jsonld() {
                     '@type' => 'OfferCatalog',
                     'name' => $is_en ? 'Bird Control & Netting Services' : 'บริการติดตั้งตาข่ายกันนกและป้องกันนกครบวงจร',
                     'itemListElement' => array(
-                        array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'HDPE Bird Netting Installation' : 'ติดตั้งตาข่ายกันนก HDPE 2500D')),
-                        array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'SUS304 Stainless Steel Bird Spikes' : 'ติดตั้งหนามกันนกสแตนเลส SUS304')),
-                        array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'Non-toxic Bird Repellent Gel' : 'ติดตั้งเจลไล่นกพิราบ Non-toxic')),
-                        array('@type' => 'Offer', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'Solar Panel Bird Proofing Mesh' : 'ติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์')),
+                        array('@type' => 'Offer', 'description' => $is_en ? 'UV-stabilized HDPE 2500D bird net installation with 3-year warranty' : 'บริการติดตั้งตาข่ายกันนก HDPE 2500D โปร่งแสง ทนแดด 6-7 ปี รับประกัน 3 ปี', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'HDPE Bird Netting Installation' : 'ติดตั้งตาข่ายกันนก HDPE 2500D')),
+                        array('@type' => 'Offer', 'description' => $is_en ? 'Rust-proof SUS304 stainless steel bird spikes (90 pins/m)' : 'บริการติดตั้งหนามกันนกสแตนเลส SUS304 90 ขา/เมตร ไม่เป็นสนิม 10+ ปี', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'SUS304 Stainless Steel Bird Spikes' : 'ติดตั้งหนามกันนกสแตนเลส SUS304')),
+                        array('@type' => 'Offer', 'description' => $is_en ? 'Non-toxic invisible transparent bird repellent gel for hotels & buildings' : 'บริการติดตั้งเจลไล่นกพิราบ Non-toxic มองไม่เห็น ปลอดภัย 100%', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'Non-toxic Bird Repellent Gel' : 'ติดตั้งเจลไล่นกพิราบ Non-toxic')),
+                        array('@type' => 'Offer', 'description' => $is_en ? 'Clip-on solar panel bird proofing mesh with zero drilling' : 'บริการติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน', 'itemOffered' => array('@type' => 'Service', 'name' => $is_en ? 'Solar Panel Bird Proofing Mesh' : 'ติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์')),
                     ),
                 ),
             ),
@@ -577,10 +577,14 @@ function birdnet_schema_jsonld() {
             'areaServed' => $area_served_nodes,
             'offers' => array(
                 '@type' => 'Offer',
-                'priceCurrency' => 'THB',
-                'price' => $sm['price'],
-                'unitText' => 'SQM',
-                'availability' => 'https://schema.org/InStock',
+                'description' => $sm['desc'],
+                'priceSpecification' => array(
+                    '@type' => 'UnitPriceSpecification',
+                    'price' => $sm['price'],
+                    'priceCurrency' => 'THB',
+                    'unitCode' => 'MTK',
+                    'unitText' => 'ตร.ม.',
+                ),
                 'url' => $site_url . '/contact/',
             ),
         ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
@@ -1039,7 +1043,7 @@ remove_action('wp_head', 'wlwmanifest_link');
 remove_action('wp_head', 'rsd_link');
 remove_action('wp_head', 'wp_shortlink_wp_head');
 
-// Optimize image loading: eager + fetchpriority="high" + explicit dimensions for hero LCP image, lazy + decoding="async" for others
+// Optimize image loading: responsive 480w/960w srcset + fetchpriority="high" for hero LCP image, lazy + decoding="async" for others
 function birdnet_lazy_load_images($content) {
     if (is_admin()) return $content;
     $content = preg_replace_callback('/<img\b[^>]*>/i', function($matches) {
@@ -1052,6 +1056,9 @@ function birdnet_lazy_load_images($content) {
             }
             if (stripos($tag, 'width=') === false) {
                 $tag = preg_replace('/<img/i', '<img width="960" height="355"', $tag, 1);
+            }
+            if (stripos($tag, 'srcset=') === false) {
+                $tag = preg_replace('/<img/i', '<img srcset="/wp-content/uploads/birdnet-assets/fb-cover-480.webp 480w, /wp-content/uploads/birdnet-assets/fb-cover.webp 960w" sizes="(max-width: 600px) 100vw, 960px"', $tag, 1);
             }
         } else {
             if (stripos($tag, 'loading=') === false) {
@@ -1124,7 +1131,7 @@ remove_action('wp_head', 'wp_site_icon', 99);
 function birdnet_preload_assets() {
     $favicon_url = get_stylesheet_directory_uri() . '/favicon.ico';
     if (is_front_page() || is_page('home')) {
-        echo '<link rel="preload" as="image" href="/wp-content/uploads/birdnet-assets/fb-cover.webp" fetchpriority="high">' . "\n";
+        echo '<link rel="preload" as="image" href="/wp-content/uploads/birdnet-assets/fb-cover.webp" imagesrcset="/wp-content/uploads/birdnet-assets/fb-cover-480.webp 480w, /wp-content/uploads/birdnet-assets/fb-cover.webp 960w" imagesizes="(max-width: 600px) 100vw, 960px" fetchpriority="high">' . "\n";
     }
     echo '<link rel="icon" type="image/x-icon" href="' . esc_url($favicon_url) . '">' . "\n";
     echo '<link rel="shortcut icon" href="' . esc_url($favicon_url) . '">' . "\n";
@@ -1361,8 +1368,9 @@ function birdnet_seo_redirects_and_410() {
         }
     }
 
-    // 3. Return HTTP 410 Gone for legacy pre-ownership spam paths (e.g. /shopdetail/...)
-    if (preg_match('#^/(shopdetail|shopbrand|item|goods|product_info)/#i', $path)) {
+    // 3. Return HTTP 410 Gone for legacy pre-ownership spam paths AND query-string spam (e.g. /shopdetail/... and /?detail/...)
+    $qs = $_SERVER['QUERY_STRING'] ?? '';
+    if (preg_match('#^/(shopdetail|shopbrand|item|goods|product_info)/#i', $path) || preg_match('#^(detail|shopdetail|shopbrand|item|goods)/#i', $qs)) {
         status_header(410);
         header('X-Robots-Tag: noindex, nofollow');
         header('Cache-Control: public, max-age=86400');
@@ -1465,6 +1473,9 @@ function birdnet_get_topic_image($slug) {
         'bird-net-for-townhome-and-shophouse'   => array($assets . '/new-netting-commercial.jpg', 'ติดตั้งตาข่ายกันนกอาคารพาณิชย์ ตึกแถว และดาดฟ้า Birds Go Away'),
         'pigeon-droppings-damage-car-paint-roof'=> array($assets . '/birdnet-03.webp', 'ติดตาข่ายกันนกโรงจอดรถ ป้องกันขี้นกพิราบกัดสีรถและหลังคาเมทัลชีท'),
         'bird-net-warranty-maintenance-guide'   => array($assets . '/new-netting-corner.jpg', 'ดูแลรักษาตาข่ายกันนก HDPE 2500D ให้ทนแดดฝนได้นาน 6-7 ปีขึ้นไป'),
+        'bird-net-diy-vs-professional'          => array($assets . '/new-netting-balcony.jpg', 'เปรียบเทียบติดตาข่ายกันนกเอง DIY กับจ้างช่างติดตาข่ายกันนกมืออาชีพ'),
+        'solar-panel-bird-net-price'            => array($assets . '/solar-netting-new.jpg', 'ราคาติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ระบบคลิปไม่เจาะแผง'),
+        'bird-control-warehouse-loading-dock'   => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนกโกดังและคลังสินค้าบริเวณประตู Loading Dock มาตรฐาน GMP'),
     );
     return $map[$slug] ?? null;
 }
@@ -1923,7 +1934,7 @@ add_filter('body_class', 'birdnet_en_body_class');
 
 // Ensure logo displays — JS fallback for broken image (ephemeral Docker uploads)
 function birdnet_logo_fallback() {
-    $fallback_url = home_url('/wp-content/uploads/birdnet-assets/logo-retina-240.png');
+    $fallback_url = home_url('/wp-content/uploads/birdnet-assets/logo-retina-240.webp');
     echo '<script>
     document.addEventListener("DOMContentLoaded", function() {
         var logos = document.querySelectorAll(".custom-logo, .ast-site-identity img");
