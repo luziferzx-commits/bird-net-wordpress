@@ -471,7 +471,7 @@ function birdnet_schema_jsonld() {
         $breadcrumb_items[] = array('@type' => 'ListItem', 'position' => 3, 'name' => get_the_title(), 'item' => str_replace('http://', 'https://', get_permalink()));
     } elseif (!is_front_page() && is_page()) {
         $service_slugs = array('service-hdpe', 'service-spikes', 'service-gel', 'service-solar', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home', 'bird-net-price');
-        $regional_slugs = array('khon-kaen', 'chiang-mai', 'chiang-rai-lamphun', 'chonburi', 'bangkok', 'korat', 'udon-thani', 'ubon-ratchathani', 'rayong', 'pattaya', 'phuket', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'hua-hin-prachuap', 'phitsanulok', 'maha-sarakham');
+        $regional_slugs = array('khon-kaen', 'chiang-mai', 'lamphun', 'chiang-rai-lamphun', 'chonburi', 'sriracha', 'bangkok', 'korat', 'udon-thani', 'ubon-ratchathani', 'rayong', 'pattaya', 'phuket', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'hua-hin-prachuap', 'phitsanulok', 'maha-sarakham');
         if (in_array($post_slug, $service_slugs, true) || in_array($post_slug, $regional_slugs, true)) {
             $breadcrumb_items[] = array(
                 '@type' => 'ListItem',
@@ -738,21 +738,21 @@ function birdnet_schema_jsonld() {
                 array('@type' => 'Question', 'name' => 'What certifications do you have?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'Registered company (0405567000088), SAFESIRI rope access certification, Engineering Council license, Safety Officer certification.')),
                 array('@type' => 'Question', 'name' => 'Will birds get hurt?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'No — all methods are 100% humane. Nets block entry, spikes have blunt tips, and bird gel is natural and safe for birds, people, and pets.')),
                 array('@type' => 'Question', 'name' => 'What does the warranty cover?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => '3-year warranty covering net tears, detachment, spikes loosening, and installation defects. Free repairs throughout warranty period.')),
-                array('@type' => 'Question', 'name' => 'Do you serve Bangkok and other provinces?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'Nationwide service with 3 offices: Khon Kaen (Isan), Chiang Mai (North), Chonburi (East). Bangkok and other provinces available.')),
+                array('@type' => 'Question', 'name' => 'Do you serve Bangkok and other provinces?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'We serve ALL job sizes in 3 core zones + adjacent neighbors: Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Pattaya, Sriracha, Rayong). For Bangkok and all other provinces, we accept commercial, factory, and warehouse projects from 100,000 THB+.')),
             );
         } else {
             $faq_items = array(
                 array('@type' => 'Question', 'name' => 'ตาข่ายกันนก HDPE มีอายุการใช้งานกี่ปี?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'ตาข่าย HDPE มีอายุการใช้งาน 6-7 ปี ผ่านการ UV Treatment ทนแดด ทนฝน เหมาะกับสภาพอากาศเมืองไทย พร้อมรับประกัน 3 ปี')),
                 array('@type' => 'Question', 'name' => 'ค่าบริการติดตั้งเริ่มต้นเท่าไหร่?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'ค่าบริการขึ้นอยู่กับพื้นที่และความยากง่ายของงาน เราให้บริการประเมินราคาฟรี โดยวิศวกรจะไปสำรวจหน้างานและเสนอราคาให้ภายใน 1-2 วัน สามารถติดต่อสอบถามได้ที่ 062-996-4994')),
                 array('@type' => 'Question', 'name' => 'ขั้นตอนการทำงานเป็นอย่างไร?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => '1) สำรวจหน้างาน วิศวกรไปดูพื้นที่จริง 2) เสนอราคาภายใน 1-2 วัน 3) นัดวันติดตั้ง 4) ทีมช่างพร้อมวิศวกรคุมงาน ใช้อุปกรณ์ความปลอดภัยครบ 5) ลูกค้าตรวจรับงานก่อนรับมอบ พร้อมรับประกันผลงาน')),
-                array('@type' => 'Question', 'name' => 'ให้บริการพื้นที่ไหนบ้าง?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'เราให้บริการหลัก 3 ภูมิภาค: ขอนแก่นและจังหวัดใกล้เคียงในภาคอีสาน, เชียงใหม่และจังหวัดภาคเหนือ, ชลบุรีและจังหวัดภาคตะวันออก สำหรับพื้นที่อื่นๆ สามารถสอบถามได้')),
+                array('@type' => 'Question', 'name' => 'ให้บริการพื้นที่ไหนบ้าง?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'รับงานทุกขนาด (บ้าน คอนโด อาคาร โรงงาน) ใน 3 พื้นที่หลักและจังหวัดใกล้เคียง: ขอนแก่น (+มหาสารคาม), เชียงใหม่ (+ลำพูน), และชลบุรี (+พัทยา ศรีราชา บางแสน ระยอง) ส่วนจังหวัดอื่นๆ ทั่วประเทศ รับเฉพาะงานโครงการ/โรงงาน/โกดัง มูลค่า 100,000 บาทขึ้นไป')),
                 array('@type' => 'Question', 'name' => 'ติดตั้งตาข่ายกันนกแล้วจะทำให้อาคารดูไม่สวยไหม?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'ตาข่าย HDPE ที่เราใช้เป็นสี Transparent Black (โปร่งแสง) เมื่อติดตั้งแล้วแทบมองไม่เห็นจากระยะไกล ไม่ทำให้อาคารดูเสียทัศนียภาพ เหมาะกับทุกรูปแบบอาคาร')),
                 array('@type' => 'Question', 'name' => 'ตาข่ายทนต่อสภาพอากาศได้ดีแค่ไหน?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'ตาข่าย HDPE 2500D/1ply มีแรงดึงขาดจุดปม 13 kg แรงดึงขาดเส้นด้าย 7 kg ผ่าน UV Treatment ทนแดดจัด ไม่เปื่อยยุ่ยจากฝน เหมาะกับสภาพอากาศร้อนชื้นของไทย')),
                 array('@type' => 'Question', 'name' => 'หนามกันนกสแตนเลสต่างจากหนามพลาสติกอย่างไร?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'หนามสแตนเลส SUS304 ของเรามี 90 ขาต่อ 1 เมตร ถี่กว่าหนามทั่วไป ไม่เป็นสนิม ทนทานตลอดอายุการใช้งาน ปรับองศาปลายหนามได้ตามพื้นที่ ทนแดด ทนฝน ไม่เสื่อมสภาพเร็วเหมือนพลาสติก')),
                 array('@type' => 'Question', 'name' => 'มีใบรับรองหรือมาตรฐานอะไรบ้าง?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'จดทะเบียนนิติบุคคลถูกต้อง (เลขทะเบียน 0405567000088) ใบรับรองโรยตัว SAFESIRI ใบประกอบวิชาชีพวิศวกร (กว.) จากสภาวิศวกร ใบ จป. หัวหน้างาน วิศวกรคุมงานทุกไซต์')),
                 array('@type' => 'Question', 'name' => 'ติดตั้งแล้วนกจะเจ็บไหม?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'ไม่เจ็บ ทุกวิธีเป็นสันติวิธี 100% ไม่ทำร้ายและไม่ฆ่านก ตาข่าย HDPE กันไม่ให้นกเข้าพื้นที่ หนามสแตนเลสปลายมนทำให้นกไม่สามารถเกาะได้ เจลไล่นกเป็นสารธรรมชาติ ปลอดภัยต่อนก คน และสัตว์เลี้ยง')),
                 array('@type' => 'Question', 'name' => 'การรับประกันกี่ปี? ครอบคลุมอะไรบ้าง?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'รับประกัน 3 ปี ครอบคลุมตาข่ายขาด หลุด หรือเสื่อมสภาพจากการใช้งานปกติ หนามหลุดหรือคลายตัว งานติดตั้งที่มีข้อบกพร่อง ทีมงานเข้าแก้ไขฟรีตลอดระยะประกัน')),
-                array('@type' => 'Question', 'name' => 'ติดตั้งในพื้นที่กรุงเทพฯ หรือต่างจังหวัดได้ไหม?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'บริการทั่วประเทศ มีสำนักงาน 3 แห่ง: ขอนแก่นครอบคลุมภาคอีสาน เชียงใหม่ครอบคลุมภาคเหนือ ชลบุรีครอบคลุมภาคตะวันออก ภาคกลาง กรุงเทพฯ และปริมณฑล สำหรับพื้นที่อื่นๆ ยินดีเดินทางไปทุกจังหวัด')),
+                array('@type' => 'Question', 'name' => 'ติดตั้งในพื้นที่กรุงเทพฯ หรือต่างจังหวัดได้ไหม?', 'acceptedAnswer' => array('@type' => 'Answer', 'text' => 'สำหรับงานบ้านและคอนโดทั่วไป บริษัทรับเฉพาะพื้นที่ ขอนแก่น (+มหาสารคาม), เชียงใหม่ (+ลำพูน), และชลบุรี (+พัทยา–ศรีราชา–ระยอง) ส่วนกรุงเทพฯ ปริมณฑล และต่างจังหวัดอื่นๆ รับเฉพาะงานโครงการ อาคาร โรงงาน หรือโกดัง มูลค่าตั้งแต่ 100,000 บาทขึ้นไปครับ')),
             );
         }
         $faq_schema = json_encode(array(
@@ -1016,9 +1016,10 @@ function birdnet_custom_footer() {
                     <a href="/khon-kaen/">ขอนแก่น</a> ·
                     <a href="/maha-sarakham/">มหาสารคาม</a> ·
                     <a href="/chiang-mai/">เชียงใหม่</a> ·
-                    <a href="/chiang-rai-lamphun/">ลำพูน-ภาคเหนือ</a> ·
+                    <a href="/lamphun/">ลำพูน</a> ·
                     <a href="/chonburi/">ชลบุรี</a> ·
-                    <a href="/pattaya/">พัทยา-ศรีราชา</a> ·
+                    <a href="/sriracha/">ศรีราชา-บางแสน</a> ·
+                    <a href="/pattaya/">พัทยา</a> ·
                     <a href="/rayong/">ระยอง</a>
                 </div>
                 <p style="margin-top:8px;font-size:0.78rem;color:#fde68a;"><strong>จังหวัดอื่น (รับเฉพาะงานโครงการ/โรงงาน 100,000.- ขึ้นไป):</strong> <a href="/bangkok/">กทม.</a> · <a href="/nonthaburi-pathumthani/">นนทบุรี-ปทุมฯ</a> · <a href="/samut-prakan/">สมุทรปราการ</a> · <a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี</a> · <a href="/korat/">โคราช</a> · <a href="/udon-thani/">อุดรฯ</a> · <a href="/phuket/">ภูเก็ต</a> · <a href="/service-areas/">ดูทั้งหมด</a></p>
@@ -1239,7 +1240,7 @@ function birdnet_og_meta_tags() {
     // Description
     $og_desc = '';
     if (is_front_page()) {
-        $og_desc = $is_en ? 'Professional bird net installation across Thailand. HDPE nets, stainless steel spikes, bird gel, solar panel guards. Free assessment. 3-year warranty.' : 'บริการติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส เจลไล่นก กันนกโซลาร์เซลล์ รับประกัน 3 ปี ประเมินหน้างานฟรีทั่วประเทศ โทร 062-996-4994';
+        $og_desc = $is_en ? 'Full-service bird net & spike installation in Khon Kaen, Maha Sarakham, Chiang Mai, Lamphun, Chonburi, Pattaya & Rayong (Other provinces: 100,000+ THB commercial projects). 3-year warranty.' : 'บริการติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส เจลไล่นก โซลาร์เซลล์ รับงานทุกขนาดใน ขอนแก่น (+มหาสารคาม) เชียงใหม่ (+ลำพูน) ชลบุรี (+พัทยา–ศรีราชา–ระยอง) เริ่ม 350.-/ตร.ม. รับประกัน 3 ปี โทร 062-996-4994';
     } elseif (is_page() || is_single()) {
         $og_desc = get_post_meta(get_the_ID(), '_yoast_wpseo_metadesc', true);
         if (!$og_desc) $og_desc = wp_trim_words(wp_strip_all_tags(get_the_excerpt()), 28, '...');
@@ -1336,7 +1337,9 @@ function birdnet_custom_sitemap() {
         'bird-net-price'      => array($assets . '/birdnet-07.webp', 'ตารางราคาติดตั้งตาข่ายกันนก เริ่มต้น 350 บาทต่อตารางเมตร'),
         'khon-kaen'           => array($assets . '/birdnet-07.webp', 'ติดตั้งตาข่ายกันนก ขอนแก่น รับประกัน 3 ปี'),
         'chiang-mai'          => array($assets . '/birdnet-05.webp', 'ติดตั้งตาข่ายกันนก เชียงใหม่ คอนโดและอาคาร'),
+        'lamphun'             => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนก ลำพูน นิคมอุตสาหกรรมภาคเหนือ คอนโดและบ้าน'),
         'chonburi'            => array($assets . '/birdnet-08.webp', 'ติดตั้งตาข่ายกันนก ชลบุรี พัทยา ศรีราชา'),
+        'sriracha'            => array($assets . '/new-netting-balcony.jpg', 'ติดตั้งตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง ชลบุรี'),
         'portfolio'           => array($assets . '/birdnet-01.webp', 'ผลงานติดตั้งตาข่ายกันนก 32 โปรเจกต์ Birds Go Away'),
     );
 
@@ -1347,7 +1350,7 @@ function birdnet_custom_sitemap() {
         if ($page->post_name === 'en' && (int) $page->post_parent === 0) continue;
         $url = str_replace('http://', 'https://', get_permalink($page->ID));
         $mod = get_the_modified_date('Y-m-d', $page->ID);
-        $priority = in_array($page->post_name, array('services', 'service-areas', 'bird-net-price', 'video-condo-bird-net', 'video-factory-bird-net', 'video-bird-spikes', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
+        $priority = in_array($page->post_name, array('services', 'service-areas', 'bird-net-price', 'video-condo-bird-net', 'video-factory-bird-net', 'video-bird-spikes', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'lamphun', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'sriracha', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
         if (isset($page_images[$page->post_name])) {
             echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
@@ -1425,6 +1428,18 @@ function birdnet_seo_redirects_and_410() {
         exit;
     }
 
+    // 1b. Consolidate stale WordPress core /wp-sitemap*.xml onto our enriched Image+Video /sitemap.xml
+    if (preg_match('#^/wp-sitemap(?:-[a-z0-9-]+)?\.xml$#i', $trimmed)) {
+        wp_redirect(home_url('/sitemap.xml'), 301);
+        exit;
+    }
+
+    // 1c. Redirect thin default /category/uncategorized/ archive to real /blog/ hub
+    if ($trimmed === '/category/uncategorized') {
+        wp_redirect(home_url('/blog/'), 301);
+        exit;
+    }
+
     // 2. 301 redirect old date-based blog post URLs (/YYYY/MM/DD/slug/) -> clean /slug/
     if (preg_match('#^/20[0-9]{2}/[0-9]{2}/[0-9]{2}/([^/]+)/?$#', $path, $m)) {
         $slug = sanitize_title($m[1]);
@@ -1446,6 +1461,9 @@ function birdnet_seo_redirects_and_410() {
     }
 }
 add_action('template_redirect', 'birdnet_seo_redirects_and_410', 0);
+
+// Disable redundant WP core /wp-sitemap.xml so Googlebot focuses 100% on our Image+Video /sitemap.xml
+add_filter('wp_sitemaps_enabled', '__return_false');
 
 // SEO: Prevent indexing of thin WordPress archives (category/uncategorized, tag, author, date, search)
 function birdnet_noindex_thin_archives() {
@@ -1498,9 +1516,11 @@ function birdnet_llms_txt() {
     echo "- [สมุทรปราการ บางนา บางพลี]({$site}/samut-prakan/)\n";
     echo "- [อยุธยา สระบุรี นิคมฯ โรจนะ ไฮเทค บางปะอิน]({$site}/ayutthaya-saraburi/)\n";
     echo "- [เชียงใหม่ ลำพูน ภาคเหนือ]({$site}/chiang-mai/)\n";
-    echo "- [เชียงราย ลำพูน ลำปาง ภาคเหนือตอนบน]({$site}/chiang-rai-lamphun/)\n";
+    echo "- [ลำพูน นิคมอุตสาหกรรมภาคเหนือ (รับงานทุกขนาด)]({$site}/lamphun/)\n";
+    echo "- [เชียงราย ลำปาง ภาคเหนือตอนบน]({$site}/chiang-rai-lamphun/)\n";
     echo "- [พิษณุโลก ภาคเหนือตอนล่าง]({$site}/phitsanulok/)\n";
-    echo "- [ชลบุรี ศรีราชา บางแสน]({$site}/chonburi/)\n";
+    echo "- [ชลบุรี บางแสน อมตะนคร]({$site}/chonburi/)\n";
+    echo "- [ศรีราชา บางแสน แหลมฉบัง (รับงานทุกขนาด)]({$site}/sriracha/)\n";
     echo "- [พัทยา จอมเทียน คอนโดริมทะเล]({$site}/pattaya/)\n";
     echo "- [ระยอง นิคมฯ EEC]({$site}/rayong/)\n";
     echo "- [หัวหิน ชะอำ เพชรบุรี คอนโดริมทะเล]({$site}/hua-hin-prachuap/)\n";
@@ -1547,6 +1567,9 @@ function birdnet_get_topic_image($slug) {
         'bird-net-diy-vs-professional'          => array($assets . '/new-netting-balcony.jpg', 'เปรียบเทียบติดตาข่ายกันนกเอง DIY กับจ้างช่างติดตาข่ายกันนกมืออาชีพ'),
         'solar-panel-bird-net-price'            => array($assets . '/solar-netting-new.jpg', 'ราคาติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ระบบคลิปไม่เจาะแผง'),
         'bird-control-warehouse-loading-dock'   => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนกโกดังและคลังสินค้าบริเวณประตู Loading Dock มาตรฐาน GMP'),
+        'chiang-mai-pigeon-control-guide'       => array($assets . '/birdnet-05.webp', 'เชียงใหม่ไล่นกพิราบและติดตั้งตาข่ายกันนกคอนโด บ้าน โรงงาน เชียงใหม่'),
+        'bird-net-installation-cost-guide'      => array($assets . '/birdnet-07.webp', 'ตารางราคาติดตาข่ายกันนก คอนโด บ้าน โรงงาน เริ่มต้น 350 บาทต่อตารางเมตร'),
+        'bird-spikes-installation-service-guide'=> array($assets . '/new-spikes-closeup.jpg', 'บริการติดตั้งหนามกันนกสแตนเลส SUS304 90 ขาต่อเมตร ไม่เป็นสนิม'),
     );
     return $map[$slug] ?? null;
 }
@@ -1626,6 +1649,8 @@ function birdnet_enhance_blog_and_posts($content) {
             'hua-hin-prachuap'       => 'หัวหิน ชะอำ เพชรบุรี',
             'ubon-ratchathani'       => 'อุบลราชธานี อีสานใต้',
             'chiang-rai-lamphun'     => 'เชียงราย ลำพูน ลำปาง',
+            'lamphun'                => 'ลำพูน นิคมอุตสาหกรรมภาคเหนือ',
+            'sriracha'               => 'ศรีราชา บางแสน แหลมฉบัง ชลบุรี',
             'phitsanulok'            => 'พิษณุโลก ภาคเหนือตอนล่าง',
             'maha-sarakham'          => 'มหาสารคาม ร้อยเอ็ด กาฬสินธุ์',
             'pigeon-control-home'    => 'บ้านเดี่ยว ทาวน์โฮม และโรงจอดรถ',
@@ -1639,7 +1664,7 @@ function birdnet_enhance_blog_and_posts($content) {
         );
         if (!$is_en && isset($gallery_pages[$slug])) {
             $loc = $gallery_pages[$slug];
-            $photos = in_array($slug, array('rayong', 'samut-prakan', 'ayutthaya-saraburi'), true)
+            $photos = in_array($slug, array('rayong', 'samut-prakan', 'ayutthaya-saraburi', 'lamphun'), true)
                 ? array(
                     array($assets . '/birdnet-20.webp', "ติดตั้งตาข่ายกันนก โรงงานและโกดัง {$loc}", 'ตาข่ายกันนกโรงงาน-โกดัง มาตรฐาน GMP'),
                     array($assets . '/birdnet-18.webp', "ติดตั้งตาข่ายกันนกและหนามกันนก {$loc}", 'ทีมช่าง Safety & มาตรฐานอุตสาหกรรม'),
@@ -1687,12 +1712,14 @@ function birdnet_enhance_blog_and_posts($content) {
             'nonthaburi-pathumthani' => array('/bangkok/' => 'กรุงเทพฯ', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/samut-prakan/' => 'สมุทรปราการ', '/chonburi/' => 'ชลบุรี'),
             'samut-prakan'           => array('/bangkok/' => 'กรุงเทพฯ', '/chonburi/' => 'ชลบุรี', '/pattaya/' => 'พัทยา', '/rayong/' => 'ระยอง-EEC'),
             'ayutthaya-saraburi'     => array('/nonthaburi-pathumthani/' => 'นนทบุรี-ปทุมธานี', '/bangkok/' => 'กรุงเทพฯ', '/korat/' => 'โคราช', '/phitsanulok/' => 'พิษณุโลก'),
-            'chiang-mai'             => array('/chiang-rai-lamphun/' => 'เชียงราย-ลำพูน-ลำปาง', '/phitsanulok/' => 'พิษณุโลก', '/bangkok/' => 'กรุงเทพฯ', '/khon-kaen/' => 'ขอนแก่น'),
-            'chiang-rai-lamphun'     => array('/chiang-mai/' => 'เชียงใหม่', '/phitsanulok/' => 'พิษณุโลก', '/bangkok/' => 'กรุงเทพฯ', '/khon-kaen/' => 'ขอนแก่น'),
-            'phitsanulok'            => array('/chiang-mai/' => 'เชียงใหม่', '/chiang-rai-lamphun/' => 'เชียงราย-ลำพูน', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/khon-kaen/' => 'ขอนแก่น'),
-            'chonburi'               => array('/pattaya/' => 'พัทยา-จอมเทียน', '/rayong/' => 'ระยอง-EEC', '/samut-prakan/' => 'สมุทรปราการ-บางนา', '/bangkok/' => 'กรุงเทพฯ'),
-            'pattaya'                => array('/chonburi/' => 'ชลบุรี-ศรีราชา', '/rayong/' => 'ระยอง-EEC', '/hua-hin-prachuap/' => 'หัวหิน-ชะอำ', '/phuket/' => 'ภูเก็ต-ภาคใต้'),
-            'rayong'                 => array('/chonburi/' => 'ชลบุรี', '/pattaya/' => 'พัทยา', '/samut-prakan/' => 'สมุทรปราการ', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี'),
+            'chiang-mai'             => array('/lamphun/' => 'ลำพูน-นิคมฯ ภาคเหนือ', '/chiang-rai-lamphun/' => 'เชียงราย-ลำปาง', '/phitsanulok/' => 'พิษณุโลก', '/khon-kaen/' => 'ขอนแก่น'),
+            'lamphun'                => array('/chiang-mai/' => 'เชียงใหม่', '/chiang-rai-lamphun/' => 'เชียงราย-ลำปาง', '/phitsanulok/' => 'พิษณุโลก', '/service-areas/' => 'เงื่อนไขทุกจังหวัด'),
+            'chiang-rai-lamphun'     => array('/chiang-mai/' => 'เชียงใหม่', '/lamphun/' => 'ลำพูน', '/phitsanulok/' => 'พิษณุโลก', '/khon-kaen/' => 'ขอนแก่น'),
+            'phitsanulok'            => array('/chiang-mai/' => 'เชียงใหม่', '/lamphun/' => 'ลำพูน', '/ayutthaya-saraburi/' => 'อยุธยา-สระบุรี', '/khon-kaen/' => 'ขอนแก่น'),
+            'chonburi'               => array('/sriracha/' => 'ศรีราชา-บางแสน-แหลมฉบัง', '/pattaya/' => 'พัทยา-จอมเทียน', '/rayong/' => 'ระยอง-EEC', '/samut-prakan/' => 'สมุทรปราการ-บางนา'),
+            'sriracha'               => array('/chonburi/' => 'ชลบุรี-อมตะนคร', '/pattaya/' => 'พัทยา-จอมเทียน', '/rayong/' => 'ระยอง-EEC', '/service-areas/' => 'เงื่อนไขทุกจังหวัด'),
+            'pattaya'                => array('/sriracha/' => 'ศรีราชา-แหลมฉบัง', '/chonburi/' => 'ชลบุรี', '/rayong/' => 'ระยอง-EEC', '/hua-hin-prachuap/' => 'หัวหิน-ชะอำ'),
+            'rayong'                 => array('/sriracha/' => 'ศรีราชา-แหลมฉบัง', '/chonburi/' => 'ชลบุรี', '/pattaya/' => 'พัทยา', '/samut-prakan/' => 'สมุทรปราการ'),
             'hua-hin-prachuap'       => array('/bangkok/' => 'กรุงเทพฯ', '/pattaya/' => 'พัทยา', '/phuket/' => 'ภูเก็ต-ภาคใต้', '/chonburi/' => 'ชลบุรี'),
             'phuket'                 => array('/hua-hin-prachuap/' => 'หัวหิน-ชะอำ', '/pattaya/' => 'พัทยา', '/bangkok/' => 'กรุงเทพฯ', '/chiang-mai/' => 'เชียงใหม่'),
         );
@@ -1796,9 +1823,10 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
             . '<a href="/khon-kaen/">📍 ขอนแก่น (สำนักงานใหญ่)</a>'
             . '<a href="/maha-sarakham/">📍 มหาสารคาม-ใกล้เคียง</a>'
-            . '<a href="/chiang-mai/">📍 เชียงใหม่</a>'
-            . '<a href="/chiang-rai-lamphun/">📍 ลำพูน-ใกล้เคียง</a>'
-            . '<a href="/chonburi/">📍 ชลบุรี-ศรีราชา</a>'
+            . '<a href="/chiang-mai/">📍 เชียงใหม่ (ไล่นก)</a>'
+            . '<a href="/lamphun/">📍 ลำพูน-นิคมฯ ภาคเหนือ</a>'
+            . '<a href="/chonburi/">📍 ชลบุรี-อมตะนคร</a>'
+            . '<a href="/sriracha/">📍 ศรีราชา-บางแสน</a>'
             . '<a href="/pattaya/">📍 พัทยา-จอมเทียน</a>'
             . '<a href="/rayong/">📍 ระยอง-EEC</a>'
             . '</div>'
@@ -1975,8 +2003,9 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/khon-kaen/">ขอนแก่น</a>'
             . '<a href="/maha-sarakham/">มหาสารคาม</a>'
             . '<a href="/chiang-mai/">เชียงใหม่</a>'
-            . '<a href="/chiang-rai-lamphun/">ลำพูน</a>'
+            . '<a href="/lamphun/">ลำพูน</a>'
             . '<a href="/chonburi/">ชลบุรี</a>'
+            . '<a href="/sriracha/">ศรีราชา-บางแสน</a>'
             . '<a href="/pattaya/">พัทยา</a>'
             . '<a href="/rayong/">ระยอง</a>'
             . '<a href="/service-areas/">เงื่อนไขจังหวัดอื่น (100,000.-+)</a>'

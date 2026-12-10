@@ -590,6 +590,47 @@ $seo_expansion_pages = array(
 </table>
 </div>
 
+<h2 style="color:#1B4D5C;margin-top:2rem;">ตัวอย่างงบประมาณติดตาข่ายกันนกตามขนาดพื้นที่จริง (อัปเดต 2026)</h2>
+<p style="color:#555;line-height:1.8;">หลายคนสงสัยว่า<strong>ติดตาข่ายกันนก ราคาเท่าไหร่</strong> สำหรับคอนโด บ้าน หรือโรงงาน ด้านล่างคือช่วงงบประมาณเบื้องต้นรวมวัสดุตาข่าย HDPE 2500D อุปกรณ์สแตนเลส ค่าแรงช่างติดตาข่ายกันนก และรับประกัน 3 ปี (สำหรับโซนขอนแก่น เชียงใหม่ ชลบุรี และใกล้เคียง):</p>
+<div style="overflow-x:auto;margin:1rem 0;">
+<table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+<thead>
+<tr style="background:#0f766e;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">ลักษณะหน้างาน</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">พื้นที่โดยประมาณ</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">งบประมาณเบื้องต้น</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">ระยะเวลาติดตั้ง</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><a href="/condo-bird-net/"><strong>ระเบียงคอนโด 1 ระเบียง</strong></a></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">8 – 12 ตร.ม.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">3,500 – 6,500 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">2 – 3 ชั่วโมง</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><a href="/condo-bird-net/"><strong>คอนโดมุม / 2 ระเบียง / คอมแอร์</strong></a></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">15 – 25 ตร.ม.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">6,500 – 12,500 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">3 – 4 ชั่วโมง</td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><a href="/pigeon-control-home/"><strong>บ้านเดี่ยว / ทาวน์โฮม / โรงจอดรถ</strong></a></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">20 – 50 ตร.ม.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">8,500 – 22,000 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ครึ่งวัน – 1 วัน</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><a href="/factory-bird-net/"><strong>โรงงาน / โกดัง / คลังสินค้า (ทั่วประเทศ)</strong></a></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">300 ตร.ม. ขึ้นไป</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">100,000 บาทขึ้นไป (ราคาโครงการ)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">วางแผนตามไลน์ผลิต</td>
+</tr>
+</tbody>
+</table>
+</div>
+
 <h2 style="color:#1B4D5C;margin-top:2rem;">ปัจจัยที่มีผลต่อราคาติดตั้งจริง</h2>
 <ul style="color:#555;line-height:1.9;">
 <li><strong>ขนาดพื้นที่รวม (ตร.ม. / เมตร):</strong> พื้นที่ขนาดใหญ่ เช่น โกดังหรือโรงงาน จะได้ราคาต่อตารางเมตรที่ประหยัดลง</li>
@@ -599,19 +640,24 @@ $seo_expansion_pages = array(
 
 <h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อยเกี่ยวกับราคาตาข่ายกันนก</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ราคาที่เสนอรวมค่าแรงติดตั้งและอุปกรณ์ทั้งหมดแล้วหรือยัง?</summary>
-<p style="margin:8px 0 0;color:#555;">รวมครบทั้งหมดแล้วครับ ทั้งวัสดุตาข่าย HDPE 2500D สลิงสแตนเลส พุกยึด ค่าแรงทีมช่าง และรับประกันงานติดตั้ง 3 ปี ไม่มีบวกเพิ่มหน้างาน</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนก ราคาเท่าไหร่ และรวมค่าแรงติดตั้งแล้วหรือยัง?</summary>
+<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. รวมครบทั้งหมดแล้วครับ ทั้งวัสดุตาข่าย HDPE 2500D สลิงสแตนเลส พุกยึด ค่าแรงช่างติดตาข่ายกันนก และรับประกันงานติดตั้ง 3 ปี ไม่มีบวกเพิ่มหน้างาน</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ช่างติดตาข่ายกันนก Birds Go Away รับงานพื้นที่ไหนบ้าง?</summary>
+<p style="margin:8px 0 0;color:#555;">รับงานทุกขนาด (บ้าน คอนโด อาคาร โรงงาน) ใน 3 พื้นที่หลักและจังหวัดติดกัน ได้แก่ <strong>ขอนแก่น (+มหาสารคาม)</strong>, <strong>เชียงใหม่ (+ลำพูน)</strong>, และ <strong>ชลบุรี (+ศรีราชา พัทยา บางแสน ระยอง)</strong> ส่วนจังหวัดอื่นๆ ทั่วประเทศรับเฉพาะงานโครงการ/โรงงานมูลค่า 100,000 บาทขึ้นไปครับ</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">มีบริการสำรวจหน้างานและประเมินราคาฟรีไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">ฟรีครับ สามารถส่งรูปถ่ายและขนาดคร่าวๆ มาทาง LINE: phanupong_oil เพื่อทราบราคาเบื้องต้นได้ทันที หรือนัดทีมวิศวกรเข้าสำรวจหน้างานจริงได้โดยไม่มีค่าใช้จ่าย</p>
+<p style="margin:8px 0 0;color:#555;">ฟรีครับ สามารถส่งรูปถ่ายและแจ้งจังหวัดทาง LINE: phanupong_oil เพื่อทราบราคาเบื้องต้นภายใน 15 นาที หรือนัดทีมวิศวกรเข้าสำรวจหน้างานจริงในพื้นที่ให้บริการได้โดยไม่มีค่าใช้จ่าย</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาสุทธิ — ตอบไวใน 15 นาที!</h3>
-<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">รองรับทั้งลูกค้าบ้าน คอนโด และนิติบุคคล/โรงงาน (ออกใบกำกับภาษีได้)</p>
-<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 กรอกแบบฟอร์มขอใบเสนอราคา</a></p>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">รับงานทุกขนาดใน ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+ศรีราชา–พัทยา–ระยอง) | จังหวัดอื่นรับงานโครงการ 100,000.-+ (ออกใบกำกับภาษีได้)</p>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรขอนแก่น 062-996-4994</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">เชียงใหม่: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | ชลบุรี–ระยอง: <a href="tel:0956292448" style="color:#fde68a;font-weight:600;">095-629-2448</a></p>
+<p style="margin-top:10px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 กรอกแบบฟอร์มขอใบเสนอราคา</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -1115,14 +1161,15 @@ $seo_expansion_pages = array(
 <p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">โทรตรง: <a href="tel:0936415623"><strong>093-641-5623</strong></a></p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
 <li><a href="/chiang-mai/">ตาข่ายกันนก เชียงใหม่ (นิมมาน หางดง สันทราย)</a></li>
-<li><a href="/chiang-rai-lamphun/">ตาข่ายกันนก ลำพูน และพื้นที่ใกล้เคียง</a></li>
+<li><a href="/lamphun/">ตาข่ายกันนก ลำพูน นิคมอุตสาหกรรมภาคเหนือ</a></li>
 </ul>
 </div>
 <div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
-<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 โซนชลบุรี–พัทยา–ระยอง</h3>
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 โซนชลบุรี–ศรีราชา–พัทยา–ระยอง</h3>
 <p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">โทรตรง: <a href="tel:0956292448"><strong>095-629-2448</strong></a></p>
 <ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
-<li><a href="/chonburi/">ตาข่ายกันนก ชลบุรี ศรีราชา บางแสน</a></li>
+<li><a href="/chonburi/">ตาข่ายกันนก ชลบุรี บางแสน อมตะนคร</a></li>
+<li><a href="/sriracha/">ตาข่ายกันนก ศรีราชา แหลมฉบัง ปิ่นทอง</a></li>
 <li><a href="/pattaya/">ตาข่ายกันนก พัทยา จอมเทียน</a></li>
 <li><a href="/rayong/">ตาข่ายกันนก ระยอง มาบตาพุด ปลวกแดง</a></li>
 </ul>
@@ -1271,6 +1318,128 @@ $seo_expansion_pages = array(
 </ul>
 </div>
 <p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a> | <a href="/video-factory-bird-net/">วิดีโองานโรงงาน &amp; โกดัง</a> | <a href="/portfolio/">รวมผลงานทั้งหมด</a></p>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 23. Core Full-Service Neighbor Page: Sriracha, Bangsaen & Laem Chabang (Chonburi Branch)
+    'sriracha' => array(
+        'title' => 'ตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง รับงานทุกขนาด เริ่ม 350.- | Birds Go Away',
+            'desc'  => 'บริการติดตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง นิคมฯ ปิ่นทอง เครือสหพัฒน์ รับงานทุกขนาดทั้งคอนโด บ้าน โรงงาน ทนลมและไอทะเล สแตนเลส SUS304 รับประกัน 3 ปี โทร 095-629-2448',
+            'focus' => 'ตาข่ายกันนก ศรีราชา',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง — คอนโด บ้าน &amp; โรงงาน รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ทีมช่างประจำสาขาชลบุรีให้บริการติดตั้ง<strong>ตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง</strong> และนิคมฯ ปิ่นทอง-เครือสหพัฒน์ <strong>รับงานทุกขนาดไม่มีขั้นต่ำ</strong> ตั้งแต่ระเบียงคอนโด 1 ห้อง บ้านจัดสรร เซอร์วิสอพาร์ตเมนต์ ไปจนถึงโรงงานและคลังสินค้า ใช้วัสดุ HDPE 2500D และอุปกรณ์สแตนเลส SUS304 ทนไอทะเล ไม่เป็นสนิม เริ่มต้น 350 บาท/ตร.ม.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:1.75rem auto;">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:2rem;">
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:10px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🌊 ทนไอทะเล &amp; ไม่บังวิว</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ตาข่าย HDPE 2500D สีโปร่งแสงพร้อมสลิงและพุกสแตนเลส SUS304 ออกแบบสำหรับคอนโดริมทะเลศรีราชา-บางแสนโดยเฉพาะ</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:10px;border-left:4px solid #1B4D5C;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">⚡ ทีมช่างประจำชลบุรี เข้าไว</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">รับงานทุกขนาดทั้งคอนโดรายห้อง ทาวน์โฮม และโรงงาน นัดสำรวจหน้างานและบริการหลังการขายรับประกัน 3 ปีได้รวดเร็ว</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:10px;border-left:4px solid #047857;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏭 รองรับมาตรฐานโรงงาน EEC</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">มีเอกสาร Safety จป. ใบเซอร์โรยตัว SAFESIRI วิศวกร กว. และใบกำกับภาษีครบชุดสำหรับโรงงานในปิ่นทอง-แหลมฉบัง</p>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;">พื้นที่ให้บริการในศรีราชา บางแสน และแหลมฉบัง</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>โซนคอนโดและที่พักอาศัย:</strong> ตัวเมืองศรีราชา เกาะลอย โรบินสันศรีราชา เจ-พาร์ค (J-Park) อัสสัมชัญศรีราชา หาดบางแสน ม.บูรพา หนองมน อ่างศิลา</li>
+<li><strong>โซนนิคมอุตสาหกรรมและคลังสินค้า:</strong> ท่าเรือแหลมฉบัง นิคมฯ ปิ่นทอง 1–5 สวนอุตสาหกรรมเครือสหพัฒน์ บ่อวิน อีสเทิร์นซีบอร์ด</li>
+<li><strong>บริการยอดนิยม:</strong> <a href="/condo-bird-net/">ตาข่ายกันนกคอนโด</a> · <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> · <a href="/service-solar/">ตาข่ายกันนกโซลาร์เซลล์</a> · <a href="/factory-bird-net/">ตาข่ายกันนกโรงงาน-โกดัง</a></li>
+</ul>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก ศรีราชา บางแสน</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">คอนโดศรีราชาหรือบางแสน 1 ระเบียง รับติดตั้งไหม ราคาเท่าไหร่?</summary>
+<p style="margin:8px 0 0;color:#555;">รับครับ ศรีราชาและบางแสนอยู่ในเขตบริการหลักสาขาชลบุรี ไม่มีขั้นต่ำพื้นที่ ราคาเริ่มต้น 350 บาท/ตร.ม. สามารถเช็กงบเบื้องต้นที่หน้า <a href="/bird-net-price/">คำนวณราคาตาข่ายกันนก</a> หรือส่งรูปทาง LINE เพื่อประเมินฟรีครับ</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">คอนโดติดทะเลศรีราชา อุปกรณ์ยึดจะขึ้นสนิมไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">เราใช้สลิง ตะขอ และหนามกันนกสแตนเลสเกรด SUS304 แท้ ร่วมกับตาข่าย HDPE ผสมสารกัน UV จึงทนไอเค็มและแดดริมทะเลได้ดีเยี่ยม พร้อมรับประกัน 3 ปีครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! ตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">โทรตรงสาขาชลบุรี (คุณแม็ก) รับงานทุกขนาดทั้งคอนโด บ้าน และโรงงาน</p>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 095-629-2448</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาเบื้องต้น</a></p>
+</div>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 24. Core Full-Service Neighbor Page: Lamphun & Northern Region Industrial Estate (Chiang Mai Branch)
+    'lamphun' => array(
+        'title' => 'ตาข่ายกันนก ลำพูน นิคมอุตสาหกรรมภาคเหนือ',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนก ลำพูน นิคมฯ ภาคเหนือ รับงานทุกขนาด เริ่ม 350.- | Birds Go Away',
+            'desc'  => 'บริการติดตาข่ายกันนก ลำพูน นิคมอุตสาหกรรมภาคเหนือ สวนอุตสาหกรรมเครือสหพัฒน์ เมืองลำพูน บ้านธิ ป่าซาง รับงานทุกขนาดทั้งบ้าน คอนโด โรงงาน GMP รับประกัน 3 ปี โทร 093-641-5623',
+            'focus' => 'ตาข่ายกันนก ลำพูน',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก ลำพูน — บ้าน คอนโด &amp; โรงงานนิคมฯ ภาคเหนือ รับประกัน 3 ปี</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ทีมช่างประจำสาขาเชียงใหม่พร้อมเข้าให้บริการติดตั้ง<strong>ตาข่ายกันนก ลำพูน</strong> <strong>รับงานทุกขนาดไม่มีขั้นต่ำ</strong> ครอบคลุมทั้งบ้านจัดสรร อาคารพาณิชย์ โซลาร์เซลล์ ไปจนถึงโรงงานและคลังสินค้าในนิคมอุตสาหกรรมภาคเหนือ ลำพูน และเครือสหพัฒน์ ดูแลโดยวิศวกร กว. รับประกันงานติดตั้ง 3 ปี เริ่มต้น 350 บาท/ตร.ม.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:860px;margin:1.75rem auto;">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:2rem;">
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:10px;border-left:4px solid #E8792E;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏭 เชี่ยวชาญโรงงาน นิคมฯ ลำพูน</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ติดตาข่ายกันนกโครงหลังคา โกดัง และ Loading Dock รองรับตรวจ Audit GMP/HACCP พร้อมเอกสาร Safety ครบ</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:10px;border-left:4px solid #1B4D5C;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏠 รับงานบ้าน &amp; โซลาร์เซลล์ไม่มีขั้นต่ำ</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">อยู่ติดเชียงใหม่ ทีมช่างเดินทางเข้าสำรวจหน้างานในลำพูนได้ฟรี รับทั้งบ้านเดี่ยว ทาวน์โฮม โรงจอดรถ และใต้แผงโซลาร์</p>
+</div>
+<div style="background:#f8f9fa;padding:1.25rem;border-radius:10px;border-left:4px solid #047857;">
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ รับประกัน 3 ปีเต็ม</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ตาข่าย HDPE 2500D ทนแดด 6-7 ปี หนามสแตนเลส SUS304 ไม่เป็นสนิม 10+ ปี หากชำรุดในประกันเข้าแก้ไขฟรี</p>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;">พื้นที่ให้บริการในจังหวัดลำพูน</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>เขตอุตสาหกรรม:</strong> นิคมอุตสาหกรรมภาคเหนือ ลำพูน (บ้านกลาง), สวนอุตสาหกรรมเครือสหพัฒน์ ลำพูน, คลังสินค้าและโรงงานอาหาร-อิเล็กทรอนิกส์ทุกแห่ง</li>
+<li><strong>อำเภอและพื้นที่ใกล้เคียง:</strong> อ.เมืองลำพูน, บ้านกลาง, มะเขือแจ้, อุโมงค์, บ้านธิ, ป่าซาง, แม่ทา และรอยต่อ <a href="/chiang-mai/">อ.สารภี–หางดง–สันป่าตอง เชียงใหม่</a></li>
+<li><strong>บริการครบวงจร:</strong> <a href="/factory-bird-net/">ตาข่ายกันนกโรงงาน-โกดัง</a> · <a href="/pigeon-control-home/">ตาข่ายกันนกบ้านและโรงจอดรถ</a> · <a href="/service-solar/">กันนกใต้แผงโซลาร์เซลล์</a> · <a href="/service-spikes/">หนามกันนก SUS304</a></li>
+</ul>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก ลำพูน</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">อยู่ลำพูนต้องการติดตาข่ายกันนกบ้านเดี่ยวหรือแผงโซลาร์เซลล์ มีค่าเดินทางเพิ่มไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ลำพูนอยู่ในพื้นที่บริการหลักร่วมกับสาขาเชียงใหม่ครับ รับงานทุกขนาดไม่มีขั้นต่ำ ส่งรูปหน้างานทาง LINE เพื่อประเมินราคาเบื้องต้นฟรีได้ทันทีครับ</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">โรงงานในนิคมฯ ลำพูนสามารถขอเอกสาร Safety และใบกำกับภาษีได้ไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ได้ครบถ้วนครับ บริษัท รีเช็ค บิ้วดิ้ง จำกัด ออกใบกำกับภาษีเต็มรูปแบบ พร้อมใบรับรอง จป. ใบเซอร์โรยตัว SAFESIRI วิศวกร กว. และเอกสาร JSA ก่อนเข้าพื้นที่ครับ</p>
+</details>
+
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก ลำพูน และนิคมฯ ภาคเหนือ</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">โทรตรงสาขาเชียงใหม่–ลำพูน รับงานทุกขนาดทั้งบ้าน คอนโด และโรงงาน</p>
+<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 093-641-5623</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาเบื้องต้น</a></p>
+</div>
 </div>
 <!-- /wp:html -->',
     ),
@@ -1873,6 +2042,103 @@ $seo_expansion_posts = array(
 
 <!-- wp:paragraph -->
 <p>ทีมวิศวกร Birds Go Away พร้อมเข้าสำรวจหน้างานโรงงานและคลังสินค้าทั่วประเทศ (ชลบุรี ระยอง สมุทรปราการ อยุธยา ปทุมธานี โคราช ขอนแก่น เชียงใหม่) โดยวางแผนเข้าติดตั้งช่วงวันหยุดไม่กระทบไลน์ผลิต ดูรายละเอียดที่ <a href="/factory-bird-net/">บริการติดตั้งตาข่ายกันนก โรงงานและโกดัง</a> ครับ</p>
+<!-- /wp:paragraph -->',
+    ),
+
+    // Article 17: Chiang Mai Pigeon Control Guide (Targets GSC high-impression query: "เชียงใหม่ไล่นก")
+    'chiang-mai-pigeon-control-guide' => array(
+        'title' => 'เชียงใหม่ไล่นกพิราบ วิธีแก้ถาวรสำหรับคอนโด บ้าน โรงงาน (เทียบตาข่าย หนาม เจล ปี 2026)',
+        'seo'   => array(
+            'title' => 'เชียงใหม่ไล่นกพิราบ วิธีไล่นกถาวร คอนโด บ้าน โรงงาน เริ่ม 350.- | Birds Go Away',
+            'desc'  => 'รวมวิธีไล่นกพิราบในเชียงใหม่ที่ได้ผลถาวร 100% เปรียบเทียบตาข่ายกันนก HDPE หนามสแตนเลส SUS304 และเจลไล่นก พร้อมบริการทีมช่างประจำเชียงใหม่-ลำพูน โทร 093-641-5623',
+            'focus' => 'เชียงใหม่ไล่นก',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>ใครที่กำลังค้นหาบริการ<strong>เชียงใหม่ไล่นก</strong>หรือวิธีแก้ปัญหานกพิราบทำรังบนระเบียงคอนโด ใต้หลังคาบ้านจัดสรร และโรงงานในเชียงใหม่–ลำพูน คงเคยลองมาหลายวิธี ทั้งแขวนซีดี นกปลอม ฉีดน้ำไล่ หรือใช้สเปรย์กลิ่นฉุน แต่ผ่านไปไม่กี่วันนกก็บินกลับมาเกาะที่เดิม เพราะนกพิราบจะจดจำแหล่งอาศัยเดิมและจะเลิกกลับมาต่อเมื่อ<strong>ถูกปิดกั้นพื้นที่ทางกายภาพแบบถาวร</strong>เท่านั้น</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>เปรียบเทียบ 3 วิธีไล่นกพิราบที่ได้ผลจริงในเชียงใหม่</h2>
+<!-- /wp:heading -->
+<!-- wp:list {"ordered":true} -->
+<ol>
+<li><strong>ติดตาข่ายกันนก HDPE 2500D สีโปร่งแสง (กันได้ 100%):</strong> เหมาะที่สุดสำหรับระเบียงคอนโดย่านนิมมาน ห้วยแก้ว สันติธรรม กาดสวนแก้ว รวมถึงใต้หลังคาและโรงจอดรถบ้านจัดสรรในหางดง สันทราย สารภี แทบมองไม่เห็นจากระยะไกล ผ่านกฎนิติบุคคล และทนแดดเชียงใหม่ได้นาน 6–7 ปี</li>
+<li><strong>ติดหนามกันนกสแตนเลส SUS304 90 ขา/เมตร:</strong> เหมาะสำหรับขอบหน้าต่าง ป้ายร้าน คานเหล็ก ชายคา และหลังคอมเพรสเซอร์แอร์ที่ติดตาข่ายไม่ได้ ไม่เป็นสนิม ปลายมนเป็นสันติวิธีไม่ทำร้ายนก อายุการใช้งาน 10 ปีขึ้นไป</li>
+<li><strong>ติดเจลไล่นกพิราบ Non-toxic สูตรใส:</strong> เหมาะกับโรงแรม บูทีครีสอร์ท คาเฟ่ และอาคารสไตล์ล้านนาในเชียงใหม่ที่เน้นความสวยงาม มองไม่เห็นจากพื้นล่าง ปลอดภัยต่อคนและสัตว์เลี้ยง</li>
+</ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>ขั้นตอนเรียกทีมช่างไล่นกเชียงใหม่ Birds Go Away</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>สาขาเชียงใหม่ของเราให้บริการครบทุกขนาดงานไม่มีขั้นต่ำ ครอบคลุมทั่ว<strong>จังหวัดเชียงใหม่และลำพูน</strong> เริ่มต้นเพียง 350 บาท/ตร.ม. พร้อมรับประกันงานติดตั้ง 3 ปี ดูรายละเอียดเพิ่มเติมที่หน้า <a href="/chiang-mai/">ตาข่ายกันนก เชียงใหม่</a>, <a href="/lamphun/">ตาข่ายกันนก ลำพูน</a> หรือทดลองคำนวณงบได้ทันทีที่ <a href="/bird-net-price/">ตารางราคาและเครื่องคำนวณราคา 2026</a> หรือโทรตรงสาขาเชียงใหม่ <a href="tel:0936415623">093-641-5623</a> ครับ</p>
+<!-- /wp:paragraph -->',
+    ),
+
+    // Article 18: Detailed Installation Cost Guide (Targets GSC queries: "ติดตาข่ายกันนก ราคา", "รับติดตาข่ายกันนก", "ช่างติดตาข่ายกันนก")
+    'bird-net-installation-cost-guide' => array(
+        'title' => 'ติดตาข่ายกันนก ราคาเท่าไหร่? เช็กค่าติดตั้งคอนโด บ้าน โรงงาน ปี 2026 แบบละเอียด',
+        'seo'   => array(
+            'title' => 'ติดตาข่ายกันนก ราคาเท่าไหร่? เช็กงบคอนโด บ้าน โรงงาน ปี 2026 | Birds Go Away',
+            'desc'  => 'คำนวณค่าติดตาข่ายกันนก ราคาเริ่มต้น 350 บาท/ตร.ม. รวมวัสดุ HDPE 2500D และค่าแรงช่างติดตาข่ายกันนกพร้อมรับประกัน 3 ปี ดูตัวอย่างงบ 10–300 ตร.ม. ก่อนตัดสินใจ',
+            'focus' => 'ติดตาข่ายกันนก ราคา',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>คำถามยอดนิยมที่สุดก่อนตัดสินใจเรียก<strong>ช่างติดตาข่ายกันนก</strong>คือ <strong>ติดตาข่ายกันนก ราคาเท่าไหร่</strong> และคิดราคาอย่างไรเพื่อไม่ให้บานปลายหน้างาน บทความนี้สรุปโครงสร้างราคามาตรฐานปี 2026 ของงานรับติดตาข่ายกันนกทุกขนาดให้เห็นภาพชัดเจนครับ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>วิธีคิดราคาติดตาข่ายกันนก (คอนโด · บ้าน · โรงงาน)</h2>
+<!-- /wp:heading -->
+<!-- wp:list {"ordered":true} -->
+<ol>
+<li><strong>วัดพื้นที่เปิดโล่ง (กว้าง × สูง = ตร.ม.):</strong> เช่น ระเบียงคอนโดกว้าง 3.5 เมตร สูง 2.6 เมตร พื้นที่ประมาณ 9.1 ตร.ม. ราคาเฉลี่ยทั้งชุด (รวมตาข่าย HDPE 2500D สลิงสแตนเลส พุกยึด และค่าแรงช่าง) อยู่ที่ประมาณ <strong>3,500 – 5,500 บาท</strong></li>
+<li><strong>ตรวจสอบความยากง่ายของหน้างาน:</strong> งานระเบียงปกติติดตั้งเสร็จใน 2–3 ชม. ส่วนงานบ้านเดี่ยวที่มีช่องหลังคาสูง โรงจอดรถ หรือโรงงานที่ต้องใช้นั่งร้าน/รถกระเช้า/ทีมโรยตัว จะคิดค่าอุปกรณ์ความปลอดภัยเพิ่มเติมตามจริง</li>
+<li><strong>เลือกวัสดุให้คุ้มในระยะยาว:</strong> ตาข่าย HDPE 2500D เกรด UV ราคาเริ่มต้น 350 บาท/ตร.ม. ใช้งานได้ 6–7 ปี เฉลี่ยปีละไม่กี่ร้อยบาท คุ้มกว่าตาข่ายไนลอนราคาถูกที่มักกรอบขาดใน 1–2 ปีจนต้องเสียค่าแรงรื้อติดตั้งใหม่</li>
+</ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>เช็กงบประมาณและพื้นที่ให้บริการได้ทันที</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>คุณสามารถกรอกขนาดพื้นที่และจังหวัดที่หน้า <a href="/bird-net-price/">เครื่องคำนวณราคาติดตาข่ายกันนกฟรี</a> เพื่อดูงบเบื้องต้นทันที ปัจจุบัน Birds Go Away รับงานทุกขนาดในโซน <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> ส่วนจังหวัดอื่นๆ ทั่วประเทศรับเฉพาะงานโครงการ/โรงงานมูลค่า 100,000 บาทขึ้นไปครับ</p>
+<!-- /wp:paragraph -->',
+    ),
+
+    // Article 19: Bird Spikes Installation Service Guide (Targets GSC queries: "บริการติดตั้งหนามกันนก", "บริการติดตั้งหนามกันนกในต่างจังหวัด")
+    'bird-spikes-installation-service-guide' => array(
+        'title' => 'บริการติดตั้งหนามกันนก สแตนเลส SUS304 — จุดติดตั้งที่ได้ผล 100% ราคา และเงื่อนไขพื้นที่',
+        'seo'   => array(
+            'title' => 'บริการติดตั้งหนามกันนก สแตนเลส SUS304 เริ่ม 350.-/ม. ทน 10+ ปี | Birds Go Away',
+            'desc'  => 'บริการติดตั้งหนามกันนกสแตนเลส SUS304 90 ขา/เมตร ปลายมนไม่ทำร้ายนก ไม่เป็นสนิม ทนแดดฝน 10+ ปี เหมาะกับขอบหน้าต่าง คอมแอร์ ป้ายอาคาร รับประกัน 3 ปี',
+            'focus' => 'บริการติดตั้งหนามกันนก',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>สำหรับจุดที่นกพิราบชอบมาเกาะถ่ายมูลแต่ไม่สามารถขึงตาข่ายปิดได้ เช่น ขอบบัวหน้าต่าง ราวกันตกระเบียง สันหลังคา ป้ายชื่อบริษัท คานเหล็กหน้าโกดัง หรือบนคอมเพรสเซอร์แอร์ <strong>บริการติดตั้งหนามกันนกสแตนเลส SUS304</strong> คือโซลูชันที่เรียบร้อย ทนทาน และจบปัญหาระยะยาวได้ดีที่สุด</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>4 จุดติดตั้งหนามกันนกที่ได้ผล 100% และสิ่งที่ควรรู้ก่อนติด</h2>
+<!-- /wp:heading -->
+<!-- wp:list {"ordered":true} -->
+<ol>
+<li><strong>เลือกความถี่ 90 ขาต่อเมตรขึ้นไป:</strong> หนามที่ห่างเกินไปนกพิราบจะสามารถคาบกิ่งไม้มาวางทับเพื่อทำรังได้ หนาม SUS304 ของ Birds Go Away ออกแบบ 90 ขา/เมตร กางสลับมุม ปิดช่องไม่ให้นกสอดเท้าลงเกาะได้</li>
+<li><strong>เลือกสแตนเลสแท้ SUS304 พร้อมฐานโพลีคาร์บอเนตเกรด UV:</strong> ไม่เป็นสนิมแม้ติดในพื้นที่ชายทะเลอย่าง <a href="/sriracha/">ศรีราชา</a> <a href="/pattaya/">พัทยา</a> หรือ <a href="/rayong/">ระยอง</a> และไม่กรอบหักเหมือนหนามพลาสติกราคาถูก</li>
+<li><strong>ทำความสะอาดพื้นผิวและยึดด้วยกาวซิลิโคน/โพลียูรีเทนเกรดก่อสร้างหรือพุกสแตนเลส:</strong> ช่วยให้ฐานหนามยึดแน่นไม่หลุดร่อนจากแดดและฝน</li>
+<li><strong>ปลอดภัยและเป็นสันติวิธี 100%:</strong> ปลายหนามทุกเส้นเป็นปลายมน ทำหน้าที่เพียงกีดขวางไม่ให้นกเกาะ โดยไม่ทำร้ายนก คน หรือสัตว์เลี้ยง</li>
+</ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>ราคาและเงื่อนไขบริการติดตั้งหนามกันนกในต่างจังหวัด</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>ค่าบริการติดตั้งหนามกันนกสแตนเลส SUS304 เริ่มต้นเพียง <strong>350 บาท/เมตร</strong> พร้อมรับประกันงานติดตั้ง 3 ปี รับงานทุกขนาดในเขต <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> ส่วนพื้นที่ต่างจังหวัดอื่นๆ ทั่วประเทศรับให้บริการสำหรับงานโครงการ อาคาร โรงแรม หรือโรงงานมูลค่า 100,000 บาทขึ้นไป ดูรายละเอียดสเปคได้ที่ <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> และชมคลิปงานจริงที่ <a href="/video-bird-spikes/">วิดีโอติดตั้งหนามกันนก</a> ครับ</p>
 <!-- /wp:paragraph -->',
     ),
 );
