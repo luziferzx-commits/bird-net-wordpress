@@ -1179,7 +1179,7 @@ function birdnet_override_title($title_parts) {
     $custom_title = '';
     $is_en = birdnet_is_english();
     if (is_front_page()) {
-        $custom_title = $is_en ? 'Bird Net Installation Khon Kaen, Chiang Mai, Chonburi & Pattaya | Birds Go Away' : 'รับติดตั้งตาข่ายกันนก ขอนแก่น เชียงใหม่ ชลบุรี (มหาสารคาม ลำพูน ระยอง) | Birds Go Away';
+        $custom_title = $is_en ? 'Bird Net Installation From 350 THB · 3-Yr Warranty | Khon Kaen, Chiang Mai, Chonburi — Birds Go Away' : 'รับติดตาข่ายกันนก เริ่ม 350.- รับประกัน 3 ปี | ขอนแก่น เชียงใหม่ ชลบุรี — Birds Go Away';
     } elseif (is_page() || is_single()) {
         $custom_title = get_post_meta(get_the_ID(), '_yoast_wpseo_title', true);
     }
