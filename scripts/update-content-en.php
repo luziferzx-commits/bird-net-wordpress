@@ -1634,6 +1634,153 @@ $en_phuket_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_price_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Prices 2026 — Starting From 350 THB / sq.m.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Transparent 2026 pricing for HDPE 2500D balcony pigeon netting, SUS304 stainless steel bird spikes, solar panel bird mesh, and invisible bird gel. Full service for ALL job sizes in <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong>. Commercial &amp; factory projects from 100,000+ THB nationwide.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:1.75rem auto;">
+<div class="birdnet-calc-box" id="birdnet-calc-form">
+<h2 style="color:#1B4D5C;margin:0 0 0.75rem;font-size:1.25rem;">🧮 Instant Bird Netting Price &amp; Coverage Calculator</h2>
+<p style="font-size:0.88rem;color:#475569;margin:0 0 1rem;">Select your province, service type, and approximate dimensions to see an instant budget range and eligibility.</p>
+<div class="birdnet-calc-grid">
+<div>
+<label for="bn-province">Project Location</label>
+<select id="bn-province">
+<option value="chiangmai">Chiang Mai / Lamphun (All Job Sizes)</option>
+<option value="chonburi">Chonburi / Sriracha / Pattaya / Rayong (All Job Sizes)</option>
+<option value="khonkaen">Khon Kaen / Maha Sarakham (All Job Sizes)</option>
+<option value="other">Other Provinces (Commercial Projects 100,000+ THB Only)</option>
+</select>
+</div>
+<div>
+<label for="bn-service">Service Type</label>
+<select id="bn-service">
+<option value="hdpe">HDPE 2500D Balcony / Building Bird Net (per sq.m.)</option>
+<option value="spikes">SUS304 Stainless Steel Bird Spikes (per linear m)</option>
+<option value="solar">Solar Panel Bird Proofing Mesh (per perimeter m)</option>
+<option value="gel">Invisible Non-Toxic Bird Gel (per linear m)</option>
+</select>
+</div>
+<div>
+<label for="bn-width">Width / Length (meters)</label>
+<input type="number" id="bn-width" value="4" min="1" max="500" step="0.5">
+</div>
+<div>
+<label for="bn-height">Height / Depth (meters)</label>
+<input type="number" id="bn-height" value="2.5" min="0.5" max="100" step="0.5">
+</div>
+</div>
+<div class="birdnet-calc-result" id="bn-calc-result">Enter your dimensions above for an instant estimate.</div>
+<div id="bn-calc-cta" style="margin-top:1rem;text-align:center;">
+<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#047857;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 Send Balcony / Site Photos on LINE for Exact Quote</a>
+</div>
+</div>
+
+<h2 style="color:#1B4D5C;margin-top:2rem;">Typical 2026 Installation Budget Guide</h2>
+<div style="overflow-x:auto;margin:1rem 0;">
+<table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">Property Type</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">Typical Size</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">Estimated Budget</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">Install Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>1 Condo Balcony (HDPE 2500D)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">8 – 12 sq.m.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">3,500 – 6,500 THB</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">2 – 3 hours</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>Corner Condo / 2 Balconies + AC</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">15 – 25 sq.m.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">6,500 – 12,500 THB</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">3 – 4 hours</td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>House / Townhome / Carport</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">20 – 50 sq.m.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">8,500 – 22,000 THB</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">Half – 1 day</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>Factory / Warehouse (Nationwide GMP)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">300+ sq.m.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">100,000+ THB (B2B)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">Scheduled</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Does the quoted price include materials, stainless wire frame, labor, and warranty?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes. Every quote is all-inclusive: UV-stabilized HDPE 2500D netting (or SUS304 spikes), stainless steel perimeter cables &amp; anchors, professional installation, and a 3-year written warranty with zero hidden charges.</p>
+</details>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Which provinces do you serve for residential balconies and houses?</summary>
+<p style="margin:8px 0 0;color:#555;">We serve all job sizes (including single condo balconies) in <a href="/en/khon-kaen/">Khon Kaen (+Maha Sarakham)</a>, <a href="/en/chiang-mai/">Chiang Mai (+Lamphun)</a>, and <a href="/en/pattaya/">Chonburi / Sriracha / Pattaya / Rayong</a>. For Bangkok, Phuket, and other provinces, we accept commercial &amp; factory projects from 100,000+ THB.</p>
+</details>
+</div>
+<!-- /wp:html -->';
+
+$en_sriracha_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Sriracha, Bangsaen &amp; Laem Chabang — Condo &amp; Factory Pigeon Control</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Local Chonburi branch serving ALL job sizes in <strong>Sriracha, Bangsaen, Laem Chabang, Pinthong &amp; Saha Group Industrial Park</strong>. Invisible sea-air-resistant HDPE 2500D balcony netting and rust-proof SUS304 stainless steel bird spikes backed by a 3-year warranty. Starting from 350 THB/sq.m.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Trusted by Sriracha Expats, Seafront Condos &amp; EEC Factories</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>All Job Sizes Accepted (No Minimum):</strong> Single condo balconies near Robinson Sriracha, J-Park, Koh Loi, Assumption Sriracha, and Bangsaen Beach — installed cleanly in 2–4 hours.</li>
+<li><strong>Marine-Grade SUS304 Hardware:</strong> Rust-proof stainless steel cables, anchors, and bird spikes built to withstand coastal salt air and high-floor winds.</li>
+<li><strong>EEC Industrial &amp; Warehouse GMP/HACCP:</strong> Full safety documentation (JSA, SAFESIRI rope-access certificates, licensed civil engineers, VAT tax invoice) for Pinthong, Laem Chabang, and Bowin factories.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Do you install balcony pigeon netting for serviced apartments and condos in Sriracha?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes! Our Transparent Black HDPE 2500D netting is nearly invisible from the street, juristic-office friendly, and includes a 3-year warranty. Check your estimated cost on our <a href="/en/bird-net-price/">2026 Price Calculator</a>.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Quote — Sriracha, Bangsaen &amp; Chonburi</h3>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 095-629-2448</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/bird-net-price/" style="color:#fff;">🧮 Instant Price Calculator</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
+$en_khonkaen_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Khon Kaen &amp; Maha Sarakham — HQ Full-Service Team</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Headquartered in Khon Kaen, Birds Go Away (Recheck Building Co., Ltd.) provides fast, humane pigeon netting, SUS304 bird spikes, solar panel bird mesh, and invisible bird gel for ALL job sizes across <strong>Khon Kaen and Maha Sarakham</strong>. Licensed civil engineers on every project, starting from 350 THB/sq.m. with a 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Fast Local Service Across Khon Kaen &amp; Neighboring Maha Sarakham</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Condos, Houses &amp; Rooftop Solar:</strong> Serving KKU / Kang Sadan, Bueng Kaen Nakhon, Mittraphap Rd., Central Khon Kaen, and Maha Sarakham with 24-hour free on-site assessment.</li>
+<li><strong>Proven Government &amp; Commercial Track Record:</strong> Trusted by Khon Kaen University, Sirindhorn Hospital, NACC Region 4, Metro Condo, and ESCENT Condo Khon Kaen.</li>
+<li><strong>100% Humane &amp; Weather-Tested:</strong> UV-stabilized HDPE 2500D netting lasts 6–7 years under Isan heat and storms without obstructing airflow or balcony views.</li>
+</ul>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free On-Site Survey — Khon Kaen HQ</h3>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 062-996-4994</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/bird-net-price/" style="color:#fff;">🧮 Instant Price Calculator</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -1648,8 +1795,11 @@ $en_pages = array(
     'service-solar'  => array('title' => 'Solar Panel Bird Net',      'content' => $en_service_solar_content),
     'bangkok'        => array('title' => 'Bird Net Installation Bangkok',    'content' => $en_bangkok_content),
     'pattaya'        => array('title' => 'Bird Net Installation Pattaya',    'content' => $en_pattaya_content),
+    'sriracha'       => array('title' => 'Bird Net Installation Sriracha',   'content' => $en_sriracha_content),
     'chiang-mai'     => array('title' => 'Bird Net Installation Chiang Mai', 'content' => $en_chiangmai_content),
+    'khon-kaen'      => array('title' => 'Bird Net Installation Khon Kaen',  'content' => $en_khonkaen_content),
     'phuket'         => array('title' => 'Bird Net Installation Phuket',     'content' => $en_phuket_content),
+    'bird-net-price' => array('title' => 'Bird Net Installation Prices 2026', 'content' => $en_price_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -1673,8 +1823,8 @@ foreach ($en_pages as $slug => $page_data) {
 // Set EN home page SEO
 $en_home = get_page_by_path('en/home');
 if ($en_home) {
-    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Khon Kaen, Chiang Mai, Chonburi & Pattaya | Birds Go Away');
-    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Full-service bird net & pigeon spike installation in Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun) & Chonburi (+Pattaya–Rayong). Other provinces: 100,000+ THB commercial projects. 3-yr warranty.');
+    update_post_meta($en_home->ID, '_yoast_wpseo_title', 'Bird Net Installation Thailand — From 350 THB/m² · 3-Yr Warranty | Birds Go Away');
+    update_post_meta($en_home->ID, '_yoast_wpseo_metadesc', 'Humane balcony pigeon netting & SUS304 bird spikes from 350 THB/sq.m. Full service in Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun) & Chonburi (+Sriracha, Pattaya, Rayong). Commercial projects 100k+ THB nationwide.');
     update_post_meta($en_home->ID, '_yoast_wpseo_focuskw', 'bird net installation');
     echo "Set EN home SEO meta\n";
 }
@@ -1745,6 +1895,21 @@ $en_seo = array(
         'title' => 'Hotel & Commercial Bird Netting Phuket (100,000+ THB Projects) | Birds Go Away',
         'desc'  => 'Marine-grade HDPE bird netting & rust-proof SUS304 spikes for Phuket hotels, resorts & large commercial projects (Projects from 100,000 THB+ only). 3-year warranty.',
         'focus' => 'commercial bird net Phuket',
+    ),
+    'en/bird-net-price' => array(
+        'title' => 'Bird Net Installation Prices 2026 Thailand — From 350 THB/m² + Calculator | Birds Go Away',
+        'desc'  => 'Check 2026 balcony pigeon netting & bird spike prices in Thailand from 350 THB/sq.m. with our instant calculator. Full service in Khon Kaen, Chiang Mai & Chonburi–Pattaya–Sriracha; 100k+ THB B2B nationwide.',
+        'focus' => 'pigeon netting price Thailand',
+    ),
+    'en/sriracha' => array(
+        'title' => 'Bird Net Installation Sriracha, Bangsaen & Laem Chabang — 3-Yr Warranty | Birds Go Away',
+        'desc'  => 'Full-service balcony pigeon netting & SUS304 bird spikes in Sriracha, Bangsaen, Laem Chabang & Pinthong (all job sizes). Salt-air resistant, invisible HDPE net from 350 THB/sq.m. Call 095-629-2448',
+        'focus' => 'bird net installation Sriracha',
+    ),
+    'en/khon-kaen' => array(
+        'title' => 'Bird Net Installation Khon Kaen & Maha Sarakham — HQ Team From 350 THB | Birds Go Away',
+        'desc'  => 'Local Khon Kaen HQ bird control specialists serving all job sizes in Khon Kaen & Maha Sarakham. Invisible HDPE balcony nets, SUS304 spikes & solar mesh with 3-year warranty. Call 062-996-4994',
+        'focus' => 'bird net installation Khon Kaen',
     ),
 );
 

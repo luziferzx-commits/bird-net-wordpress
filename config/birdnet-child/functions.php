@@ -120,6 +120,9 @@ function birdnet_get_lang_urls() {
         '/pattaya/'        => '/en/pattaya/',
         '/chiang-mai/'     => '/en/chiang-mai/',
         '/phuket/'         => '/en/phuket/',
+        '/bird-net-price/' => '/en/bird-net-price/',
+        '/sriracha/'       => '/en/sriracha/',
+        '/khon-kaen/'      => '/en/khon-kaen/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -663,43 +666,8 @@ function birdnet_schema_jsonld() {
         echo '<script type="application/ld+json">' . $watch_schema . '</script>' . "\n";
     }
 
-    // VideoObject schema on portfolio page (unlocks Google Video Rich Results for real installation reels)
-    if (is_page('portfolio')) {
-        $assets = $site_url . '/wp-content/uploads/birdnet-assets';
-        $video_titles = $is_en ? array(
-            '01' => 'HDPE Bird Net Installation on Condo Balcony — Birds Go Away',
-            '02' => 'Professional Bird Netting High-Rise Rope Access Team',
-            '03' => 'Commercial Building Bird Control Net Installation',
-            '04' => 'SUS304 Stainless Steel Bird Spikes Installation Demo',
-            '05' => 'Warehouse & Factory Roof Bird Proofing Netting',
-            '06' => 'Invisible Transparent Black Bird Net Showcase',
-        ) : array(
-            '01' => 'รีวิวหน้างานติดตั้งตาข่ายกันนก HDPE ระเบียงคอนโด — Birds Go Away',
-            '02' => 'ทีมช่างโรยตัวติดตั้งตาข่ายกันนกอาคารสูง มาตรฐาน SAFESIRI',
-            '03' => 'ผลงานติดตั้งตาข่ายกันนกอาคารพาณิชย์และสำนักงาน',
-            '04' => 'ติดตั้งหนามกันนกสแตนเลส SUS304 กันนกพิราบเกาะขอบอาคาร',
-            '05' => 'ติดตั้งตาข่ายกันนกโรงงานและโกดังสินค้า มาตรฐาน GMP',
-            '06' => 'ทดสอบความโปร่งแสงตาข่ายกันนก HDPE สี Transparent Black ไม่บังวิว',
-        );
-        $video_graph = array();
-        $thumb_map = array('01' => '01', '02' => '03', '03' => '05', '04' => '10', '05' => '18', '06' => '07');
-        foreach ($video_titles as $num => $vtitle) {
-            $video_graph[] = array(
-                '@type' => 'VideoObject',
-                'name' => $vtitle,
-                'description' => $vtitle . ($is_en ? ' by Birds Go Away — Recheck Building Co., Ltd.' : ' โดยทีมช่างและวิศวกร Birds Go Away บริษัท รีเช็ค บิ้วดิ้ง จำกัด'),
-                'thumbnailUrl' => $assets . '/birdnet-' . $thumb_map[$num] . '.webp',
-                'contentUrl' => $assets . '/reel-' . $num . '.mp4',
-                'uploadDate' => '2026-05-15T08:00:00+07:00',
-                'publisher' => array('@id' => $site_url . '/#organization'),
-            );
-        }
-        $video_schema = json_encode(array(
-            '@context' => 'https://schema.org',
-            '@graph' => $video_graph,
-        ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-        echo '<script type="application/ld+json">' . $video_schema . '</script>' . "\n";
-    }
+    // Note: VideoObject schema is intentionally emitted ONLY on dedicated Video Watch Pages above
+    // (/video-condo-bird-net/, /video-factory-bird-net/, /video-bird-spikes/) to avoid GSC "Video isn't on a watch page" warnings on /portfolio/.
 
     // ItemList schema on /blog/ (helps Google understand all guides & articles as a structured collection)
     if (is_page('blog')) {
@@ -1531,10 +1499,13 @@ function birdnet_llms_txt() {
     echo "- [ภูเก็ต หาดใหญ่ ภาคใต้]({$site}/phuket/)\n\n";
     echo "## English Service Pages (Expats & International Clients)\n";
     echo "- [Bird Net Installation Thailand (EN Home)]({$site}/en/home/)\n";
-    echo "- [Bangkok Bird Netting & Balcony Pigeon Control]({$site}/en/bangkok/)\n";
-    echo "- [Pattaya Seafront Condo Bird Netting]({$site}/en/pattaya/)\n";
-    echo "- [Chiang Mai Bird Netting & Pigeon Control]({$site}/en/chiang-mai/)\n";
-    echo "- [Phuket Villa, Hotel & Condo Bird Netting]({$site}/en/phuket/)\n\n";
+    echo "- [2026 Bird Netting Prices & Calculator (EN)]({$site}/en/bird-net-price/)\n";
+    echo "- [Khon Kaen & Isan Bird Netting (Full-Service HQ)]({$site}/en/khon-kaen/)\n";
+    echo "- [Chiang Mai & Lamphun Bird Netting (Full-Service)]({$site}/en/chiang-mai/)\n";
+    echo "- [Sriracha, Bangsaen & Laem Chabang Bird Netting (Full-Service)]({$site}/en/sriracha/)\n";
+    echo "- [Pattaya Seafront Condo Bird Netting (Full-Service)]({$site}/en/pattaya/)\n";
+    echo "- [Bangkok Commercial & Factory Bird Netting (100,000+ THB Projects)]({$site}/en/bangkok/)\n";
+    echo "- [Phuket Resort & Commercial Bird Netting (100,000+ THB Projects)]({$site}/en/phuket/)\n\n";
     echo "## Knowledge Base & Guides\n";
     echo "- [Blog Directory]({$site}/blog/)\n";
     echo "- [Portfolio (32+ Projects & Videos)]({$site}/portfolio/)\n";
@@ -1570,6 +1541,8 @@ function birdnet_get_topic_image($slug) {
         'chiang-mai-pigeon-control-guide'       => array($assets . '/birdnet-05.webp', 'เชียงใหม่ไล่นกพิราบและติดตั้งตาข่ายกันนกคอนโด บ้าน โรงงาน เชียงใหม่'),
         'bird-net-installation-cost-guide'      => array($assets . '/birdnet-07.webp', 'ตารางราคาติดตาข่ายกันนก คอนโด บ้าน โรงงาน เริ่มต้น 350 บาทต่อตารางเมตร'),
         'bird-spikes-installation-service-guide'=> array($assets . '/new-spikes-closeup.jpg', 'บริการติดตั้งหนามกันนกสแตนเลส SUS304 90 ขาต่อเมตร ไม่เป็นสนิม'),
+        'khon-kaen-pigeon-control-guide'        => array($assets . '/birdnet-07.webp', 'ตาข่ายกันนก ขอนแก่น ไล่นกพิราบคอนโด มข. บ้านจัดสรร และโรงงาน'),
+        'chonburi-seafront-bird-net-guide'      => array($assets . '/birdnet-08.webp', 'ตาข่ายกันนกและหนามกันนกสแตนเลส SUS304 คอนโดริมทะเล ชลบุรี ศรีราชา พัทยา ระยอง'),
     );
     return $map[$slug] ?? null;
 }
@@ -1657,10 +1630,13 @@ function birdnet_enhance_blog_and_posts($content) {
             'bird-net-price'         => 'ผลงานติดตั้งตาข่ายกันนกมาตรฐาน',
         );
         $en_gallery_pages = array(
-            'bangkok'    => 'Bangkok',
-            'pattaya'    => 'Pattaya & Jomtien',
-            'chiang-mai' => 'Chiang Mai',
-            'phuket'     => 'Phuket',
+            'bangkok'        => 'Bangkok',
+            'pattaya'        => 'Pattaya & Jomtien',
+            'sriracha'       => 'Sriracha, Bangsaen & Laem Chabang',
+            'chiang-mai'     => 'Chiang Mai & Lamphun',
+            'khon-kaen'      => 'Khon Kaen & Maha Sarakham',
+            'phuket'         => 'Phuket',
+            'bird-net-price' => 'Thailand (2026 Pricing)',
         );
         if (!$is_en && isset($gallery_pages[$slug])) {
             $loc = $gallery_pages[$slug];
@@ -1853,12 +1829,18 @@ function birdnet_enhance_blog_and_posts($content) {
     // On English Home (/en/home/): append EN service & city hub
     if (birdnet_is_english() && is_page('home')) {
         $en_hub = '<section class="birdnet-seo-hub" style="margin-top:2.5rem;">'
-            . '<h3>Bird Netting Service Areas Across Thailand</h3>'
+            . '<h3>Full-Service Zones (All Job Sizes — Condos, Homes, Factories)</h3>'
+            . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
+            . '<a href="/en/bird-net-price/">🧮 2026 Price Table &amp; Calculator</a>'
+            . '<a href="/en/khon-kaen/">📍 Khon Kaen &amp; Maha Sarakham</a>'
+            . '<a href="/en/chiang-mai/">📍 Chiang Mai &amp; Lamphun</a>'
+            . '<a href="/en/sriracha/">📍 Sriracha &amp; Bangsaen</a>'
+            . '<a href="/en/pattaya/">📍 Pattaya &amp; Rayong</a>'
+            . '</div>'
+            . '<p style="font-size:0.86rem;color:#475569;margin:0 0 0.65rem;"><strong>Commercial &amp; Factory Projects Nationwide (100,000+ THB) &amp; Services:</strong></p>'
             . '<div class="birdnet-hub-chips">'
-            . '<a href="/en/bangkok/">Bangkok Bird Netting</a>'
-            . '<a href="/en/pattaya/">Pattaya Condo Bird Nets</a>'
-            . '<a href="/en/chiang-mai/">Chiang Mai Bird Control</a>'
-            . '<a href="/en/phuket/">Phuket Villa &amp; Hotel Nets</a>'
+            . '<a href="/en/bangkok/">Bangkok (100k+ THB Projects)</a>'
+            . '<a href="/en/phuket/">Phuket (100k+ THB Projects)</a>'
             . '<a href="/en/service-hdpe/">HDPE Bird Netting</a>'
             . '<a href="/en/service-spikes/">SUS304 Bird Spikes</a>'
             . '<a href="/en/service-solar/">Solar Panel Bird Mesh</a>'
@@ -2290,18 +2272,24 @@ function birdnet_solution_finder_js() {
 }
 add_action('wp_footer', 'birdnet_solution_finder_js');
 
-// Interactive Price Estimator JS on /bird-net-price/ (with Province Scope & 100,000+ THB Qualification Filter!)
+// Interactive Price Estimator JS on /bird-net-price/ and /en/bird-net-price/ (with Province Scope & 100,000+ THB Qualification Filter!)
 function birdnet_price_calculator_js() {
     if (!is_page('bird-net-price')) return;
+    $is_en = birdnet_is_english();
     ?>
     <script>
     (function() {
         var form = document.getElementById('birdnet-calc-form');
         if (!form) return;
-        var branchInfo = {
+        var isEn = <?php echo $is_en ? 'true' : 'false'; ?>;
+        var branchInfo = isEn ? {
+            khonkaen: { name: 'Khon Kaen – Maha Sarakham Team', tel: '0629964994', display: '062-996-4994' },
+            chiangmai: { name: 'Chiang Mai – Lamphun Team', tel: '0936415623', display: '093-641-5623' },
+            chonburi: { name: 'Chonburi – Sriracha – Pattaya – Rayong Team', tel: '0956292448', display: '095-629-2448' }
+        } : {
             khonkaen: { name: 'ทีมขอนแก่น–มหาสารคาม', tel: '0629964994', display: '062-996-4994' },
             chiangmai: { name: 'ทีมเชียงใหม่–ลำพูน', tel: '0936415623', display: '093-641-5623' },
-            chonburi: { name: 'ทีมชลบุรี–พัทยา–ระยอง', tel: '0956292448', display: '095-629-2448' }
+            chonburi: { name: 'ทีมชลบุรี–ศรีราชา–พัทยา–ระยอง', tel: '0956292448', display: '095-629-2448' }
         };
         function updateEstimate() {
             var provEl = document.getElementById('bn-province');
@@ -2314,39 +2302,49 @@ function birdnet_price_calculator_js() {
             if (svc === 'hdpe') {
                 minPrice = Math.max(2500, Math.round(area * 350));
                 maxPrice = Math.max(3500, Math.round(area * 550));
-                unitText = area.toFixed(1) + ' ตร.ม.';
+                unitText = area.toFixed(1) + (isEn ? ' sq.m.' : ' ตร.ม.');
             } else if (svc === 'spikes') {
                 minPrice = Math.max(2000, Math.round(w * 350));
                 maxPrice = Math.max(3000, Math.round(w * 550));
-                unitText = w.toFixed(1) + ' เมตร';
+                unitText = w.toFixed(1) + (isEn ? ' linear meters' : ' เมตร');
             } else if (svc === 'solar') {
                 var perimeter = (w + h) * 2;
                 minPrice = Math.max(3500, Math.round(perimeter * 380));
                 maxPrice = Math.max(5000, Math.round(perimeter * 580));
-                unitText = 'รอบแผงประมาณ ' + perimeter.toFixed(1) + ' เมตร';
+                unitText = (isEn ? 'Approx. perimeter ' : 'รอบแผงประมาณ ') + perimeter.toFixed(1) + (isEn ? ' m' : ' เมตร');
             } else {
                 minPrice = Math.max(2500, Math.round(w * 400));
                 maxPrice = Math.max(3800, Math.round(w * 650));
-                unitText = w.toFixed(1) + ' เมตร';
+                unitText = w.toFixed(1) + (isEn ? ' linear meters' : ' เมตร');
             }
             var out = document.getElementById('bn-calc-result');
             var ctaWrap = document.getElementById('bn-calc-cta');
             if (!out) return;
-            var html = '<strong>พื้นที่โดยประมาณ:</strong> ' + unitText + '<br>'
-                + '<span style="font-size:1.35rem;color:#c85a12;font-weight:700;">ประมาณ ' + minPrice.toLocaleString() + ' – ' + maxPrice.toLocaleString() + ' บาท</span><br>';
+            var html = '<strong>' + (isEn ? 'Estimated Size:' : 'พื้นที่โดยประมาณ:') + '</strong> ' + unitText + '<br>'
+                + '<span style="font-size:1.35rem;color:#c85a12;font-weight:700;">'
+                + (isEn ? 'Approx. ' + minPrice.toLocaleString() + ' – ' + maxPrice.toLocaleString() + ' THB' : 'ประมาณ ' + minPrice.toLocaleString() + ' – ' + maxPrice.toLocaleString() + ' บาท')
+                + '</span><br>';
             if (prov === 'other' && maxPrice < 100000) {
                 html += '<div style="margin-top:10px;padding:10px 12px;background:#fff7ed;border:1px solid #fdba74;border-radius:8px;color:#9a3412;font-size:0.88rem;">'
-                    + '<strong>⚠️ ขออภัยครับ — อยู่นอกเงื่อนไขขั้นต่ำสำหรับต่างจังหวัด</strong><br>'
-                    + 'ปัจจุบันงานบ้านและคอนโดทั่วไป บริษัทรับเฉพาะพื้นที่ <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เท่านั้น '
-                    + 'สำหรับจังหวัดอื่นรับเฉพาะ<strong>งานโครงการ/โรงงาน/อาคารใหญ่ มูลค่าตั้งแต่ 100,000 บาทขึ้นไป</strong>ครับ'
+                    + (isEn
+                        ? '<strong>⚠️ Below Minimum Project Value for Other Provinces</strong><br>For residential homes &amp; single condo units, we currently serve <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong> only. In other provinces, we accept <strong>commercial, factory, or warehouse projects from 100,000 THB+</strong>.'
+                        : '<strong>⚠️ ขออภัยครับ — อยู่นอกเงื่อนไขขั้นต่ำสำหรับต่างจังหวัด</strong><br>ปัจจุบันงานบ้านและคอนโดทั่วไป บริษัทรับเฉพาะพื้นที่ <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</strong> เท่านั้น สำหรับจังหวัดอื่นรับเฉพาะ<strong>งานโครงการ/โรงงาน/อาคารใหญ่ มูลค่าตั้งแต่ 100,000 บาทขึ้นไป</strong>ครับ')
                     + '</div>';
                 if (ctaWrap) ctaWrap.style.display = 'none';
             } else if (prov === 'other') {
-                html += '<span style="font-size:0.86rem;color:#047857;font-weight:600;">✅ ผ่านเงื่อนไขงานโครงการต่างจังหวัด (100,000 บาทขึ้นไป) — กรุณาส่งแบบ/รูปหน้างานทาง LINE หรือฟอร์มเพื่อออกใบเสนอราคาโครงการครับ</span>';
+                html += '<span style="font-size:0.86rem;color:#047857;font-weight:600;">'
+                    + (isEn
+                        ? '✅ Eligible for Nationwide Commercial Project (100,000+ THB) — Send site photos or drawings via LINE / quote form for a formal B2B quotation.'
+                        : '✅ ผ่านเงื่อนไขงานโครงการต่างจังหวัด (100,000 บาทขึ้นไป) — กรุณาส่งแบบ/รูปหน้างานทาง LINE หรือฟอร์มเพื่อออกใบเสนอราคาโครงการครับ')
+                    + '</span>';
                 if (ctaWrap) ctaWrap.style.display = 'block';
             } else {
                 var b = branchInfo[prov] || branchInfo.khonkaen;
-                html += '<span style="font-size:0.84rem;color:#475569;">*ราคาเบื้องต้น รวมวัสดุ + ทีมช่างติดตั้ง + รับประกัน 3 ปี (อยู่ในเขตให้บริการเต็มรูปแบบ: <strong>' + b.name + '</strong> โทรตรง <a href="tel:' + b.tel + '" style="color:#b84e0a;font-weight:700;">' + b.display + '</a>)</span>';
+                html += '<span style="font-size:0.84rem;color:#475569;">'
+                    + (isEn
+                        ? '*Estimate includes materials, professional installation &amp; 3-year warranty (Full-service coverage: <strong>' + b.name + '</strong> — Direct line: <a href="tel:' + b.tel + '" style="color:#b84e0a;font-weight:700;">' + b.display + '</a>)'
+                        : '*ราคาเบื้องต้น รวมวัสดุ + ทีมช่างติดตั้ง + รับประกัน 3 ปี (อยู่ในเขตให้บริการเต็มรูปแบบ: <strong>' + b.name + '</strong> โทรตรง <a href="tel:' + b.tel + '" style="color:#b84e0a;font-weight:700;">' + b.display + '</a>)')
+                    + '</span>';
                 if (ctaWrap) ctaWrap.style.display = 'block';
             }
             out.innerHTML = html;
