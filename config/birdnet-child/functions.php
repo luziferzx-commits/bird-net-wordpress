@@ -440,6 +440,58 @@ function birdnet_schema_jsonld() {
                     'https://line.me/ti/p/~phanupong_oil',
                 ),
                 'areaServed' => $area_served_nodes,
+                'department' => array(
+                    array(
+                        '@type' => 'HomeAndConstructionBusiness',
+                        'name' => $is_en ? 'Birds Go Away — Khon Kaen HQ (Khon Kaen & Maha Sarakham)' : 'Birds Go Away — สำนักงานใหญ่ขอนแก่น (ขอนแก่น-มหาสารคาม)',
+                        'telephone' => '+66629964994',
+                        'url' => $site_url . ($is_en ? '/en/khon-kaen/' : '/khon-kaen/'),
+                        'image' => $cover_url,
+                        'priceRange' => '฿350+',
+                        'address' => array(
+                            '@type' => 'PostalAddress',
+                            'streetAddress' => '88/38 หมู่บ้าน Klever ซอย5 ต.บ้านเป็ด',
+                            'addressLocality' => 'อ.เมืองขอนแก่น',
+                            'addressRegion' => 'ขอนแก่น',
+                            'postalCode' => '40000',
+                            'addressCountry' => 'TH',
+                        ),
+                        'geo' => array('@type' => 'GeoCoordinates', 'latitude' => '16.4322', 'longitude' => '102.8236'),
+                        'areaServed' => array('ขอนแก่น', 'มหาสารคาม'),
+                    ),
+                    array(
+                        '@type' => 'HomeAndConstructionBusiness',
+                        'name' => $is_en ? 'Birds Go Away — Chiang Mai & Lamphun Branch' : 'Birds Go Away — สาขาเชียงใหม่-ลำพูน',
+                        'telephone' => '+66936415623',
+                        'url' => $site_url . ($is_en ? '/en/chiang-mai/' : '/chiang-mai/'),
+                        'image' => $cover_url,
+                        'priceRange' => '฿350+',
+                        'address' => array(
+                            '@type' => 'PostalAddress',
+                            'addressLocality' => 'อ.เมืองเชียงใหม่',
+                            'addressRegion' => 'เชียงใหม่',
+                            'addressCountry' => 'TH',
+                        ),
+                        'geo' => array('@type' => 'GeoCoordinates', 'latitude' => '18.7883', 'longitude' => '98.9853'),
+                        'areaServed' => array('เชียงใหม่', 'ลำพูน'),
+                    ),
+                    array(
+                        '@type' => 'HomeAndConstructionBusiness',
+                        'name' => $is_en ? 'Birds Go Away — Chonburi, Sriracha, Pattaya & Rayong Branch' : 'Birds Go Away — สาขาชลบุรี-ศรีราชา-พัทยา-ระยอง',
+                        'telephone' => '+66956292448',
+                        'url' => $site_url . ($is_en ? '/en/pattaya/' : '/chonburi/'),
+                        'image' => $cover_url,
+                        'priceRange' => '฿350+',
+                        'address' => array(
+                            '@type' => 'PostalAddress',
+                            'addressLocality' => 'อ.เมืองชลบุรี',
+                            'addressRegion' => 'ชลบุรี',
+                            'addressCountry' => 'TH',
+                        ),
+                        'geo' => array('@type' => 'GeoCoordinates', 'latitude' => '13.3611', 'longitude' => '100.9847'),
+                        'areaServed' => array('ชลบุรี', 'ศรีราชา', 'พัทยา', 'ระยอง'),
+                    ),
+                ),
                 'hasOfferCatalog' => array(
                     '@type' => 'OfferCatalog',
                     'name' => $is_en ? 'Bird Control & Netting Services' : 'บริการติดตั้งตาข่ายกันนกและป้องกันนกครบวงจร',
@@ -1165,7 +1217,12 @@ function birdnet_override_title($title_parts) {
 }
 add_filter('document_title_parts', 'birdnet_override_title', 99);
 
-// SEO: Fallback meta description + canonical tag when Yoast is not active
+// Prevent duplicate <link rel="canonical"> (WP core rel_canonical + our HTTPS canonical)
+if (!defined('WPSEO_VERSION')) {
+    remove_action('wp_head', 'rel_canonical');
+}
+
+// SEO: Fallback meta description + single HTTPS canonical tag when Yoast is not active
 function birdnet_fallback_meta_description() {
     if (defined('WPSEO_VERSION')) return;
     $desc = '';
@@ -1543,6 +1600,8 @@ function birdnet_get_topic_image($slug) {
         'bird-spikes-installation-service-guide'=> array($assets . '/new-spikes-closeup.jpg', 'บริการติดตั้งหนามกันนกสแตนเลส SUS304 90 ขาต่อเมตร ไม่เป็นสนิม'),
         'khon-kaen-pigeon-control-guide'        => array($assets . '/birdnet-07.webp', 'ตาข่ายกันนก ขอนแก่น ไล่นกพิราบคอนโด มข. บ้านจัดสรร และโรงงาน'),
         'chonburi-seafront-bird-net-guide'      => array($assets . '/birdnet-08.webp', 'ตาข่ายกันนกและหนามกันนกสแตนเลส SUS304 คอนโดริมทะเล ชลบุรี ศรีราชา พัทยา ระยอง'),
+        'factory-bird-net-quotation-safety-checklist' => array($assets . '/birdnet-20.webp', 'เอกสาร Safety จป. ใบเซอร์โรยตัว SAFESIRI และใบเสนอราคาตาข่ายกันนกโรงงาน GMP HACCP'),
+        'condo-juristic-approval-bird-net-guide'      => array($assets . '/new-netting-balcony.jpg', 'วิธีขออนุญาตนิติบุคคลคอนโดติดตาข่ายกันนก HDPE สีโปร่งแสงไม่บังวิว'),
     );
     return $map[$slug] ?? null;
 }
@@ -1999,6 +2058,21 @@ function birdnet_enhance_blog_and_posts($content) {
     return $content;
 }
 add_filter('the_content', 'birdnet_enhance_blog_and_posts', 20);
+
+// SEO: Guarantee every core page (/services/, /portfolio/, /about/, /faq/, /blog/) has a semantic <h1> without altering DB content
+function birdnet_ensure_single_h1($content) {
+    if (is_admin() || !is_main_query() || !is_page()) {
+        return $content;
+    }
+    if (stripos($content, '<h1') !== false) {
+        return $content;
+    }
+    if (preg_match('/<h2(\b[^>]*)>([\s\S]*?)<\/h2>/i', $content)) {
+        return preg_replace('/<h2(\b[^>]*)>([\s\S]*?)<\/h2>/i', '<h1$1>$2</h1>', $content, 1);
+    }
+    return '<h1 class="has-text-align-center wp-block-heading">' . esc_html(get_the_title()) . '</h1>' . $content;
+}
+add_filter('the_content', 'birdnet_ensure_single_h1', 30);
 
 // Rewrite nav menu item URLs and labels when on EN pages
 function birdnet_nav_menu_en_rewrite($items, $args) {
