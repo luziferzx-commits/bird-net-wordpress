@@ -123,6 +123,8 @@ function birdnet_get_lang_urls() {
         '/bird-net-price/' => '/en/bird-net-price/',
         '/sriracha/'       => '/en/sriracha/',
         '/khon-kaen/'      => '/en/khon-kaen/',
+        '/condo-bird-net/' => '/en/condo-bird-net/',
+        '/factory-bird-net/' => '/en/factory-bird-net/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -1557,6 +1559,8 @@ function birdnet_llms_txt() {
     echo "## English Service Pages (Expats & International Clients)\n";
     echo "- [Bird Net Installation Thailand (EN Home)]({$site}/en/home/)\n";
     echo "- [2026 Bird Netting Prices & Calculator (EN)]({$site}/en/bird-net-price/)\n";
+    echo "- [Condo Balcony Pigeon Netting Thailand (EN)]({$site}/en/condo-bird-net/)\n";
+    echo "- [Factory & Warehouse GMP/HACCP Bird Netting Thailand (EN — Nationwide 100k+ THB)]({$site}/en/factory-bird-net/)\n";
     echo "- [Khon Kaen & Isan Bird Netting (Full-Service HQ)]({$site}/en/khon-kaen/)\n";
     echo "- [Chiang Mai & Lamphun Bird Netting (Full-Service)]({$site}/en/chiang-mai/)\n";
     echo "- [Sriracha, Bangsaen & Laem Chabang Bird Netting (Full-Service)]({$site}/en/sriracha/)\n";
@@ -1602,6 +1606,8 @@ function birdnet_get_topic_image($slug) {
         'chonburi-seafront-bird-net-guide'      => array($assets . '/birdnet-08.webp', 'ตาข่ายกันนกและหนามกันนกสแตนเลส SUS304 คอนโดริมทะเล ชลบุรี ศรีราชา พัทยา ระยอง'),
         'factory-bird-net-quotation-safety-checklist' => array($assets . '/birdnet-20.webp', 'เอกสาร Safety จป. ใบเซอร์โรยตัว SAFESIRI และใบเสนอราคาตาข่ายกันนกโรงงาน GMP HACCP'),
         'condo-juristic-approval-bird-net-guide'      => array($assets . '/new-netting-balcony.jpg', 'วิธีขออนุญาตนิติบุคคลคอนโดติดตาข่ายกันนก HDPE สีโปร่งแสงไม่บังวิว'),
+        'hospital-university-school-bird-control-guide' => array($assets . '/birdnet-15.webp', 'ติดตั้งตาข่ายกันนกโรงพยาบาล มหาวิทยาลัย โรงเรียน และหน่วยงานราชการ'),
+        'bird-net-under-roof-and-metal-sheet-guide'     => array($assets . '/birdnet-03.webp', 'ปิดช่องหลังคาและนกพิราบมุดใต้ฝ้า-เมทัลชีท บ้านเดี่ยวและโกดัง'),
     );
     return $map[$slug] ?? null;
 }
@@ -1689,13 +1695,15 @@ function birdnet_enhance_blog_and_posts($content) {
             'bird-net-price'         => 'ผลงานติดตั้งตาข่ายกันนกมาตรฐาน',
         );
         $en_gallery_pages = array(
-            'bangkok'        => 'Bangkok',
-            'pattaya'        => 'Pattaya & Jomtien',
-            'sriracha'       => 'Sriracha, Bangsaen & Laem Chabang',
-            'chiang-mai'     => 'Chiang Mai & Lamphun',
-            'khon-kaen'      => 'Khon Kaen & Maha Sarakham',
-            'phuket'         => 'Phuket',
-            'bird-net-price' => 'Thailand (2026 Pricing)',
+            'bangkok'          => 'Bangkok',
+            'pattaya'          => 'Pattaya & Jomtien',
+            'sriracha'         => 'Sriracha, Bangsaen & Laem Chabang',
+            'chiang-mai'       => 'Chiang Mai & Lamphun',
+            'khon-kaen'        => 'Khon Kaen & Maha Sarakham',
+            'phuket'           => 'Phuket',
+            'bird-net-price'   => 'Thailand (2026 Pricing)',
+            'condo-bird-net'   => 'Thailand Condo Balconies',
+            'factory-bird-net' => 'Thailand Factories & Warehouses (GMP)',
         );
         if (!$is_en && isset($gallery_pages[$slug])) {
             $loc = $gallery_pages[$slug];
@@ -1898,6 +1906,8 @@ function birdnet_enhance_blog_and_posts($content) {
             . '</div>'
             . '<p style="font-size:0.86rem;color:#475569;margin:0 0 0.65rem;"><strong>Commercial &amp; Factory Projects Nationwide (100,000+ THB) &amp; Services:</strong></p>'
             . '<div class="birdnet-hub-chips">'
+            . '<a href="/en/condo-bird-net/">🏢 Condo Balcony Netting</a>'
+            . '<a href="/en/factory-bird-net/">🏭 Factory &amp; Warehouse GMP (100k+ THB)</a>'
             . '<a href="/en/bangkok/">Bangkok (100k+ THB Projects)</a>'
             . '<a href="/en/phuket/">Phuket (100k+ THB Projects)</a>'
             . '<a href="/en/service-hdpe/">HDPE Bird Netting</a>'
@@ -2073,6 +2083,60 @@ function birdnet_ensure_single_h1($content) {
     return '<h1 class="has-text-align-center wp-block-heading">' . esc_html(get_the_title()) . '</h1>' . $content;
 }
 add_filter('the_content', 'birdnet_ensure_single_h1', 30);
+
+// Core Web Vitals (CLS): Auto-inject explicit width/height + decoding="async" + lazy loading on content <img> tags missing dimensions
+function birdnet_auto_img_dimensions_and_lazy($content) {
+    if (is_admin() || !is_main_query() || stripos($content, '<img') === false) {
+        return $content;
+    }
+    static $dim_cache = array();
+    $upload_dir = wp_upload_dir();
+    $base_dir = isset($upload_dir['basedir']) ? rtrim($upload_dir['basedir'], '/\\') : '/var/www/html/wp-content/uploads';
+
+    return preg_replace_callback('/<img\b[^>]*>/i', function($m) use (&$dim_cache, $base_dir) {
+        $tag = $m[0];
+        $has_w = (bool) preg_match('/\bwidth\s*=/i', $tag);
+        $has_h = (bool) preg_match('/\bheight\s*=/i', $tag);
+        $is_hero = (stripos($tag, 'fb-cover') !== false || stripos($tag, 'fetchpriority="high"') !== false);
+
+        if (!$has_w || !$has_h) {
+            $w = 800;
+            $h = 600;
+            if (preg_match('/\bsrc=["\']([^"\']+)["\']/i', $tag, $sm)) {
+                $src = $sm[1];
+                if (preg_match('#/wp-content/uploads/([^?\'"\s]+)#i', $src, $um)) {
+                    $rel = ltrim($um[1], '/');
+                    if (isset($dim_cache[$rel])) {
+                        list($w, $h) = $dim_cache[$rel];
+                    } else {
+                        $local_path = $base_dir . '/' . $rel;
+                        if (is_file($local_path)) {
+                            $size = @getimagesize($local_path);
+                            if (is_array($size) && !empty($size[0]) && !empty($size[1])) {
+                                $w = (int) $size[0];
+                                $h = (int) $size[1];
+                            }
+                        }
+                        $dim_cache[$rel] = array($w, $h);
+                    }
+                }
+            }
+            $attrs = '';
+            if (!$has_w) $attrs .= ' width="' . $w . '"';
+            if (!$has_h) $attrs .= ' height="' . $h . '"';
+            $tag = preg_replace('/\s*\/?>$/', $attrs . '$0', $tag, 1);
+        }
+
+        if (!preg_match('/\bdecoding\s*=/i', $tag)) {
+            $tag = preg_replace('/\s*\/?>$/', ' decoding="async"$0', $tag, 1);
+        }
+        if (!$is_hero && !preg_match('/\bloading\s*=/i', $tag)) {
+            $tag = preg_replace('/\s*\/?>$/', ' loading="lazy"$0', $tag, 1);
+        }
+        return $tag;
+    }, $content);
+}
+add_filter('the_content', 'birdnet_auto_img_dimensions_and_lazy', 25);
 
 // Rewrite nav menu item URLs and labels when on EN pages
 function birdnet_nav_menu_en_rewrite($items, $args) {

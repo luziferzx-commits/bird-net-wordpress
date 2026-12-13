@@ -1781,6 +1781,71 @@ $en_khonkaen_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_condo_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Condo Balcony Pigeon Netting Thailand — Invisible HDPE Net From 350 THB/m²</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Keep pigeons permanently off your condo balcony and AC compressor without blocking your view. Ultra-thin Transparent Black HDPE 2500D netting is nearly invisible from outside, juristic-office friendly, installed in 2–4 hours, and backed by a 3-year warranty. Full residential balcony service in <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong>.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Why Expat &amp; Thai Condo Owners Choose Transparent Black HDPE 2500D</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Virtually Invisible &amp; Juristic-Approved:</strong> Thin matte-black fibers absorb sunlight rather than reflecting glare, making the net nearly undetectable from street level.</li>
+<li><strong>Rust-Proof SUS304 Perimeter Cables:</strong> Tensioned stainless steel wire frame and anchors resist coastal humidity in <a href="/en/sriracha/">Sriracha</a> and <a href="/en/pattaya/">Pattaya</a> with zero rust stains.</li>
+<li><strong>100% Humane &amp; Child/Pet Friendly:</strong> Physical barrier blocks pigeons without harming birds, people, or pets.</li>
+<li><strong>Transparent Pricing:</strong> Typical 1-balcony installation (8–12 sq.m.) costs 3,500–6,500 THB all-inclusive. Check your estimate instantly on our <a href="/en/bird-net-price/">2026 Price Calculator</a>.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Will my condo juristic office approve Transparent Black HDPE bird netting?</summary>
+<p style="margin:8px 0 0;color:#555;">Over 95% of condo buildings approve our Transparent Black HDPE netting because it does not alter the facade or obstruct exterior aesthetics. We provide material specs and before/after photos to submit with your juristic request form.</p>
+</details>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">How fast can you install balcony pigeon netting?</summary>
+<p style="margin:8px 0 0;color:#555;">A standard condo balcony takes just 2–4 hours with minimal noise and complete cleanup. Available for all single-unit balconies across Khon Kaen, Chiang Mai, Lamphun, Chonburi, Sriracha, Pattaya, and Rayong.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Get an Instant Balcony Pigeon Netting Quote</h3>
+<p style="color:#e2e8f0;margin:0 0 14px;font-size:0.9rem;">Khon Kaen: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | Chiang Mai: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | Chonburi–Pattaya–Sriracha: <a href="tel:0956292448" style="color:#fde68a;font-weight:600;">095-629-2448</a></p>
+<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#047857;color:white;padding:13px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 Send Balcony Photos on LINE</a>
+</div>
+</div>
+<!-- /wp:html -->';
+
+$en_factory_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Factory &amp; Warehouse Bird Netting Thailand — GMP / HACCP Compliant (Nationwide B2B)</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Permanent industrial bird proofing for food factories, logistics warehouses, distribution centers, and manufacturing plants across Thailand. Full compliance with <strong>GMP, HACCP &amp; BRC audits</strong> — supervised by licensed civil engineers (กว.) and SAFESIRI certified rope-access teams. Available for <strong>all project sizes in EEC (Chonburi/Rayong), Lamphun &amp; Khon Kaen, and nationwide commercial projects from 100,000+ THB</strong>.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Complete Industrial Safety &amp; Audit Documentation</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>GMP / HACCP / BRC Audit Ready:</strong> Horizontal under-truss 18×18 mm HDPE 2500D netting blocks both pigeons and sparrows from roosting above production lines, packaging zones, and pallet racks.</li>
+<li><strong>Full Safety Compliance Package:</strong> SAFESIRI high-rise rope access certificates, Safety Officer (จป.), licensed civil engineer sign-off, Job Safety Analysis (JSA), Work Permit forms, and official VAT tax invoice (Recheck Building Co., Ltd., Reg. 0405567000088).</li>
+<li><strong>Zero Production Downtime:</strong> Installations scheduled on weekends, holidays, or planned shutdowns across Amata City, Pinthong, Laem Chabang, Map Ta Phut, Northern Region Industrial Estate (Lamphun), Rojana, Navanakorn, Bangpoo, and nationwide.</li>
+<li><strong>3-Year Commercial Warranty:</strong> UV-stabilized HDPE lasts 6–7+ years under hot metal-sheet roofs with SUS304 stainless clamps &amp; perimeter cables.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Do you handle industrial bird control projects outside Chonburi, Chiang Mai, and Khon Kaen?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes. We execute factory, warehouse, hospital, university, and commercial bird proofing projects nationwide (Bangkok, Samut Prakan, Pathum Thani, Ayutthaya, Saraburi, Korat, Phuket, etc.) for contracts from 100,000 THB+.</p>
+</details>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Can you prevent birds entering through open loading docks?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes. We combine under-truss horizontal netting across the ceiling bay with SUS304 stainless steel bird spikes above loading dock canopies and roll-up doors so birds have zero landing perches.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Request a B2B Site Survey &amp; Formal Quotation</h3>
+<p style="color:#e2e8f0;margin:0 0 14px;font-size:0.9rem;">Send plant drawings or roof photos for a preliminary BOQ &amp; timeline — <a href="/en/bird-net-price/" style="color:#fde68a;font-weight:600;">Estimate Budget Online</a></p>
+<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#047857;color:white;padding:13px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 Send Site Details via LINE</a>
+<p style="margin-top:12px;"><a href="/en/contact/" style="color:#fff;font-weight:600;">📋 Request Formal Quotation &amp; Safety Docs</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -1800,6 +1865,8 @@ $en_pages = array(
     'khon-kaen'      => array('title' => 'Bird Net Installation Khon Kaen',  'content' => $en_khonkaen_content),
     'phuket'         => array('title' => 'Bird Net Installation Phuket',     'content' => $en_phuket_content),
     'bird-net-price' => array('title' => 'Bird Net Installation Prices 2026', 'content' => $en_price_content),
+    'condo-bird-net' => array('title' => 'Condo Balcony Pigeon Netting Thailand', 'content' => $en_condo_content),
+    'factory-bird-net' => array('title' => 'Factory & Warehouse Bird Netting Thailand (GMP/HACCP)', 'content' => $en_factory_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -1910,6 +1977,16 @@ $en_seo = array(
         'title' => 'Bird Net Installation Khon Kaen & Maha Sarakham — HQ Team From 350 THB | Birds Go Away',
         'desc'  => 'Local Khon Kaen HQ bird control specialists serving all job sizes in Khon Kaen & Maha Sarakham. Invisible HDPE balcony nets, SUS304 spikes & solar mesh with 3-year warranty. Call 062-996-4994',
         'focus' => 'bird net installation Khon Kaen',
+    ),
+    'en/condo-bird-net' => array(
+        'title' => 'Condo Balcony Pigeon Netting Thailand — Invisible HDPE From 350 THB/m² | Birds Go Away',
+        'desc'  => 'Invisible Transparent Black HDPE balcony pigeon netting for condos in Khon Kaen, Chiang Mai, Chonburi, Sriracha & Pattaya. Juristic-approved, 2-4 hr install, 3-year warranty.',
+        'focus' => 'pigeon net for balcony',
+    ),
+    'en/factory-bird-net' => array(
+        'title' => 'Factory & Warehouse Bird Netting Thailand — GMP / HACCP Compliant (100k+ THB B2B) | Birds Go Away',
+        'desc'  => 'Industrial HDPE bird netting & loading dock bird proofing for factories and warehouses nationwide (100,000+ THB B2B & all sizes in EEC/Lamphun/Khon Kaen). SAFESIRI & licensed engineers.',
+        'focus' => 'factory bird netting Thailand',
     ),
 );
 
