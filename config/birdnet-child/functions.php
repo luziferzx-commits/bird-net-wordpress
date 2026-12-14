@@ -648,12 +648,12 @@ function birdnet_schema_jsonld() {
         echo '<script type="application/ld+json">' . $service_schema . '</script>' . "\n";
     }
 
-    // Dynamic FAQPage schema from visible <details><summary> blocks on regional, service, or blog pages
+    // Dynamic FAQPage schema from visible <details><summary> blocks (plus theme-injected Service FAQs) on regional, service, or blog pages
     if ((is_page() || is_single()) && !is_page('faq')) {
+        $dynamic_faqs = array();
         $raw_content = get_post_field('post_content', get_the_ID());
         if ($raw_content && stripos($raw_content, '<details') !== false) {
             if (preg_match_all('/<details[^>]*>\s*<summary[^>]*>(.*?)<\/summary>\s*(.*?)<\/details>/is', $raw_content, $matches, PREG_SET_ORDER)) {
-                $dynamic_faqs = array();
                 foreach ($matches as $m) {
                     $q = trim(wp_strip_all_tags($m[1]));
                     $a = trim(preg_replace('/\s+/', ' ', wp_strip_all_tags($m[2])));
@@ -665,15 +665,25 @@ function birdnet_schema_jsonld() {
                         );
                     }
                 }
-                if (!empty($dynamic_faqs)) {
-                    $dyn_faq_schema = json_encode(array(
-                        '@context' => 'https://schema.org',
-                        '@type' => 'FAQPage',
-                        'mainEntity' => $dynamic_faqs,
-                    ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
-                    echo '<script type="application/ld+json">' . $dyn_faq_schema . '</script>' . "\n";
-                }
             }
+        }
+        if (empty($dynamic_faqs) && is_page() && !$is_en && function_exists('birdnet_get_service_faqs')) {
+            $svc_faqs = birdnet_get_service_faqs($post_slug);
+            foreach ($svc_faqs as $fq) {
+                $dynamic_faqs[] = array(
+                    '@type' => 'Question',
+                    'name' => $fq['q'],
+                    'acceptedAnswer' => array('@type' => 'Answer', 'text' => $fq['a']),
+                );
+            }
+        }
+        if (!empty($dynamic_faqs)) {
+            $dyn_faq_schema = json_encode(array(
+                '@context' => 'https://schema.org',
+                '@type' => 'FAQPage',
+                'mainEntity' => $dynamic_faqs,
+            ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+            echo '<script type="application/ld+json">' . $dyn_faq_schema . '</script>' . "\n";
         }
     }
 
@@ -699,6 +709,13 @@ function birdnet_schema_jsonld() {
             'file' => 'reel-08.mp4',
             'thumb' => 'new-spikes-closeup.jpg',
             'duration' => 'PT28S',
+        ),
+        'video-highrise-bird-net' => array(
+            'name' => 'วิดีโอทีมช่างโรยตัว SAFESIRI ติดตั้งตาข่ายกันนกอาคารสูงและอาคารพาณิชย์',
+            'desc' => 'ชมการทำงานจริงของทีมช่างโรยตัวใบเซอร์ SAFESIRI และวิศวกร กว. ติดตั้งตาข่ายกันนก HDPE 2500D บนอาคารสูง โรงพยาบาล และสำนักงาน มาตรฐานปลอดภัย 100%',
+            'file' => 'reel-09.mp4',
+            'thumb' => 'birdnet-15.webp',
+            'duration' => 'PT30S',
         ),
     );
     if (is_page() && isset($watch_videos[$post_slug])) {
@@ -1349,6 +1366,13 @@ function birdnet_custom_sitemap() {
             'content_loc' => $assets . '/reel-08.mp4',
             'duration' => 28,
         ),
+        'video-highrise-bird-net' => array(
+            'thumb' => $assets . '/birdnet-15.webp',
+            'title' => 'วิดีโอทีมช่างโรยตัว SAFESIRI ติดตั้งตาข่ายกันนกอาคารสูงและอาคารพาณิชย์',
+            'desc'  => 'ชมการทำงานจริงของทีมช่างโรยตัวใบเซอร์ SAFESIRI และวิศวกร กว. ติดตั้งตาข่ายกันนก HDPE 2500D บนอาคารสูงและอาคารพาณิชย์',
+            'content_loc' => $assets . '/reel-09.mp4',
+            'duration' => 30,
+        ),
     );
 
     // Map key pages to representative SEO images for Google Images indexing
@@ -1377,7 +1401,7 @@ function birdnet_custom_sitemap() {
         if ($page->post_name === 'en' && (int) $page->post_parent === 0) continue;
         $url = str_replace('http://', 'https://', get_permalink($page->ID));
         $mod = get_the_modified_date('Y-m-d', $page->ID);
-        $priority = in_array($page->post_name, array('services', 'service-areas', 'bird-net-price', 'video-condo-bird-net', 'video-factory-bird-net', 'video-bird-spikes', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'lamphun', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'sriracha', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
+        $priority = in_array($page->post_name, array('services', 'service-areas', 'bird-net-price', 'video-condo-bird-net', 'video-factory-bird-net', 'video-bird-spikes', 'video-highrise-bird-net', 'khon-kaen', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'chiang-mai', 'lamphun', 'chiang-rai-lamphun', 'phitsanulok', 'chonburi', 'sriracha', 'pattaya', 'rayong', 'hua-hin-prachuap', 'korat', 'udon-thani', 'maha-sarakham', 'ubon-ratchathani', 'phuket', 'condo-bird-net', 'factory-bird-net', 'pigeon-control-home'), true) ? '0.9' : '0.8';
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
         if (isset($page_images[$page->post_name])) {
             echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
@@ -1608,6 +1632,7 @@ function birdnet_get_topic_image($slug) {
         'condo-juristic-approval-bird-net-guide'      => array($assets . '/new-netting-balcony.jpg', 'วิธีขออนุญาตนิติบุคคลคอนโดติดตาข่ายกันนก HDPE สีโปร่งแสงไม่บังวิว'),
         'hospital-university-school-bird-control-guide' => array($assets . '/birdnet-15.webp', 'ติดตั้งตาข่ายกันนกโรงพยาบาล มหาวิทยาลัย โรงเรียน และหน่วยงานราชการ'),
         'bird-net-under-roof-and-metal-sheet-guide'     => array($assets . '/birdnet-03.webp', 'ปิดช่องหลังคาและนกพิราบมุดใต้ฝ้า-เมทัลชีท บ้านเดี่ยวและโกดัง'),
+        'solar-panel-pigeon-fire-risk-guide'            => array($assets . '/solar-netting-new.jpg', 'ป้องกันนกพิราบทำรังใต้แผงโซลาร์เซลล์ ลดเสี่ยงไฟไหม้และอินเวอร์เตอร์เสียหาย'),
     );
     return $map[$slug] ?? null;
 }
@@ -1854,6 +1879,7 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/video-condo-bird-net/">🎬 วิดีโองานคอนโด</a>'
             . '<a href="/video-factory-bird-net/">🎬 วิดีโองานโรงงาน</a>'
             . '<a href="/video-bird-spikes/">🎬 วิดีโอหนามกันนก</a>'
+            . '<a href="/video-highrise-bird-net/">🎬 วิดีโอโรยตัวอาคารสูง</a>'
             . '<a href="/condo-bird-net/">🏢 ตาข่ายกันนก คอนโด / ระเบียง</a>'
             . '<a href="/factory-bird-net/">🏭 ตาข่ายกันนก โรงงาน / โกดัง GMP</a>'
             . '<a href="/pigeon-control-home/">🏠 ตาข่ายกันนก บ้าน / โรงจอดรถ</a>'
@@ -2137,6 +2163,79 @@ function birdnet_auto_img_dimensions_and_lazy($content) {
     }, $content);
 }
 add_filter('the_content', 'birdnet_auto_img_dimensions_and_lazy', 25);
+
+// High-CTR Service FAQs (visible <details> + automatic FAQPage JSON-LD) on the 4 core Thai service pages without altering DB content
+function birdnet_get_service_faqs($slug) {
+    $map = array(
+        'service-spikes' => array(
+            array(
+                'q' => 'บริการติดตั้งหนามกันนกที่ไหนดี ควรดูมาตรฐานอะไรบ้าง?',
+                'a' => 'ควรเลือกผู้ให้บริการที่จดทะเบียนนิติบุคคลชัดเจน ใช้หนามสแตนเลสแท้เกรด SUS304 ความถี่อย่างน้อย 90 ขา/เมตร ปลายมนไม่ทำร้ายนก ยึดด้วยกาวโครงสร้างหรือพุกสแตนเลส และมีรับประกันงานติดตั้งอย่างน้อย 3 ปี เช่น บริษัท รีเช็ค บิ้วดิ้ง จำกัด (Birds Go Away) ที่มีวิศวกร กว. คุมงานทุกไซต์',
+            ),
+            array(
+                'q' => 'มีบริการติดตั้งหนามกันนกในต่างจังหวัดไหม?',
+                'a' => 'มีครับ ปัจจุบัน Birds Go Away รับงานทุกขนาดไม่มีขั้นต่ำใน 3 พื้นที่หลักและจังหวัดข้างเคียง ได้แก่ ขอนแก่น (+มหาสารคาม), เชียงใหม่ (+ลำพูน) และชลบุรี (+ศรีราชา พัทยา บางแสน ระยอง) ส่วนจังหวัดอื่นๆ ทั่วประเทศรับเฉพาะงานโครงการ อาคาร โรงแรม หรือโรงงานมูลค่าตั้งแต่ 100,000 บาทขึ้นไปครับ',
+            ),
+            array(
+                'q' => 'ติดหนามกันนกสแตนเลส SUS304 ราคาเท่าไหร่ และอยู่ได้กี่ปี?',
+                'a' => 'ราคาเริ่มต้น 350 บาท/เมตร (รวมวัสดุหนาม SUS304 90 ขา/เมตร ค่าแรงติดตั้ง และรับประกัน 3 ปี) อายุการใช้งานทนแดดฝนและไอเกลือทะเลได้นานกว่า 10 ปี ไม่กรอบหักเหมือนหนามพลาสติก',
+            ),
+        ),
+        'service-hdpe' => array(
+            array(
+                'q' => 'ตาข่ายกันนก HDPE 2500D ต่างจากตาข่ายไนลอนทั่วไปอย่างไร?',
+                'a' => 'ตาข่าย HDPE 2500D ผสมสารกัน UV เกรดอุตสาหกรรม แรงดึงขาดจุดปม 13 กก. ไม่ดูดซับน้ำ ทนแดดจัดของไทยได้ 6-7 ปี สี Transparent Black โปร่งแสงไม่บังวิว ส่วนไนลอนทั่วไปมักกรอบขาดภายใน 1-2 ปี',
+            ),
+            array(
+                'q' => 'ติดตาข่ายกันนก HDPE ราคาเริ่มต้นเท่าไหร่ และรับพื้นที่ไหนบ้าง?',
+                'a' => 'ราคาเริ่มต้น 350 บาท/ตร.ม. (คอนโด 1 ระเบียงเฉลี่ย 3,500–6,500 บาท รวมวัสดุสลิงสแตนเลส SUS304 และค่าแรงพร้อมรับประกัน 3 ปี) รับงานทุกขนาดในขอนแก่น (+มหาสารคาม) เชียงใหม่ (+ลำพูน) ชลบุรี (+ศรีราชา พัทยา ระยอง) และงานโครงการ 100,000 บาทขึ้นไปทั่วประเทศ',
+            ),
+        ),
+        'service-solar' => array(
+            array(
+                'q' => 'ติดตาข่ายกันนกใต้แผงโซล่าร์เซลล์ต้องเจาะแผงไหม จะเสียประกันแผงหรือเปล่า?',
+                'a' => 'ไม่เจาะแผง 100% ครับ เราใช้ระบบคลิปสแตนเลสล็อกขอบเฟรมแผงโดยตรง ไม่ทำให้แผ่นหลังคาหรือเฟรมแผงเสียหาย จึงไม่เสียการรับประกันแผงโซลาร์เซลล์แต่อย่างใด',
+            ),
+            array(
+                'q' => 'ราคาติดตั้งตาข่ายกันนกโซล่าร์เซลล์คิดอย่างไร?',
+                'a' => 'คิดตามความยาวรอบแผง เริ่มต้น 380 บาท/เมตร พร้อมเก็บเศษรังนกเดิมออกก่อนปิดล้อมทุกด้าน รับประกันงานติดตั้ง 3 ปี รับงานทุกขนาดในขอนแก่น เชียงใหม่ ชลบุรี และใกล้เคียง (จังหวัดอื่นรับงานโครงการ 100,000.-+)',
+            ),
+        ),
+        'service-gel' => array(
+            array(
+                'q' => 'เจลไล่นกพิราบ Non-toxic ปลอดภัยต่อคน สัตว์เลี้ยง และนกไหม?',
+                'a' => 'ปลอดภัย 100% เป็นสูตรสารธรรมชาติไร้สารพิษ ไม่มีกลิ่นเหม็น ไม่ฆ่าและไม่ทำร้ายนก เพียงทำให้พื้นที่ไม่น่าร่อนลงเกาะ นกจึงย้ายไปที่อื่นเอง เหมาะกับโรงแรม รีสอร์ท คาเฟ่ และอาคารหรู',
+            ),
+            array(
+                'q' => 'เจลไล่นกอยู่ได้นานแค่ไหน และทนแดดฝนได้ไหม?',
+                'a' => 'สูตร UV-Resistant ใสกลมกลืนมองไม่เห็นจากพื้นล่าง ทนแดดฝนเมืองไทยได้ 1-2 ปีโดยไม่ไหลเยิ้มและไม่ทิ้งคราบเสียหายบนหินอ่อนหรือผิวอาคาร',
+            ),
+        ),
+    );
+    return $map[$slug] ?? array();
+}
+
+function birdnet_append_service_faqs($content) {
+    if (is_admin() || !is_main_query() || !is_page() || birdnet_is_english()) {
+        return $content;
+    }
+    $slug = get_post_field('post_name', get_the_ID());
+    $faqs = birdnet_get_service_faqs($slug);
+    if (empty($faqs) || stripos($content, '<details') !== false) {
+        return $content;
+    }
+    $html = '<section class="birdnet-seo-hub" aria-label="คำถามที่พบบ่อย">'
+        . '<h3>คำถามที่พบบ่อย &amp; เงื่อนไขบริการ</h3>';
+    foreach ($faqs as $fq) {
+        $html .= '<details style="margin-bottom:10px;background:#fff;padding:12px 16px;border:1px solid #e2e8f0;border-radius:8px;">'
+            . '<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">' . esc_html($fq['q']) . '</summary>'
+            . '<p style="margin:8px 0 0;color:#475569;line-height:1.7;">' . esc_html($fq['a']) . '</p>'
+            . '</details>';
+    }
+    $html .= '<p style="margin:12px 0 0;font-size:0.9rem;"><a href="/bird-net-price/" style="color:#c85a12;font-weight:700;">🧮 ทดลองคำนวณราคา &amp; เช็กพื้นที่ให้บริการฟรี →</a></p></section>';
+    return $content . $html;
+}
+add_filter('the_content', 'birdnet_append_service_faqs', 22);
 
 // Rewrite nav menu item URLs and labels when on EN pages
 function birdnet_nav_menu_en_rewrite($items, $args) {

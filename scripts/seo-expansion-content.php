@@ -497,8 +497,8 @@ $seo_expansion_pages = array(
     'bird-net-price' => array(
         'title' => 'ราคาติดตั้งตาข่ายกันนก หนามกันนก 2026',
         'seo'   => array(
-            'title' => 'ติดตาข่ายกันนก ราคา 350.-/ตร.ม. ตารางราคา 2026 + คำนวณราคาฟรี | Birds Go Away',
-            'desc'  => 'เช็กราคาติดตาข่ายกันนก ราคาต่อตารางเมตร 2026 (เริ่มต้น 350 บาท/ตร.ม.) คอนโด บ้าน โรงงาน หนามกันนก SUS304 กันนกโซลาร์เซลล์ คำนวณราคาเบื้องต้นฟรี รับประกัน 3 ปี โทร 062-996-4994',
+            'title' => 'ติดตาข่ายกันนก ราคา 350.-/ตร.ม. (คอนโด 3,500.-) ตารางราคา 2026 + คำนวณฟรี | Birds Go Away',
+            'desc'  => 'เช็กราคาติดตาข่ายกันนก 2026 เริ่ม 350.-/ตร.ม. คอนโด 1 ระเบียง 3,500–6,500.- · บ้าน/โรงจอดรถ 8,500.- · โรงงาน GMP ทั่วประเทศ | คำนวณราคาฟรีใน 10 วิ + ประกัน 3 ปี (ขอนแก่น เชียงใหม่ ชลบุรี)',
             'focus' => 'ติดตาข่ายกันนก ราคา',
         ),
         'content' => '
@@ -1317,7 +1317,45 @@ $seo_expansion_pages = array(
 <li><strong>ดูสเปคและราคา:</strong> <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> | <a href="/bird-net-price/">คำนวณราคาเบื้องต้น</a></li>
 </ul>
 </div>
-<p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a> | <a href="/video-factory-bird-net/">วิดีโองานโรงงาน &amp; โกดัง</a> | <a href="/portfolio/">รวมผลงานทั้งหมด</a></p>
+<p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a> | <a href="/video-factory-bird-net/">วิดีโองานโรงงาน &amp; โกดัง</a> | <a href="/video-highrise-bird-net/">วิดีโอโรยตัวอาคารสูง</a> | <a href="/portfolio/">รวมผลงานทั้งหมด</a></p>
+</div>
+<!-- /wp:html -->',
+    ),
+
+    // 22b. Dedicated Video Watch Page 4: High-Rise Rope Access Commercial Bird Netting
+    'video-highrise-bird-net' => array(
+        'title' => 'วิดีโอทีมช่างโรยตัว SAFESIRI ติดตั้งตาข่ายกันนกอาคารสูงและอาคารพาณิชย์',
+        'seo'   => array(
+            'title' => 'วิดีโอทีมช่างโรยตัว SAFESIRI ติดตาข่ายกันนกอาคารสูง & สำนักงาน | Birds Go Away',
+            'desc'  => 'ชมหน้างานจริงทีมช่างโรยตัวใบรับรอง SAFESIRI และวิศวกร กว. ติดตั้งตาข่ายกันนก HDPE 2500D บนอาคารสูง โรงพยาบาล และอาคารพาณิชย์ ปลอดภัย 100% รับประกัน 3 ปี',
+            'focus' => 'โรยตัวติดตาข่ายกันนกอาคารสูง',
+        ),
+        'content' => '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">วิดีโอทีมช่างโรยตัว SAFESIRI — ติดตั้งตาข่ายกันนกอาคารสูงและอาคารพาณิชย์</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">ชมมาตรฐานการทำงานบนที่สูงของทีมช่างโรยตัว Birds Go Away ที่มีใบรับรอง SAFESIRI, เจ้าหน้าที่ จป. หัวหน้างาน และวิศวกรโยธา (ใบ กว.) คุมงานทุกไซต์ รองรับทั้งอาคารสูง คอนโด โรงพยาบาล มหาวิทยาลัย และโรงงานทั่วประเทศ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="max-width:820px;margin:1.5rem auto;">
+<div class="birdnet-watch-player">
+<video controls playsinline preload="metadata" poster="' . $assets_base . '/birdnet-15.webp" width="800" height="450" style="width:100%;max-height:520px;border-radius:14px;background:#0f172a;display:block;">
+<source src="' . $assets_base . '/reel-09.mp4" type="video/mp4">
+<track kind="captions" srclang="th" label="คำบรรยายภาษาไทย" src="/captions-th.vtt" default>
+</video>
+</div>
+<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem;margin-top:1.25rem;">
+<h2 style="color:#1B4D5C;font-size:1.15rem;margin:0 0 8px;">มาตรฐานความปลอดภัยงานโรยตัวอาคารสูง</h2>
+<ul style="color:#475569;line-height:1.8;margin:0;padding-left:1.25rem;">
+<li><strong>ทีมช่างใบรับรอง SAFESIRI:</strong> ใช้อุปกรณ์ Full Body Harness และระบบเชือกคู่มาตรฐานสากลทุกจุด</li>
+<li><strong>เอกสาร Work Permit &amp; JSA ครบชุด:</strong> เหมาะสำหรับอาคารสำนักงาน โรงพยาบาล โรงแรม มหาวิทยาลัย และโรงงาน</li>
+<li><strong>ดูรายละเอียดเพิ่มเติม:</strong> <a href="/factory-bird-net/">งานโรงงาน &amp; โกดัง</a> | <a href="/hospital-university-school-bird-control-guide/">งานโรงพยาบาล &amp; สถานศึกษา</a> | <a href="/bird-net-price/">คำนวณงบประมาณเบื้องต้น</a></li>
+</ul>
+</div>
+<p style="text-align:center;margin-top:1.25rem;">ดูวิดีโอผลงานอื่น: <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a> | <a href="/video-factory-bird-net/">วิดีโองานโรงงาน &amp; โกดัง</a> | <a href="/video-bird-spikes/">วิดีโอหนามกันนก SUS304</a></p>
 </div>
 <!-- /wp:html -->',
     ),
@@ -2335,6 +2373,38 @@ $seo_expansion_posts = array(
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>งบติดตั้งสำหรับบ้านเดี่ยว ทาวน์โฮม และโรงจอดรถทั่วไป (20–50 ตร.ม.) อยู่ที่ประมาณ <strong>8,500 – 22,000 บาท</strong> รวมวัสดุ ค่าแรง และรับประกัน 3 ปีเต็ม รับงานทุกขนาดในเขต <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> ส่วนโรงงานหรือโกดังเมทัลชีทขนาดใหญ่ทั่วประเทศรับงานโครงการ 100,000 บาทขึ้นไป ดูรายละเอียดที่ <a href="/pigeon-control-home/">ตาข่ายกันนกบ้านและโรงจอดรถ</a> หรือคำนวณราคาที่ <a href="/bird-net-price/">เครื่องคำนวณราคาฟรี</a> ครับ</p>
+<!-- /wp:paragraph -->',
+    ),
+
+    // Article 26: Solar Panel Pigeon Fire Risk & Non-Drilling Clip Guard Guide
+    'solar-panel-pigeon-fire-risk-guide' => array(
+        'title' => 'นกพิราบทำรังใต้แผงโซลาร์เซลล์ เสี่ยงไฟไหม้และอินเวอร์เตอร์พังจริงไหม? วิธีป้องกันแบบไม่เจาะแผง (ปี 2026)',
+        'seo'   => array(
+            'title' => 'นกพิราบทำรังใต้แผงโซลาร์เซลล์ เสี่ยงไฟไหม้จริงไหม? วิธีกันนกไม่เจาะแผง | Birds Go Away',
+            'desc'  => 'เตือนภัยนกพิราบทำรังใต้แผงโซลาร์เซลล์ เศษกิ่งไม้แห้งติดไฟง่าย มูลนกกัดสาย DC และลดกำลังผลิตไฟฟ้า แก้ถาวรด้วยตะแกรง/ตาข่ายกันนกแบบคลิปไม่เจาะแผง ไม่เสียประกัน ประกัน 3 ปี',
+            'focus' => 'นกพิราบทำรังใต้แผงโซลาร์เซลล์',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>บ้านพักอาศัยและโรงงานที่ติดตั้งโซลาร์รูฟท็อปใน<strong>ขอนแก่น เชียงใหม่ ชลบุรี ศรีราชา และระยอง</strong> มักพบว่าหลังจากติดแผงได้เพียง 3–6 เดือน จะมี<strong>นกพิราบมุดเข้าไปทำรังใต้แผงโซลาร์เซลล์</strong> เพราะเป็นพื้นที่ร่ม ลมโกรก และปลอดภัยจากสัตว์นักล่า ซึ่งไม่ได้สร้างแค่เสียงดังหรือกลิ่นเหม็น แต่แฝงความเสี่ยงด้านความปลอดภัยของระบบไฟฟ้าโดยตรง</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>3 อันตรายสำคัญเมื่อนกพิราบทำรังใต้แผงโซลาร์เซลล์</h2>
+<!-- /wp:heading -->
+<!-- wp:list {"ordered":true} -->
+<ol>
+<li><strong>เสี่ยงไฟลัดวงจรและไฟไหม้บนหลังคา:</strong> เศษกิ่งไม้แห้ง ขนนก และมูลนกที่สะสมอยู่ใต้แผงที่มีความร้อนสูง 60–75°C ร่วมกับการจิกกัดฉนวนสายไฟ DC หรือหัวต่อ MC4 อาจทำให้เกิดประกายไฟ (DC Arc Fault) ได้</li>
+<li><strong>ลดประสิทธิภาพการผลิตไฟและทำแผงเกิด Hot Spot:</strong> มูลนกพิราบที่มีฤทธิ์เป็นกรดบนหน้าแผงและใต้แผงที่ระบายความร้อนไม่ได้ ทำให้กำลังผลิตไฟตกและอายุอินเวอร์เตอร์สั้นลง</li>
+<li><strong>ระบายน้ำฝนไม่ออกและเกิดไรนกเข้าตัวบ้าน:</strong> รังนกอุดตันรางน้ำฝนบนหลังคา และพาหะไรนกพิราบสามารถเล็ดลอดเข้าสู่ฝ้าเพดานและห้องนอนได้</li>
+</ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>วิธีป้องกันนกใต้แผงโซลาร์เซลล์แบบไม่เจาะแผง (ไม่เสียประกัน)</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>ทีมช่าง Birds Go Away ใช้<strong>ระบบคลิปสแตนเลสยึดขอบเฟรมแผงโซลาร์โดยตรง ไม่เจาะแผงและไม่เจาะหลังคา</strong> พร้อมทำความสะอาดเก็บเศษรังนกออกก่อนปิดล้อมรอบด้าน ราคาเริ่มต้น 380 บาท/เมตรรอบแผง รับประกัน 3 ปี รับงานทุกขนาดในเขต <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> ส่วนโซลาร์รูฟท็อปโรงงาน/อาคารใหญ่ทั่วประเทศรับงานโครงการ 100,000 บาทขึ้นไป ดูรายละเอียดสเปคที่ <a href="/service-solar/">ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a> หรือคำนวณงบได้ที่ <a href="/bird-net-price/">เครื่องคำนวณราคา 2026</a> ครับ</p>
 <!-- /wp:paragraph -->',
     ),
 );
