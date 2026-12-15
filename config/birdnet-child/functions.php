@@ -125,6 +125,7 @@ function birdnet_get_lang_urls() {
         '/khon-kaen/'      => '/en/khon-kaen/',
         '/condo-bird-net/' => '/en/condo-bird-net/',
         '/factory-bird-net/' => '/en/factory-bird-net/',
+        '/rayong/'         => '/en/rayong/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -209,7 +210,7 @@ function birdnet_top_contact_bar() {
                     <a href="https://www.facebook.com/share/1ZAXHsxCft/?mibextid=wwXIfr" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook">📘</a>
                     <a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" title="LINE" aria-label="LINE">💬</a>
                 </div>
-                <a href="<?php echo $is_en ? '/en/contact' : '/contact'; ?>" class="top-bar-cta"><?php echo $is_en ? 'Free Consult!' : 'ปรึกษาฟรี!'; ?></a>
+                <a href="<?php echo $is_en ? '/en/contact/' : '/contact/'; ?>" class="top-bar-cta"><?php echo $is_en ? 'Free Consult!' : 'ปรึกษาฟรี!'; ?></a>
                 <?php birdnet_lang_switcher(); ?>
             </div>
         </div>
@@ -298,7 +299,7 @@ function birdnet_floating_buttons() {
     <div class="birdnet-sticky-mobile">
         <a href="tel:<?php echo esc_attr($phone); ?>" class="sticky-cta-call"><?php echo $is_en ? '📞 Call Now' : '📞 โทรเลย'; ?></a>
         <a href="https://line.me/ti/p/~<?php echo esc_attr($line_id); ?>" class="sticky-cta-line" target="_blank" rel="noopener" aria-label="LINE Chat">💬 Line</a>
-        <a href="<?php echo $is_en ? '/en/contact' : '/contact'; ?>" class="sticky-cta-quote"><?php echo $is_en ? '📋 Free Quote' : '📋 ประเมินฟรี'; ?></a>
+        <a href="<?php echo $is_en ? '/en/contact/' : '/contact/'; ?>" class="sticky-cta-quote"><?php echo $is_en ? '📋 Free Quote' : '📋 ประเมินฟรี'; ?></a>
     </div>
     <?php
 }
@@ -853,7 +854,7 @@ function birdnet_schema_jsonld() {
             '@type' => 'ImageGallery',
             'name' => $gallery_name,
             'description' => $gallery_desc,
-            'url' => $site_url . ($is_en ? '/en/portfolio' : '/portfolio/'),
+            'url' => $site_url . ($is_en ? '/en/portfolio/' : '/portfolio/'),
             'image' => $portfolio_images,
         ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         echo '<script type="application/ld+json">' . $portfolio_schema . '</script>' . "\n";
@@ -1004,20 +1005,22 @@ function birdnet_custom_footer() {
                 <h4><?php echo $is_en ? 'Menu' : 'เมนู'; ?></h4>
                 <ul>
                     <?php if ($is_en) : ?>
-                    <li><a href="/en/home">Home</a></li>
-                    <li><a href="/en/services">Services</a></li>
-                    <li><a href="/en/portfolio">Portfolio</a></li>
-                    <li><a href="/en/about">About</a></li>
-                    <li><a href="/en/contact">Contact</a></li>
-                    <li><a href="/en/faq">FAQ</a></li>
+                    <li><a href="/en/home/">Home</a></li>
+                    <li><a href="/en/services/">Services</a></li>
+                    <li><a href="/en/bird-net-price/">2026 Prices</a></li>
+                    <li><a href="/en/portfolio/">Portfolio</a></li>
+                    <li><a href="/en/about/">About</a></li>
+                    <li><a href="/en/contact/">Contact</a></li>
+                    <li><a href="/en/faq/">FAQ</a></li>
                     <?php else : ?>
                     <li><a href="/">หน้าแรก</a></li>
-                    <li><a href="/services">บริการของเรา</a></li>
-                    <li><a href="/portfolio">ผลงาน</a></li>
-                    <li><a href="/about">เกี่ยวกับเรา</a></li>
-                    <li><a href="/contact">ติดต่อเรา</a></li>
-                    <li><a href="/faq">FAQ</a></li>
-                    <li><a href="/blog">บทความ</a></li>
+                    <li><a href="/services/">บริการของเรา</a></li>
+                    <li><a href="/bird-net-price/">ตารางราคา 2026</a></li>
+                    <li><a href="/portfolio/">ผลงาน</a></li>
+                    <li><a href="/about/">เกี่ยวกับเรา</a></li>
+                    <li><a href="/contact/">ติดต่อเรา</a></li>
+                    <li><a href="/faq/">FAQ</a></li>
+                    <li><a href="/blog/">บทความ</a></li>
                     <?php endif; ?>
                 </ul>
             </div>
@@ -1589,6 +1592,7 @@ function birdnet_llms_txt() {
     echo "- [Chiang Mai & Lamphun Bird Netting (Full-Service)]({$site}/en/chiang-mai/)\n";
     echo "- [Sriracha, Bangsaen & Laem Chabang Bird Netting (Full-Service)]({$site}/en/sriracha/)\n";
     echo "- [Pattaya Seafront Condo Bird Netting (Full-Service)]({$site}/en/pattaya/)\n";
+    echo "- [Rayong & EEC Industrial Bird Netting (Full-Service)]({$site}/en/rayong/)\n";
     echo "- [Bangkok Commercial & Factory Bird Netting (100,000+ THB Projects)]({$site}/en/bangkok/)\n";
     echo "- [Phuket Resort & Commercial Bird Netting (100,000+ THB Projects)]({$site}/en/phuket/)\n\n";
     echo "## Knowledge Base & Guides\n";
@@ -1633,6 +1637,8 @@ function birdnet_get_topic_image($slug) {
         'hospital-university-school-bird-control-guide' => array($assets . '/birdnet-15.webp', 'ติดตั้งตาข่ายกันนกโรงพยาบาล มหาวิทยาลัย โรงเรียน และหน่วยงานราชการ'),
         'bird-net-under-roof-and-metal-sheet-guide'     => array($assets . '/birdnet-03.webp', 'ปิดช่องหลังคาและนกพิราบมุดใต้ฝ้า-เมทัลชีท บ้านเดี่ยวและโกดัง'),
         'solar-panel-pigeon-fire-risk-guide'            => array($assets . '/solar-netting-new.jpg', 'ป้องกันนกพิราบทำรังใต้แผงโซลาร์เซลล์ ลดเสี่ยงไฟไหม้และอินเวอร์เตอร์เสียหาย'),
+        'bird-net-hdpe-spec-and-strength-test-guide'    => array($assets . '/new-netting-corner.jpg', 'สเปคตาข่ายกันนก HDPE 2500D 18x18 มม. แรงดึงขาด 13 กก. เกรดส่งออก'),
+        'hotel-resort-cafe-invisible-bird-control-guide'=> array($assets . '/new-gel-pestman.jpg', 'วิธีไล่นกพิราบโรงแรม รีสอร์ท คาเฟ่ ด้วยเจลไล่นกใสและตาข่ายโปร่งแสง'),
     );
     return $map[$slug] ?? null;
 }
@@ -1722,6 +1728,7 @@ function birdnet_enhance_blog_and_posts($content) {
         $en_gallery_pages = array(
             'bangkok'          => 'Bangkok',
             'pattaya'          => 'Pattaya & Jomtien',
+            'rayong'           => 'Rayong & EEC Industrial Estates',
             'sriracha'         => 'Sriracha, Bangsaen & Laem Chabang',
             'chiang-mai'       => 'Chiang Mai & Lamphun',
             'khon-kaen'        => 'Khon Kaen & Maha Sarakham',
@@ -1928,7 +1935,8 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<a href="/en/khon-kaen/">📍 Khon Kaen &amp; Maha Sarakham</a>'
             . '<a href="/en/chiang-mai/">📍 Chiang Mai &amp; Lamphun</a>'
             . '<a href="/en/sriracha/">📍 Sriracha &amp; Bangsaen</a>'
-            . '<a href="/en/pattaya/">📍 Pattaya &amp; Rayong</a>'
+            . '<a href="/en/pattaya/">📍 Pattaya &amp; Jomtien</a>'
+            . '<a href="/en/rayong/">📍 Rayong &amp; EEC</a>'
             . '</div>'
             . '<p style="font-size:0.86rem;color:#475569;margin:0 0 0.65rem;"><strong>Commercial &amp; Factory Projects Nationwide (100,000+ THB) &amp; Services:</strong></p>'
             . '<div class="birdnet-hub-chips">'
@@ -2242,12 +2250,12 @@ function birdnet_nav_menu_en_rewrite($items, $args) {
     $is_en = birdnet_is_english();
     if ($is_en) {
         $url_map = array(
-            '/' => '/en/home',
-            '/services/' => '/en/services',
-            '/portfolio/' => '/en/portfolio',
-            '/about/' => '/en/about',
-            '/contact/' => '/en/contact',
-            '/faq/' => '/en/faq',
+            '/' => '/en/home/',
+            '/services/' => '/en/services/',
+            '/portfolio/' => '/en/portfolio/',
+            '/about/' => '/en/about/',
+            '/contact/' => '/en/contact/',
+            '/faq/' => '/en/faq/',
         );
         $label_map = array(
             'หน้าแรก' => 'Home',

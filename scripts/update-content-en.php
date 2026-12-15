@@ -1846,6 +1846,33 @@ $en_factory_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_rayong_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Rayong &amp; EEC — Factories, Warehouses, Houses &amp; Condos</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Full-service Eastern Seaboard bird control team serving <strong>ALL job sizes in Rayong</strong> — from Map Ta Phut, Amata City Rayong, Eastern Seaboard Industrial Estate, and WHA Pluak Daeng factories to residential homes, condos, and rooftop solar systems in Mueang Rayong and Ban Chang. Salt-air resistant HDPE 2500D &amp; SUS304 hardware backed by a 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Industrial EEC &amp; Residential Coverage Across Rayong</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>EEC Industrial Estates (GMP / HACCP Ready):</strong> Map Ta Phut, Eastern Seaboard Rayong, Amata City Rayong, WHA Pluak Daeng, Hemaraj, and RIL — complete with SAFESIRI rope-access certificates, JSA, licensed civil engineers (กว.), and VAT tax invoices.</li>
+<li><strong>All Residential Sizes Welcome (No Minimum):</strong> Single condo balconies, townhouses, carports, and clip-on rooftop solar bird guards in Mueang Rayong, Ban Chang, Pluak Daeng, Nikhom Phatthana, and Klaeng.</li>
+<li><strong>Marine-Grade SUS304 Protection:</strong> Rust-proof stainless steel cables, clamps, and 90-pin/m bird spikes engineered for coastal salt air and industrial heat.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Can your team install bird netting in Rayong factories during weekend shutdowns?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes. Our Chonburi–Rayong branch schedules factory and warehouse installations on weekends, public holidays, or planned line shutdowns with zero disruption to production.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Site Survey &amp; Quote — Rayong &amp; EEC</h3>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 095-629-2448</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/bird-net-price/" style="color:#fff;">🧮 Instant Price Calculator</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -1867,6 +1894,7 @@ $en_pages = array(
     'bird-net-price' => array('title' => 'Bird Net Installation Prices 2026', 'content' => $en_price_content),
     'condo-bird-net' => array('title' => 'Condo Balcony Pigeon Netting Thailand', 'content' => $en_condo_content),
     'factory-bird-net' => array('title' => 'Factory & Warehouse Bird Netting Thailand (GMP/HACCP)', 'content' => $en_factory_content),
+    'rayong'         => array('title' => 'Bird Net Installation Rayong & EEC', 'content' => $en_rayong_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -1987,6 +2015,11 @@ $en_seo = array(
         'title' => 'Factory & Warehouse Bird Netting Thailand — GMP / HACCP Compliant (100k+ THB B2B) | Birds Go Away',
         'desc'  => 'Industrial HDPE bird netting & loading dock bird proofing for factories and warehouses nationwide (100,000+ THB B2B & all sizes in EEC/Lamphun/Khon Kaen). SAFESIRI & licensed engineers.',
         'focus' => 'factory bird netting Thailand',
+    ),
+    'en/rayong' => array(
+        'title' => 'Bird Net Installation Rayong & EEC — Map Ta Phut, Amata, Ban Chang | Birds Go Away',
+        'desc'  => 'Full-service bird netting & SUS304 bird spikes in Rayong & EEC (all job sizes: factories, warehouses, houses, condos & solar roofs). GMP/HACCP compliant, 3-year warranty. Call 095-629-2448',
+        'focus' => 'bird net installation Rayong',
     ),
 );
 
