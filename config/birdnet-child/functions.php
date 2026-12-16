@@ -126,6 +126,8 @@ function birdnet_get_lang_urls() {
         '/condo-bird-net/' => '/en/condo-bird-net/',
         '/factory-bird-net/' => '/en/factory-bird-net/',
         '/rayong/'         => '/en/rayong/',
+        '/chonburi/'       => '/en/chonburi/',
+        '/lamphun/'        => '/en/lamphun/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -1110,11 +1112,22 @@ function birdnet_disable_emojis() {
 }
 add_action('init', 'birdnet_disable_emojis');
 
-// Remove unnecessary header items for performance
+// Remove unnecessary header items, HTTP Link bloat (shortlink/wp-json/oembed), and add Referrer-Policy
 remove_action('wp_head', 'wp_generator');
 remove_action('wp_head', 'wlwmanifest_link');
 remove_action('wp_head', 'rsd_link');
 remove_action('wp_head', 'wp_shortlink_wp_head');
+remove_action('template_redirect', 'wp_shortlink_header', 11);
+remove_action('template_redirect', 'rest_output_link_header', 11);
+remove_action('wp_head', 'rest_output_link_wp_head', 10);
+remove_action('wp_head', 'wp_oembed_add_discovery_links', 10);
+
+function birdnet_security_headers() {
+    if (!is_admin() && !headers_sent()) {
+        header('Referrer-Policy: strict-origin-when-cross-origin');
+    }
+}
+add_action('send_headers', 'birdnet_security_headers');
 
 // Optimize image loading: responsive 480w/960w srcset + fetchpriority="high" for hero LCP image, lazy + decoding="async" for others
 function birdnet_lazy_load_images($content) {
@@ -1590,6 +1603,8 @@ function birdnet_llms_txt() {
     echo "- [Factory & Warehouse GMP/HACCP Bird Netting Thailand (EN — Nationwide 100k+ THB)]({$site}/en/factory-bird-net/)\n";
     echo "- [Khon Kaen & Isan Bird Netting (Full-Service HQ)]({$site}/en/khon-kaen/)\n";
     echo "- [Chiang Mai & Lamphun Bird Netting (Full-Service)]({$site}/en/chiang-mai/)\n";
+    echo "- [Lamphun & Northern Region Industrial Estate Bird Netting (Full-Service)]({$site}/en/lamphun/)\n";
+    echo "- [Chonburi, Amata City & Bangsaen Bird Netting (Full-Service)]({$site}/en/chonburi/)\n";
     echo "- [Sriracha, Bangsaen & Laem Chabang Bird Netting (Full-Service)]({$site}/en/sriracha/)\n";
     echo "- [Pattaya Seafront Condo Bird Netting (Full-Service)]({$site}/en/pattaya/)\n";
     echo "- [Rayong & EEC Industrial Bird Netting (Full-Service)]({$site}/en/rayong/)\n";
@@ -1639,6 +1654,7 @@ function birdnet_get_topic_image($slug) {
         'solar-panel-pigeon-fire-risk-guide'            => array($assets . '/solar-netting-new.jpg', 'ป้องกันนกพิราบทำรังใต้แผงโซลาร์เซลล์ ลดเสี่ยงไฟไหม้และอินเวอร์เตอร์เสียหาย'),
         'bird-net-hdpe-spec-and-strength-test-guide'    => array($assets . '/new-netting-corner.jpg', 'สเปคตาข่ายกันนก HDPE 2500D 18x18 มม. แรงดึงขาด 13 กก. เกรดส่งออก'),
         'hotel-resort-cafe-invisible-bird-control-guide'=> array($assets . '/new-gel-pestman.jpg', 'วิธีไล่นกพิราบโรงแรม รีสอร์ท คาเฟ่ ด้วยเจลไล่นกใสและตาข่ายโปร่งแสง'),
+        'bird-control-gas-station-and-parking-lot-guide'=> array($assets . '/birdnet-12.webp', 'ติดตั้งหนามกันนกและตาข่ายกันนกปั๊มน้ำมัน คาร์แคร์ และอาคารจอดรถ Birds Go Away'),
     );
     return $map[$slug] ?? null;
 }
@@ -1729,8 +1745,10 @@ function birdnet_enhance_blog_and_posts($content) {
             'bangkok'          => 'Bangkok',
             'pattaya'          => 'Pattaya & Jomtien',
             'rayong'           => 'Rayong & EEC Industrial Estates',
+            'chonburi'         => 'Chonburi, Amata City & Bangsaen',
             'sriracha'         => 'Sriracha, Bangsaen & Laem Chabang',
             'chiang-mai'       => 'Chiang Mai & Lamphun',
+            'lamphun'          => 'Lamphun & Northern Region Industrial Estate',
             'khon-kaen'        => 'Khon Kaen & Maha Sarakham',
             'phuket'           => 'Phuket',
             'bird-net-price'   => 'Thailand (2026 Pricing)',
@@ -1933,7 +1951,9 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
             . '<a href="/en/bird-net-price/">🧮 2026 Price Table &amp; Calculator</a>'
             . '<a href="/en/khon-kaen/">📍 Khon Kaen &amp; Maha Sarakham</a>'
-            . '<a href="/en/chiang-mai/">📍 Chiang Mai &amp; Lamphun</a>'
+            . '<a href="/en/chiang-mai/">📍 Chiang Mai</a>'
+            . '<a href="/en/lamphun/">📍 Lamphun (NRIE)</a>'
+            . '<a href="/en/chonburi/">📍 Chonburi &amp; Amata</a>'
             . '<a href="/en/sriracha/">📍 Sriracha &amp; Bangsaen</a>'
             . '<a href="/en/pattaya/">📍 Pattaya &amp; Jomtien</a>'
             . '<a href="/en/rayong/">📍 Rayong &amp; EEC</a>'

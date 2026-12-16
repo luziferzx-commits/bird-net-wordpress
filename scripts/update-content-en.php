@@ -1873,6 +1873,60 @@ $en_rayong_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_chonburi_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Chonburi, Amata City &amp; Bangsaen — Full-Service Branch</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Local Chonburi branch serving <strong>ALL job sizes (no minimum)</strong> across Mueang Chonburi, Amata City Chonburi, Bangsaen, Ang Sila, Phan Thong, and Ban Bueng. Marine-grade SUS304 stainless steel hardware and UV-stabilized HDPE 2500D netting for factories, warehouses, condos, houses, and rooftop solar systems. 3-year warranty, starting from 350 THB/sq.m.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Complete Bird Proofing Across Chonburi &amp; Amata Industrial Estate</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Amata City Chonburi Factories &amp; Logistics (GMP/HACCP):</strong> Horizontal under-truss 18×18 mm HDPE netting, loading dock bird spikes, SAFESIRI certified rope-access crew, licensed civil engineers (กว.), JSA, and official VAT invoice.</li>
+<li><strong>Bangsaen Condos, Houses &amp; Rooftop Solar:</strong> Invisible Transparent Black balcony netting and clip-on solar guards installed cleanly in 2–4 hours with zero rust from coastal salt air.</li>
+<li><strong>Fast Local East Coast Coverage:</strong> Direct local branch serving <a href="/en/chonburi/">Chonburi</a>, <a href="/en/sriracha/">Sriracha</a>, <a href="/en/pattaya/">Pattaya</a>, and <a href="/en/rayong/">Rayong</a>.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Do you handle both small Bangsaen condos and large Amata City Chonburi factories?</summary>
+<p style="margin:8px 0 0;color:#555;">Yes! Chonburi is one of our 3 core full-service branches, so we accept every job size — from a single 10 sq.m. condo balcony to 10,000+ sq.m. Amata City industrial warehouses.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free On-Site Survey — Chonburi Branch</h3>
+<a href="tel:0956292448" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 095-629-2448</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/bird-net-price/" style="color:#fff;">🧮 Instant Price Calculator</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
+$en_lamphun_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Lamphun &amp; Northern Region Industrial Estate — Full-Service Team</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Our local Chiang Mai–Lamphun branch serves <strong>ALL job sizes in Lamphun</strong> — including electronics, food, and automotive plants in the <strong>Northern Region Industrial Estate (NRIE) &amp; Saha Group Industrial Park</strong> as well as residential homes, carports, and rooftop solar panels in Mueang Lamphun, Ban Klang, Ban Thi, and Pa Sang. 3-year warranty, starting from 350 THB/sq.m.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Trusted by NRIE Lamphun Factories &amp; Local Homeowners</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>NRIE &amp; Saha Group Industrial Standards:</strong> Dust-free GMP/HACCP compliant ceiling truss netting and loading dock bird spikes, complete with SAFESIRI rope-access certificates, Safety Officer (จป.), JSA, and VAT tax invoices.</li>
+<li><strong>Residential Homes &amp; Solar Roofs (No Minimum):</strong> Fast dispatch from neighboring <a href="/en/chiang-mai/">Chiang Mai</a> with free photo or on-site estimation.</li>
+<li><strong>6–7 Year UV-Stabilized HDPE 2500D:</strong> Engineered for Northern Thailand summer heat with SUS304 stainless cables and anchors.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Is there a minimum project budget for Lamphun?</summary>
+<p style="margin:8px 0 0;color:#555;">No minimum budget! Lamphun is directly covered as a full-service zone by our Chiang Mai branch for residential houses, solar roofs, and industrial factories alike.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Site Survey &amp; Quote — Chiang Mai &amp; Lamphun</h3>
+<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 093-641-5623</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/bird-net-price/" style="color:#fff;">🧮 Instant Price Calculator</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -1895,6 +1949,8 @@ $en_pages = array(
     'condo-bird-net' => array('title' => 'Condo Balcony Pigeon Netting Thailand', 'content' => $en_condo_content),
     'factory-bird-net' => array('title' => 'Factory & Warehouse Bird Netting Thailand (GMP/HACCP)', 'content' => $en_factory_content),
     'rayong'         => array('title' => 'Bird Net Installation Rayong & EEC', 'content' => $en_rayong_content),
+    'chonburi'       => array('title' => 'Bird Net Installation Chonburi & Amata City', 'content' => $en_chonburi_content),
+    'lamphun'        => array('title' => 'Bird Net Installation Lamphun & NRIE', 'content' => $en_lamphun_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -2020,6 +2076,16 @@ $en_seo = array(
         'title' => 'Bird Net Installation Rayong & EEC — Map Ta Phut, Amata, Ban Chang | Birds Go Away',
         'desc'  => 'Full-service bird netting & SUS304 bird spikes in Rayong & EEC (all job sizes: factories, warehouses, houses, condos & solar roofs). GMP/HACCP compliant, 3-year warranty. Call 095-629-2448',
         'focus' => 'bird net installation Rayong',
+    ),
+    'en/chonburi' => array(
+        'title' => 'Bird Net Installation Chonburi, Amata City & Bangsaen — From 350 THB | Birds Go Away',
+        'desc'  => 'Local Chonburi branch serving all job sizes across Mueang Chonburi, Amata City & Bangsaen. Rust-proof SUS304 spikes & HDPE 2500D netting for factories, condos & homes. Call 095-629-2448',
+        'focus' => 'bird net installation Chonburi',
+    ),
+    'en/lamphun' => array(
+        'title' => 'Bird Net Installation Lamphun & Northern Region Industrial Estate | Birds Go Away',
+        'desc'  => 'Full-service bird netting & GMP/HACCP bird control in Lamphun, NRIE & Saha Group Industrial Park (all job sizes: factories, homes & solar panels). 3-year warranty. Call 093-641-5623',
+        'focus' => 'bird net installation Lamphun',
     ),
 );
 
