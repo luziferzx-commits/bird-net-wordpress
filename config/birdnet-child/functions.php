@@ -128,6 +128,7 @@ function birdnet_get_lang_urls() {
         '/rayong/'         => '/en/rayong/',
         '/chonburi/'       => '/en/chonburi/',
         '/lamphun/'        => '/en/lamphun/',
+        '/service-areas/'  => '/en/service-areas/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -670,8 +671,8 @@ function birdnet_schema_jsonld() {
                 }
             }
         }
-        if (empty($dynamic_faqs) && is_page() && !$is_en && function_exists('birdnet_get_service_faqs')) {
-            $svc_faqs = birdnet_get_service_faqs($post_slug);
+        if (empty($dynamic_faqs) && is_page() && function_exists('birdnet_get_service_faqs')) {
+            $svc_faqs = birdnet_get_service_faqs($post_slug, $is_en);
             foreach ($svc_faqs as $fq) {
                 $dynamic_faqs[] = array(
                     '@type' => 'Question',
@@ -688,6 +689,29 @@ function birdnet_schema_jsonld() {
             ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
             echo '<script type="application/ld+json">' . $dyn_faq_schema . '</script>' . "\n";
         }
+    }
+
+    // AboutPage & ContactPage E-E-A-T entity schemas linked to #organization
+    if (is_page('about')) {
+        $about_schema = json_encode(array(
+            '@context' => 'https://schema.org',
+            '@type' => 'AboutPage',
+            'name' => $is_en ? 'About Birds Go Away — Recheck Building Co., Ltd.' : 'เกี่ยวกับ BIRDS GO AWAY — บริษัท รีเช็ค บิ้วดิ้ง จำกัด',
+            'url' => str_replace('http://', 'https://', get_permalink()),
+            'inLanguage' => $is_en ? 'en-US' : 'th-TH',
+            'mainEntity' => array('@id' => $site_url . '/#organization'),
+        ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        echo '<script type="application/ld+json">' . $about_schema . '</script>' . "\n";
+    } elseif (is_page('contact')) {
+        $contact_schema = json_encode(array(
+            '@context' => 'https://schema.org',
+            '@type' => 'ContactPage',
+            'name' => $is_en ? 'Contact Birds Go Away — Free Bird Netting Quote' : 'ติดต่อ BIRDS GO AWAY — ขอใบเสนอราคาตาข่ายกันนกฟรี',
+            'url' => str_replace('http://', 'https://', get_permalink()),
+            'inLanguage' => $is_en ? 'en-US' : 'th-TH',
+            'mainEntity' => array('@id' => $site_url . '/#organization'),
+        ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        echo '<script type="application/ld+json">' . $contact_schema . '</script>' . "\n";
     }
 
     // Dedicated VideoObject schema on each Video Watch Page (enables Google Video Indexing & Search Video Thumbnails!)
@@ -1598,6 +1622,7 @@ function birdnet_llms_txt() {
     echo "- [ภูเก็ต หาดใหญ่ ภาคใต้]({$site}/phuket/)\n\n";
     echo "## English Service Pages (Expats & International Clients)\n";
     echo "- [Bird Net Installation Thailand (EN Home)]({$site}/en/home/)\n";
+    echo "- [Service Areas & Scope Policy (EN)]({$site}/en/service-areas/)\n";
     echo "- [2026 Bird Netting Prices & Calculator (EN)]({$site}/en/bird-net-price/)\n";
     echo "- [Condo Balcony Pigeon Netting Thailand (EN)]({$site}/en/condo-bird-net/)\n";
     echo "- [Factory & Warehouse GMP/HACCP Bird Netting Thailand (EN — Nationwide 100k+ THB)]({$site}/en/factory-bird-net/)\n";
@@ -1655,6 +1680,7 @@ function birdnet_get_topic_image($slug) {
         'bird-net-hdpe-spec-and-strength-test-guide'    => array($assets . '/new-netting-corner.jpg', 'สเปคตาข่ายกันนก HDPE 2500D 18x18 มม. แรงดึงขาด 13 กก. เกรดส่งออก'),
         'hotel-resort-cafe-invisible-bird-control-guide'=> array($assets . '/new-gel-pestman.jpg', 'วิธีไล่นกพิราบโรงแรม รีสอร์ท คาเฟ่ ด้วยเจลไล่นกใสและตาข่ายโปร่งแสง'),
         'bird-control-gas-station-and-parking-lot-guide'=> array($assets . '/birdnet-12.webp', 'ติดตั้งหนามกันนกและตาข่ายกันนกปั๊มน้ำมัน คาร์แคร์ และอาคารจอดรถ Birds Go Away'),
+        'bird-control-for-school-dormitory-apartment-guide' => array($assets . '/new-netting-condo.jpg', 'ติดตาข่ายกันนกหอพัก อพาร์ตเมนต์ แมนชั่น ใกล้มหาวิทยาลัย รับประกัน 3 ปี'),
     );
     return $map[$slug] ?? null;
 }
@@ -1832,6 +1858,36 @@ function birdnet_enhance_blog_and_posts($content) {
         }
     }
 
+    // English Local & Commercial Cross-Link Mesh across all EN city & building pages
+    if (is_page() && birdnet_is_english()) {
+        $en_slug = get_post_field('post_name', get_the_ID());
+        $en_mesh = array(
+            'khon-kaen'        => array('/en/chiang-mai/' => 'Chiang Mai', '/en/chonburi/' => 'Chonburi & Amata', '/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya'),
+            'chiang-mai'       => array('/en/lamphun/' => 'Lamphun (NRIE)', '/en/khon-kaen/' => 'Khon Kaen HQ', '/en/chonburi/' => 'Chonburi', '/en/pattaya/' => 'Pattaya'),
+            'lamphun'          => array('/en/chiang-mai/' => 'Chiang Mai', '/en/chonburi/' => 'Chonburi & Amata', '/en/rayong/' => 'Rayong & EEC', '/en/factory-bird-net/' => 'Factory GMP Netting'),
+            'chonburi'         => array('/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya & Jomtien', '/en/rayong/' => 'Rayong & EEC', '/en/chiang-mai/' => 'Chiang Mai'),
+            'sriracha'         => array('/en/chonburi/' => 'Chonburi & Amata', '/en/pattaya/' => 'Pattaya & Jomtien', '/en/rayong/' => 'Rayong & EEC', '/en/condo-bird-net/' => 'Condo Balcony Nets'),
+            'pattaya'          => array('/en/sriracha/' => 'Sriracha & Bangsaen', '/en/chonburi/' => 'Chonburi', '/en/rayong/' => 'Rayong & EEC', '/en/condo-bird-net/' => 'Condo Balcony Nets'),
+            'rayong'           => array('/en/chonburi/' => 'Chonburi & Amata', '/en/sriracha/' => 'Sriracha & Laem Chabang', '/en/pattaya/' => 'Pattaya', '/en/factory-bird-net/' => 'Factory GMP Netting'),
+            'bangkok'          => array('/en/factory-bird-net/' => 'Factory GMP (100k+ THB)', '/en/chonburi/' => 'Chonburi & EEC', '/en/rayong/' => 'Rayong & EEC', '/en/service-areas/' => 'All Service Areas'),
+            'phuket'           => array('/en/factory-bird-net/' => 'Commercial Projects (100k+ THB)', '/en/pattaya/' => 'Pattaya Seafront', '/en/chiang-mai/' => 'Chiang Mai', '/en/service-areas/' => 'All Service Areas'),
+            'condo-bird-net'   => array('/en/chiang-mai/' => 'Chiang Mai', '/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya', '/en/khon-kaen/' => 'Khon Kaen'),
+            'factory-bird-net' => array('/en/chonburi/' => 'Chonburi & Amata', '/en/rayong/' => 'Rayong & EEC', '/en/lamphun/' => 'Lamphun (NRIE)', '/en/bangkok/' => 'Bangkok (100k+ THB)'),
+        );
+        if (isset($en_mesh[$en_slug])) {
+            $em_html = '<section class="birdnet-seo-hub" aria-label="Nearby Service Areas & Pricing">'
+                . '<h3>Explore Nearby Service Areas &amp; 2026 Pricing</h3>'
+                . '<div class="birdnet-hub-chips">';
+            foreach ($en_mesh[$en_slug] as $e_url => $e_label) {
+                $em_html .= '<a href="' . esc_url($e_url) . '">📍 ' . esc_html($e_label) . '</a>';
+            }
+            $em_html .= '<a href="/en/bird-net-price/">🧮 2026 Price Calculator</a>'
+                . '<a href="/en/service-areas/">🗺️ Full Service Scope</a>'
+                . '</div></section>';
+            $content .= $em_html;
+        }
+    }
+
     // On out-of-area province pages: prepend crystal-clear 100,000+ THB B2B qualification notice so small-job visitors don't waste phone calls
     if (birdnet_is_out_of_area_page()) {
         $is_en = birdnet_is_english();
@@ -1950,6 +2006,7 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<h3>Full-Service Zones (All Job Sizes — Condos, Homes, Factories)</h3>'
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
             . '<a href="/en/bird-net-price/">🧮 2026 Price Table &amp; Calculator</a>'
+            . '<a href="/en/service-areas/">🗺️ Service Areas &amp; Coverage</a>'
             . '<a href="/en/khon-kaen/">📍 Khon Kaen &amp; Maha Sarakham</a>'
             . '<a href="/en/chiang-mai/">📍 Chiang Mai</a>'
             . '<a href="/en/lamphun/">📍 Lamphun (NRIE)</a>'
@@ -2192,8 +2249,33 @@ function birdnet_auto_img_dimensions_and_lazy($content) {
 }
 add_filter('the_content', 'birdnet_auto_img_dimensions_and_lazy', 25);
 
-// High-CTR Service FAQs (visible <details> + automatic FAQPage JSON-LD) on the 4 core Thai service pages without altering DB content
-function birdnet_get_service_faqs($slug) {
+// High-CTR Service & Core City FAQs (visible <details> + automatic FAQPage JSON-LD) without altering DB content
+function birdnet_get_service_faqs($slug, $is_en = false) {
+    if ($is_en) {
+        $en_map = array(
+            'chiang-mai' => array(
+                array(
+                    'q' => 'How much does condo balcony bird netting cost in Chiang Mai?',
+                    'a' => 'Installation starts from 350 THB/sq.m. A typical 1-balcony condo in Nimman, Hang Dong, or Old City (8–12 sq.m.) costs 3,500–6,500 THB all-inclusive with Transparent Black HDPE 2500D netting, SUS304 stainless wire frame, and a 3-year warranty.',
+                ),
+                array(
+                    'q' => 'Is there any minimum job size in Chiang Mai and Lamphun?',
+                    'a' => 'No minimum job size! Our local Chiang Mai branch serves all residential condos, houses, resorts, solar roofs, and factories across Chiang Mai and neighboring Lamphun. Call 093-641-5623 or send photos on LINE (phanupong_oil) for a free estimate.',
+                ),
+            ),
+            'khon-kaen' => array(
+                array(
+                    'q' => 'How fast can your Khon Kaen HQ inspect and install bird netting?',
+                    'a' => 'Because our headquarters is in Mueang Khon Kaen, we offer free on-site assessment within 24 hours across Khon Kaen and Maha Sarakham, with standard balcony installations completed in 2–4 hours.',
+                ),
+                array(
+                    'q' => 'What warranty is included for Khon Kaen & Maha Sarakham installations?',
+                    'a' => 'Every installation includes a written 3-year warranty covering UV-stabilized HDPE 2500D netting, SUS304 stainless steel fittings, and workmanship. Call our HQ directly at 062-996-4994.',
+                ),
+            ),
+        );
+        return $en_map[$slug] ?? array();
+    }
     $map = array(
         'service-spikes' => array(
             array(
@@ -2244,23 +2326,26 @@ function birdnet_get_service_faqs($slug) {
 }
 
 function birdnet_append_service_faqs($content) {
-    if (is_admin() || !is_main_query() || !is_page() || birdnet_is_english()) {
+    if (is_admin() || !is_main_query() || !is_page()) {
         return $content;
     }
+    $is_en = birdnet_is_english();
     $slug = get_post_field('post_name', get_the_ID());
-    $faqs = birdnet_get_service_faqs($slug);
+    $faqs = birdnet_get_service_faqs($slug, $is_en);
     if (empty($faqs) || stripos($content, '<details') !== false) {
         return $content;
     }
-    $html = '<section class="birdnet-seo-hub" aria-label="คำถามที่พบบ่อย">'
-        . '<h3>คำถามที่พบบ่อย &amp; เงื่อนไขบริการ</h3>';
+    $html = '<section class="birdnet-seo-hub" aria-label="' . ($is_en ? 'Frequently Asked Questions' : 'คำถามที่พบบ่อย') . '">'
+        . '<h3>' . ($is_en ? 'Frequently Asked Questions' : 'คำถามที่พบบ่อย &amp; เงื่อนไขบริการ') . '</h3>';
     foreach ($faqs as $fq) {
         $html .= '<details style="margin-bottom:10px;background:#fff;padding:12px 16px;border:1px solid #e2e8f0;border-radius:8px;">'
             . '<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">' . esc_html($fq['q']) . '</summary>'
             . '<p style="margin:8px 0 0;color:#475569;line-height:1.7;">' . esc_html($fq['a']) . '</p>'
             . '</details>';
     }
-    $html .= '<p style="margin:12px 0 0;font-size:0.9rem;"><a href="/bird-net-price/" style="color:#c85a12;font-weight:700;">🧮 ทดลองคำนวณราคา &amp; เช็กพื้นที่ให้บริการฟรี →</a></p></section>';
+    $cta_href = $is_en ? '/en/bird-net-price/' : '/bird-net-price/';
+    $cta_label = $is_en ? '🧮 Calculate Instant 2026 Price & Check Coverage →' : '🧮 ทดลองคำนวณราคา &amp; เช็กพื้นที่ให้บริการฟรี →';
+    $html .= '<p style="margin:12px 0 0;font-size:0.9rem;"><a href="' . $cta_href . '" style="color:#c85a12;font-weight:700;">' . $cta_label . '</a></p></section>';
     return $content . $html;
 }
 add_filter('the_content', 'birdnet_append_service_faqs', 22);

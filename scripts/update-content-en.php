@@ -1927,6 +1927,65 @@ $en_lamphun_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_service_areas_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Service Areas Thailand — Coverage &amp; Branch Contacts</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">To guarantee fast installation and responsive 3-year warranty support, Birds Go Away operates a transparent 2-tier coverage policy across Thailand:</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:900px;margin:1.5rem auto;">
+<div style="background:#f0fdf4;border:2px solid #047857;border-radius:14px;padding:1.5rem;margin-bottom:1.75rem;">
+<h2 style="color:#065f46;margin:0 0 8px;font-size:1.25rem;">✅ Tier 1: Full-Service Zones — ALL Job Sizes (No Minimum)</h2>
+<p style="color:#334155;font-size:0.92rem;margin:0 0 1rem;">Single condo balconies, houses, townhomes, rooftop solar panels, offices, and industrial factories — starting from 350 THB/sq.m. with local technicians on standby:</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;">
+<div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 Khon Kaen HQ Zone</h3>
+<p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">Direct line: <a href="tel:0629964994"><strong>062-996-4994</strong></a></p>
+<ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
+<li><a href="/en/khon-kaen/">Khon Kaen &amp; Maha Sarakham</a></li>
+</ul>
+</div>
+<div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 Chiang Mai &amp; North Zone</h3>
+<p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">Direct line: <a href="tel:0936415623"><strong>093-641-5623</strong></a></p>
+<ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
+<li><a href="/en/chiang-mai/">Chiang Mai (Nimman, Hang Dong, Sansai)</a></li>
+<li><a href="/en/lamphun/">Lamphun &amp; NRIE Industrial Estate</a></li>
+</ul>
+</div>
+<div style="background:#fff;border:1px solid #bbf7d0;border-radius:10px;padding:1rem;">
+<h3 style="color:#1B4D5C;font-size:1rem;margin:0 0 6px;">📍 Chonburi &amp; EEC East Coast</h3>
+<p style="font-size:0.86rem;color:#475569;margin:0 0 8px;">Direct line: <a href="tel:0956292448"><strong>095-629-2448</strong></a></p>
+<ul style="margin:0;padding-left:1.1rem;line-height:1.8;font-size:0.88rem;">
+<li><a href="/en/chonburi/">Chonburi, Amata City &amp; Bangsaen</a></li>
+<li><a href="/en/sriracha/">Sriracha, Laem Chabang &amp; Pinthong</a></li>
+<li><a href="/en/pattaya/">Pattaya &amp; Jomtien</a></li>
+<li><a href="/en/rayong/">Rayong, Map Ta Phut &amp; Pluak Daeng</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+<div style="background:#fff7ed;border:2px solid #f97316;border-radius:14px;padding:1.5rem;margin-bottom:1.75rem;">
+<h2 style="color:#9a3412;margin:0 0 8px;font-size:1.25rem;">🏭 Tier 2: Other Provinces Nationwide — Commercial &amp; Factory Projects 100,000+ THB Only</h2>
+<p style="color:#475569;font-size:0.92rem;margin:0 0 1rem;">Outside our 3 full-service zones above, we do not take small single-unit residential jobs. We gladly execute <strong>factories, warehouses, distribution centers, hotels, hospitals, universities, and large commercial buildings starting from 100,000 THB+</strong> (GMP/HACCP &amp; SAFESIRI certified).</p>
+<div class="birdnet-hub-chips">
+<a href="/en/bangkok/">Bangkok &amp; Metro (100k+ THB)</a>
+<a href="/en/phuket/">Phuket &amp; South (100k+ THB)</a>
+<a href="/en/factory-bird-net/">Nationwide Factory GMP Proofing</a>
+<a href="/en/bird-net-price/">🧮 Check Eligibility &amp; Estimate Price</a>
+</div>
+</div>
+
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Can I check if my province and project size qualify before calling?</summary>
+<p style="margin:8px 0 0;color:#475569;">Yes! Use our interactive <a href="/en/bird-net-price/">2026 Bird Netting Price &amp; Coverage Calculator</a> to get an instant budget estimate and branch contact.</p>
+</details>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -1951,6 +2010,7 @@ $en_pages = array(
     'rayong'         => array('title' => 'Bird Net Installation Rayong & EEC', 'content' => $en_rayong_content),
     'chonburi'       => array('title' => 'Bird Net Installation Chonburi & Amata City', 'content' => $en_chonburi_content),
     'lamphun'        => array('title' => 'Bird Net Installation Lamphun & NRIE', 'content' => $en_lamphun_content),
+    'service-areas'  => array('title' => 'Bird Net Installation Service Areas Thailand', 'content' => $en_service_areas_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -2086,6 +2146,11 @@ $en_seo = array(
         'title' => 'Bird Net Installation Lamphun & Northern Region Industrial Estate | Birds Go Away',
         'desc'  => 'Full-service bird netting & GMP/HACCP bird control in Lamphun, NRIE & Saha Group Industrial Park (all job sizes: factories, homes & solar panels). 3-year warranty. Call 093-641-5623',
         'focus' => 'bird net installation Lamphun',
+    ),
+    'en/service-areas' => array(
+        'title' => 'Bird Net Installation Service Areas Thailand — Khon Kaen, Chiang Mai, Chonburi & B2B | Birds Go Away',
+        'desc'  => 'Check Birds Go Away Thailand coverage: Full service (all job sizes) in Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), Chonburi (+Sriracha, Pattaya, Rayong) & 100,000+ THB B2B nationwide.',
+        'focus' => 'bird net installation near me Thailand',
     ),
 );
 
