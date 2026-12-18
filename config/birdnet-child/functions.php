@@ -129,6 +129,7 @@ function birdnet_get_lang_urls() {
         '/chonburi/'       => '/en/chonburi/',
         '/lamphun/'        => '/en/lamphun/',
         '/service-areas/'  => '/en/service-areas/',
+        '/pigeon-control-home/' => '/en/pigeon-control-home/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -1431,7 +1432,16 @@ function birdnet_custom_sitemap() {
         'lamphun'             => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนก ลำพูน นิคมอุตสาหกรรมภาคเหนือ คอนโดและบ้าน'),
         'chonburi'            => array($assets . '/birdnet-08.webp', 'ติดตั้งตาข่ายกันนก ชลบุรี พัทยา ศรีราชา'),
         'sriracha'            => array($assets . '/new-netting-balcony.jpg', 'ติดตั้งตาข่ายกันนก ศรีราชา บางแสน แหลมฉบัง ชลบุรี'),
+        'pattaya'             => array($assets . '/birdnet-08.webp', 'ติดตั้งตาข่ายกันนก พัทยา จอมเทียน คอนโดริมทะเล'),
+        'rayong'              => array($assets . '/birdnet-20.webp', 'ติดตั้งตาข่ายกันนก ระยอง นิคมอุตสาหกรรม EEC'),
+        'maha-sarakham'       => array($assets . '/birdnet-07.webp', 'ติดตั้งตาข่ายกันนก มหาสารคาม และพื้นที่ใกล้เคียง'),
+        'service-areas'       => array($assets . '/fb-cover.webp', 'พื้นที่ให้บริการติดตั้งตาข่ายกันนก ขอนแก่น เชียงใหม่ ชลบุรี และงานโครงการทั่วประเทศ'),
         'portfolio'           => array($assets . '/birdnet-01.webp', 'ผลงานติดตั้งตาข่ายกันนก 32 โปรเจกต์ Birds Go Away'),
+        'home'                => array($assets . '/fb-cover.webp', 'Birds Go Away — Professional Bird Net Installation Thailand'),
+        'about'               => array($assets . '/birdnet-15.webp', 'เกี่ยวกับ Birds Go Away บริษัท รีเช็ค บิ้วดิ้ง จำกัด'),
+        'contact'             => array($assets . '/fb-cover.webp', 'ติดต่อขอใบเสนอราคา ตาข่ายกันนก Birds Go Away'),
+        'faq'                 => array($assets . '/new-netting-corner.jpg', 'คำถามที่พบบ่อย ตาข่ายกันนก หนามกันนก ราคาและรับประกัน 3 ปี'),
+        'blog'                => array($assets . '/new-netting-balcony.jpg', 'บทความความรู้วิธีไล่นกพิราบและเลือกตาข่ายกันนก Birds Go Away'),
     );
 
     // All published pages (skip front page duplicate and empty /en/ parent wrapper)
@@ -1445,6 +1455,11 @@ function birdnet_custom_sitemap() {
         echo '<url><loc>' . esc_url($url) . '</loc><lastmod>' . $mod . '</lastmod><changefreq>weekly</changefreq><priority>' . $priority . '</priority>';
         if (isset($page_images[$page->post_name])) {
             echo '<image:image><image:loc>' . esc_url($page_images[$page->post_name][0]) . '</image:loc><image:title>' . esc_html($page_images[$page->post_name][1]) . '</image:title></image:image>';
+        } elseif (isset($video_sitemap_map[$page->post_name])) {
+            echo '<image:image><image:loc>' . esc_url($video_sitemap_map[$page->post_name]['thumb']) . '</image:loc><image:title>' . esc_html($video_sitemap_map[$page->post_name]['title']) . '</image:title></image:image>';
+        } else {
+            $fallback_img = in_array($page->post_name, array('samut-prakan', 'ayutthaya-saraburi', 'bangkok'), true) ? $assets . '/birdnet-20.webp' : $assets . '/fb-cover.webp';
+            echo '<image:image><image:loc>' . esc_url($fallback_img) . '</image:loc><image:title>' . esc_html(get_the_title($page->ID)) . '</image:title></image:image>';
         }
         if (isset($video_sitemap_map[$page->post_name])) {
             $vm = $video_sitemap_map[$page->post_name];
@@ -1625,6 +1640,7 @@ function birdnet_llms_txt() {
     echo "- [Service Areas & Scope Policy (EN)]({$site}/en/service-areas/)\n";
     echo "- [2026 Bird Netting Prices & Calculator (EN)]({$site}/en/bird-net-price/)\n";
     echo "- [Condo Balcony Pigeon Netting Thailand (EN)]({$site}/en/condo-bird-net/)\n";
+    echo "- [House, Villa, Roof & Carport Bird Proofing Thailand (EN)]({$site}/en/pigeon-control-home/)\n";
     echo "- [Factory & Warehouse GMP/HACCP Bird Netting Thailand (EN — Nationwide 100k+ THB)]({$site}/en/factory-bird-net/)\n";
     echo "- [Khon Kaen & Isan Bird Netting (Full-Service HQ)]({$site}/en/khon-kaen/)\n";
     echo "- [Chiang Mai & Lamphun Bird Netting (Full-Service)]({$site}/en/chiang-mai/)\n";
@@ -1681,6 +1697,7 @@ function birdnet_get_topic_image($slug) {
         'hotel-resort-cafe-invisible-bird-control-guide'=> array($assets . '/new-gel-pestman.jpg', 'วิธีไล่นกพิราบโรงแรม รีสอร์ท คาเฟ่ ด้วยเจลไล่นกใสและตาข่ายโปร่งแสง'),
         'bird-control-gas-station-and-parking-lot-guide'=> array($assets . '/birdnet-12.webp', 'ติดตั้งหนามกันนกและตาข่ายกันนกปั๊มน้ำมัน คาร์แคร์ และอาคารจอดรถ Birds Go Away'),
         'bird-control-for-school-dormitory-apartment-guide' => array($assets . '/new-netting-condo.jpg', 'ติดตาข่ายกันนกหอพัก อพาร์ตเมนต์ แมนชั่น ใกล้มหาวิทยาลัย รับประกัน 3 ปี'),
+        'bird-net-for-balcony-laundry-and-kids-safety-guide'=> array($assets . '/new-netting-balcony.jpg', 'ติดตาข่ายกันนกระเบียงตากผ้า ปลอดภัยต่อเด็กและครอบครัว ไร้ฝุ่นมูลนก'),
     );
     return $map[$slug] ?? null;
 }
@@ -1778,8 +1795,9 @@ function birdnet_enhance_blog_and_posts($content) {
             'khon-kaen'        => 'Khon Kaen & Maha Sarakham',
             'phuket'           => 'Phuket',
             'bird-net-price'   => 'Thailand (2026 Pricing)',
-            'condo-bird-net'   => 'Thailand Condo Balconies',
-            'factory-bird-net' => 'Thailand Factories & Warehouses (GMP)',
+            'condo-bird-net'      => 'Thailand Condo Balconies',
+            'pigeon-control-home' => 'Thailand Houses, Villas & Carports',
+            'factory-bird-net'    => 'Thailand Factories & Warehouses (GMP)',
         );
         if (!$is_en && isset($gallery_pages[$slug])) {
             $loc = $gallery_pages[$slug];
@@ -1871,8 +1889,9 @@ function birdnet_enhance_blog_and_posts($content) {
             'rayong'           => array('/en/chonburi/' => 'Chonburi & Amata', '/en/sriracha/' => 'Sriracha & Laem Chabang', '/en/pattaya/' => 'Pattaya', '/en/factory-bird-net/' => 'Factory GMP Netting'),
             'bangkok'          => array('/en/factory-bird-net/' => 'Factory GMP (100k+ THB)', '/en/chonburi/' => 'Chonburi & EEC', '/en/rayong/' => 'Rayong & EEC', '/en/service-areas/' => 'All Service Areas'),
             'phuket'           => array('/en/factory-bird-net/' => 'Commercial Projects (100k+ THB)', '/en/pattaya/' => 'Pattaya Seafront', '/en/chiang-mai/' => 'Chiang Mai', '/en/service-areas/' => 'All Service Areas'),
-            'condo-bird-net'   => array('/en/chiang-mai/' => 'Chiang Mai', '/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya', '/en/khon-kaen/' => 'Khon Kaen'),
-            'factory-bird-net' => array('/en/chonburi/' => 'Chonburi & Amata', '/en/rayong/' => 'Rayong & EEC', '/en/lamphun/' => 'Lamphun (NRIE)', '/en/bangkok/' => 'Bangkok (100k+ THB)'),
+            'condo-bird-net'      => array('/en/chiang-mai/' => 'Chiang Mai', '/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya', '/en/khon-kaen/' => 'Khon Kaen'),
+            'pigeon-control-home' => array('/en/chiang-mai/' => 'Chiang Mai & Lamphun', '/en/khon-kaen/' => 'Khon Kaen HQ', '/en/chonburi/' => 'Chonburi & Bangsaen', '/en/rayong/' => 'Rayong'),
+            'factory-bird-net'    => array('/en/chonburi/' => 'Chonburi & Amata', '/en/rayong/' => 'Rayong & EEC', '/en/lamphun/' => 'Lamphun (NRIE)', '/en/bangkok/' => 'Bangkok (100k+ THB)'),
         );
         if (isset($en_mesh[$en_slug])) {
             $em_html = '<section class="birdnet-seo-hub" aria-label="Nearby Service Areas & Pricing">'
@@ -1907,33 +1926,61 @@ function birdnet_enhance_blog_and_posts($content) {
         $content = $notice . $content;
     }
 
-    // On /services/ (TH): append Interactive 30-Second Bird Control Solution Finder with Province Qualification Filter
-    if (is_page('services') && !birdnet_is_english()) {
-        $finder_html = '<section class="birdnet-calc-box" id="birdnet-solution-finder" style="max-width:860px;margin:2rem auto;">'
-            . '<h2 style="color:#1B4D5C;margin:0 0 0.5rem;font-size:1.3rem;">🎯 เลือกวิธีกันนกและเช็กพื้นที่ให้บริการใน 30 วินาที</h2>'
-            . '<p style="font-size:0.9rem;color:#475569;margin:0 0 1rem;">เลือกจังหวัด ประเภทอาคาร และจุดที่นกมารบกวน ระบบจะแนะนำวิธีที่เหมาะสมพร้อมช่องทางติดต่อตรงสาขาให้ทันที</p>'
-            . '<div class="birdnet-calc-grid">'
-            . '<div><label for="bn-finder-province">จังหวัดหน้างาน</label><select id="bn-finder-province">'
-            . '<option value="khonkaen">ขอนแก่น / มหาสารคาม (รับทุกขนาดงาน)</option>'
-            . '<option value="chiangmai">เชียงใหม่ / ลำพูน (รับทุกขนาดงาน)</option>'
-            . '<option value="chonburi">ชลบุรี / พัทยา / ศรีราชา / ระยอง (รับทุกขนาดงาน)</option>'
-            . '<option value="other">จังหวัดอื่นๆ (รับเฉพาะงานโครงการ/โรงงาน 100,000.-+)</option>'
-            . '</select></div>'
-            . '<div><label for="bn-bldg">ประเภทอาคาร</label><select id="bn-bldg">'
-            . '<option value="condo">คอนโดมิเนียม / หอพัก</option>'
-            . '<option value="home">บ้านเดี่ยว / ทาวน์โฮม / อาคารพาณิชย์</option>'
-            . '<option value="factory">โรงงาน / โกดัง / คลังสินค้า (GMP)</option>'
-            . '<option value="hotel">โรงแรม / รีสอร์ท / อาคารขนาดใหญ่</option>'
-            . '</select></div>'
-            . '<div><label for="bn-spot">จุดที่นกมารบกวน</label><select id="bn-spot">'
-            . '<option value="balcony">ระเบียง / ช่องเปิดกว้าง / โรงจอดรถ</option>'
-            . '<option value="ledge">ขอบหน้าต่าง / ราวกันตก / ป้าย / คอมแอร์</option>'
-            . '<option value="solar">ใต้แผงโซล่าร์เซลล์บนหลังคา</option>'
-            . '<option value="aesthetic">ขอบบัวหน้าอาคาร (เน้นความสวยงาม ห้ามเห็นอุปกรณ์)</option>'
-            . '</select></div>'
-            . '</div>'
-            . '<div class="birdnet-calc-result" id="bn-finder-result"></div>'
-            . '</section>';
+    // On /services/ (TH & EN): append Interactive 30-Second Bird Control Solution Finder with Province Qualification Filter
+    if (is_page('services')) {
+        if (birdnet_is_english()) {
+            $finder_html = '<section class="birdnet-calc-box" id="birdnet-solution-finder" style="max-width:860px;margin:2rem auto;">'
+                . '<h2 style="color:#1B4D5C;margin:0 0 0.5rem;font-size:1.3rem;">🎯 30-Second Bird Control Solution &amp; Coverage Finder</h2>'
+                . '<p style="font-size:0.9rem;color:#475569;margin:0 0 1rem;">Select your location, property type, and problem area to see our recommended system and direct branch contact.</p>'
+                . '<div class="birdnet-calc-grid">'
+                . '<div><label for="bn-finder-province">Project Location</label><select id="bn-finder-province">'
+                . '<option value="chiangmai">Chiang Mai / Lamphun (All Job Sizes)</option>'
+                . '<option value="chonburi">Chonburi / Sriracha / Pattaya / Rayong (All Job Sizes)</option>'
+                . '<option value="khonkaen">Khon Kaen / Maha Sarakham (All Job Sizes)</option>'
+                . '<option value="other">Other Provinces (Commercial Projects 100,000+ THB Only)</option>'
+                . '</select></div>'
+                . '<div><label for="bn-bldg">Property Type</label><select id="bn-bldg">'
+                . '<option value="condo">Condominium / Apartment</option>'
+                . '<option value="home">House / Villa / Townhome / Carport</option>'
+                . '<option value="factory">Factory / Warehouse / Logistics (GMP)</option>'
+                . '<option value="hotel">Hotel / Resort / Large Commercial Building</option>'
+                . '</select></div>'
+                . '<div><label for="bn-spot">Problem Area</label><select id="bn-spot">'
+                . '<option value="balcony">Balcony / Open Bay / Carport / Roof Gap</option>'
+                . '<option value="ledge">Window Ledge / Railing / Sign / AC Unit</option>'
+                . '<option value="solar">Under Rooftop Solar Panels</option>'
+                . '<option value="aesthetic">Luxury Facade (Must Be Invisible)</option>'
+                . '</select></div>'
+                . '</div>'
+                . '<div class="birdnet-calc-result" id="bn-finder-result"></div>'
+                . '</section>';
+        } else {
+            $finder_html = '<section class="birdnet-calc-box" id="birdnet-solution-finder" style="max-width:860px;margin:2rem auto;">'
+                . '<h2 style="color:#1B4D5C;margin:0 0 0.5rem;font-size:1.3rem;">🎯 เลือกวิธีกันนกและเช็กพื้นที่ให้บริการใน 30 วินาที</h2>'
+                . '<p style="font-size:0.9rem;color:#475569;margin:0 0 1rem;">เลือกจังหวัด ประเภทอาคาร และจุดที่นกมารบกวน ระบบจะแนะนำวิธีที่เหมาะสมพร้อมช่องทางติดต่อตรงสาขาให้ทันที</p>'
+                . '<div class="birdnet-calc-grid">'
+                . '<div><label for="bn-finder-province">จังหวัดหน้างาน</label><select id="bn-finder-province">'
+                . '<option value="khonkaen">ขอนแก่น / มหาสารคาม (รับทุกขนาดงาน)</option>'
+                . '<option value="chiangmai">เชียงใหม่ / ลำพูน (รับทุกขนาดงาน)</option>'
+                . '<option value="chonburi">ชลบุรี / พัทยา / ศรีราชา / ระยอง (รับทุกขนาดงาน)</option>'
+                . '<option value="other">จังหวัดอื่นๆ (รับเฉพาะงานโครงการ/โรงงาน 100,000.-+)</option>'
+                . '</select></div>'
+                . '<div><label for="bn-bldg">ประเภทอาคาร</label><select id="bn-bldg">'
+                . '<option value="condo">คอนโดมิเนียม / หอพัก</option>'
+                . '<option value="home">บ้านเดี่ยว / ทาวน์โฮม / อาคารพาณิชย์</option>'
+                . '<option value="factory">โรงงาน / โกดัง / คลังสินค้า (GMP)</option>'
+                . '<option value="hotel">โรงแรม / รีสอร์ท / อาคารขนาดใหญ่</option>'
+                . '</select></div>'
+                . '<div><label for="bn-spot">จุดที่นกมารบกวน</label><select id="bn-spot">'
+                . '<option value="balcony">ระเบียง / ช่องเปิดกว้าง / โรงจอดรถ</option>'
+                . '<option value="ledge">ขอบหน้าต่าง / ราวกันตก / ป้าย / คอมแอร์</option>'
+                . '<option value="solar">ใต้แผงโซล่าร์เซลล์บนหลังคา</option>'
+                . '<option value="aesthetic">ขอบบัวหน้าอาคาร (เน้นความสวยงาม ห้ามเห็นอุปกรณ์)</option>'
+                . '</select></div>'
+                . '</div>'
+                . '<div class="birdnet-calc-result" id="bn-finder-result"></div>'
+                . '</section>';
+        }
         $content .= $finder_html;
     }
 
@@ -2018,6 +2065,7 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<p style="font-size:0.86rem;color:#475569;margin:0 0 0.65rem;"><strong>Commercial &amp; Factory Projects Nationwide (100,000+ THB) &amp; Services:</strong></p>'
             . '<div class="birdnet-hub-chips">'
             . '<a href="/en/condo-bird-net/">🏢 Condo Balcony Netting</a>'
+            . '<a href="/en/pigeon-control-home/">🏠 House, Villa &amp; Carport</a>'
             . '<a href="/en/factory-bird-net/">🏭 Factory &amp; Warehouse GMP (100k+ THB)</a>'
             . '<a href="/en/bangkok/">Bangkok (100k+ THB Projects)</a>'
             . '<a href="/en/phuket/">Phuket (100k+ THB Projects)</a>'
@@ -2546,9 +2594,10 @@ function birdnet_cache_headers() {
 }
 add_action('send_headers', 'birdnet_cache_headers');
 
-// Interactive Solution Finder JS on /services/ (with Province Scope Qualification)
+// Interactive Solution Finder JS on /services/ and /en/services/ (with Province Scope Qualification)
 function birdnet_solution_finder_js() {
-    if (!is_page('services') || birdnet_is_english()) return;
+    if (!is_page('services')) return;
+    $is_en = birdnet_is_english();
     ?>
     <script>
     (function() {
@@ -2557,7 +2606,12 @@ function birdnet_solution_finder_js() {
         var spot = document.getElementById('bn-spot');
         var out = document.getElementById('bn-finder-result');
         if (!bldg || !spot || !out) return;
-        var branchPhones = {
+        var isEn = <?php echo $is_en ? 'true' : 'false'; ?>;
+        var branchPhones = isEn ? {
+            khonkaen: { label: 'Call Khon Kaen HQ 062-996-4994', tel: '0629964994' },
+            chiangmai: { label: 'Call Chiang Mai–Lamphun 093-641-5623', tel: '0936415623' },
+            chonburi: { label: 'Call Chonburi–Pattaya–Rayong 095-629-2448', tel: '0956292448' }
+        } : {
             khonkaen: { label: 'โทรทีมขอนแก่น-มหาสารคาม 062-996-4994', tel: '0629964994' },
             chiangmai: { label: 'โทรทีมเชียงใหม่-ลำพูน 093-641-5623', tel: '0936415623' },
             chonburi: { label: 'โทรทีมชลบุรี-พัทยา-ระยอง 095-629-2448', tel: '0956292448' }
@@ -2566,50 +2620,59 @@ function birdnet_solution_finder_js() {
             var p = prov ? prov.value : 'khonkaen';
             var b = bldg.value, s = spot.value;
             if (p === 'other' && (b === 'condo' || b === 'home')) {
-                out.innerHTML = '<strong style="color:#9a3412;font-size:1.02rem;">⚠️ ขออภัยครับ — พื้นที่นอกโซนบริการงานบ้าน/คอนโด</strong><br>'
-                    + '<span style="color:#475569;font-size:0.9rem;">งานบ้านและคอนโดทั่วไป บริษัทให้บริการเฉพาะ <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เท่านั้น<br>'
-                    + 'หากเป็นงานโครงการ/โรงงาน/อาคารขนาดใหญ่ มูลค่าตั้งแต่ <strong>100,000 บาทขึ้นไป</strong> สามารถส่งแบบทาง LINE หรือเลือกประเภทอาคารเป็น "โรงงาน/โครงการใหญ่" ได้ครับ</span>';
+                out.innerHTML = isEn
+                    ? '<strong style="color:#9a3412;font-size:1.02rem;">⚠️ Outside Residential Coverage Zone</strong><br>'
+                      + '<span style="color:#475569;font-size:0.9rem;">For residential homes &amp; single condo units, we currently serve <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong> only.<br>'
+                      + 'For commercial, factory, or building projects from <strong>100,000+ THB</strong> nationwide, select "Factory / Hotel" above or send details via LINE.</span>'
+                    : '<strong style="color:#9a3412;font-size:1.02rem;">⚠️ ขออภัยครับ — พื้นที่นอกโซนบริการงานบ้าน/คอนโด</strong><br>'
+                      + '<span style="color:#475569;font-size:0.9rem;">งานบ้านและคอนโดทั่วไป บริษัทให้บริการเฉพาะ <strong>ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+พัทยา–ระยอง)</strong> เท่านั้น<br>'
+                      + 'หากเป็นงานโครงการ/โรงงาน/อาคารขนาดใหญ่ มูลค่าตั้งแต่ <strong>100,000 บาทขึ้นไป</strong> สามารถส่งแบบทาง LINE หรือเลือกประเภทอาคารเป็น "โรงงาน/โครงการใหญ่" ได้ครับ</span>';
                 return;
             }
-            var title = '', desc = '', link = '/contact/', linkText = 'ดูรายละเอียด';
+            var title = '', desc = '', link = isEn ? '/en/contact/' : '/contact/', linkText = isEn ? 'View Details' : 'ดูรายละเอียด';
             if (s === 'solar') {
-                title = 'แนะนำ: ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ (ระบบคลิปไม่เจาะแผง)';
-                desc = 'ปิดรอบขอบแผงโดยไม่เจาะเฟรม ไม่เสียประกันแผง ป้องกันนกทำรังและกัดสายไฟ DC ราคาเริ่มต้น 380 บาท/เมตรรอบแผง';
-                link = '/service-solar/'; linkText = 'ดูสเปคกันนกโซลาร์เซลล์ →';
+                title = isEn ? 'Recommended: Clip-On Solar Panel Bird Proofing Mesh (Zero Drilling)' : 'แนะนำ: ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ (ระบบคลิปไม่เจาะแผง)';
+                desc = isEn ? 'Protects DC wires and stops nesting under solar panels without drilling or voiding panel warranty. From 380 THB/m perimeter.' : 'ปิดรอบขอบแผงโดยไม่เจาะเฟรม ไม่เสียประกันแผง ป้องกันนกทำรังและกัดสายไฟ DC ราคาเริ่มต้น 380 บาท/เมตรรอบแผง';
+                link = isEn ? '/en/service-solar/' : '/service-solar/'; linkText = isEn ? 'View Solar Mesh Specs →' : 'ดูสเปคกันนกโซลาร์เซลล์ →';
             } else if (s === 'aesthetic' || (b === 'hotel' && s === 'ledge')) {
-                title = 'แนะนำ: เจลไล่นกพิราบ Non-toxic (มองไม่เห็นจากภายนอก)';
-                desc = 'เจลใสไร้สารพิษ UV-Resistant รักษาภาพลักษณ์โรงแรมและอาคารหรู ไม่ทิ้งคราบ ปลอดภัยต่อแขกและนก 100%';
-                link = '/service-gel/'; linkText = 'ดูสเปคเจลไล่นก →';
+                title = isEn ? 'Recommended: Invisible Non-Toxic Bird Repellent Gel' : 'แนะนำ: เจลไล่นกพิราบ Non-toxic (มองไม่เห็นจากภายนอก)';
+                desc = isEn ? 'Clear, odorless, UV-resistant gel that keeps luxury hotels, resorts, and storefronts spotless with zero visual impact.' : 'เจลใสไร้สารพิษ UV-Resistant รักษาภาพลักษณ์โรงแรมและอาคารหรู ไม่ทิ้งคราบ ปลอดภัยต่อแขกและนก 100%';
+                link = isEn ? '/en/service-gel/' : '/service-gel/'; linkText = isEn ? 'View Bird Gel Specs →' : 'ดูสเปคเจลไล่นก →';
             } else if (s === 'ledge') {
-                title = 'แนะนำ: หนามกันนกสแตนเลส SUS304 (90 ขา/เมตร)';
-                desc = 'ทนแดด-ฝน-ไอทะเล ไม่เป็นสนิม อายุ 10+ ปี ดัดปรับองศาได้ ปลายมนไม่ทำร้ายนก เริ่มต้น 350 บาท/เมตร';
-                link = '/service-spikes/'; linkText = 'ดูสเปคหนามกันนก SUS304 →';
+                title = isEn ? 'Recommended: SUS304 Stainless Steel Bird Spikes (90 Pins/m)' : 'แนะนำ: หนามกันนกสแตนเลส SUS304 (90 ขา/เมตร)';
+                desc = isEn ? 'Rust-proof marine-grade SUS304 spikes with blunt humane tips lasting 10+ years on ledges, railings, signs & AC units. From 350 THB/m.' : 'ทนแดด-ฝน-ไอทะเล ไม่เป็นสนิม อายุ 10+ ปี ดัดปรับองศาได้ ปลายมนไม่ทำร้ายนก เริ่มต้น 350 บาท/เมตร';
+                link = isEn ? '/en/service-spikes/' : '/service-spikes/'; linkText = isEn ? 'View SUS304 Spikes →' : 'ดูสเปคหนามกันนก SUS304 →';
             } else if (b === 'factory') {
-                title = 'แนะนำ: ตาข่ายกันนก HDPE 2500D เกรดโรงงาน (ผ่าน GMP/HACCP)';
-                desc = 'ขนาดตา 18×18 มม. กันได้ทั้งนกพิราบและนกกระจอก ทีมช่างใบรับรอง SAFESIRI + จป.หัวหน้างาน + วิศวกร กว. คุมงาน รับประกัน 3 ปี';
-                link = '/factory-bird-net/'; linkText = 'ดูบริการงานโรงงาน-โกดัง →';
+                title = isEn ? 'Recommended: Industrial HDPE 2500D Factory Netting (GMP/HACCP)' : 'แนะนำ: ตาข่ายกันนก HDPE 2500D เกรดโรงงาน (ผ่าน GMP/HACCP)';
+                desc = isEn ? '18×18 mm mesh blocks pigeons & sparrows. SAFESIRI rope-access crew, licensed civil engineers (กว.), JSA & 3-year warranty.' : 'ขนาดตา 18×18 มม. กันได้ทั้งนกพิราบและนกกระจอก ทีมช่างใบรับรอง SAFESIRI + จป.หัวหน้างาน + วิศวกร กว. คุมงาน รับประกัน 3 ปี';
+                link = isEn ? '/en/factory-bird-net/' : '/factory-bird-net/'; linkText = isEn ? 'View Factory GMP Service →' : 'ดูบริการงานโรงงาน-โกดัง →';
             } else if (b === 'condo') {
-                title = 'แนะนำ: ตาข่ายกันนก HDPE 2500D สีโปร่งแสง (Transparent Black)';
-                desc = 'แทบมองไม่เห็น ไม่บังวิว ผ่านระเบียบนิติบุคคลคอนโด ติดตั้งเสร็จใน 2–4 ชม. ราคาเริ่มต้น 350 บาท/ตร.ม. รับประกัน 3 ปี';
-                link = '/condo-bird-net/'; linkText = 'ดูบริการงานคอนโด →';
+                title = isEn ? 'Recommended: Invisible Transparent Black HDPE 2500D Balcony Net' : 'แนะนำ: ตาข่ายกันนก HDPE 2500D สีโปร่งแสง (Transparent Black)';
+                desc = isEn ? 'Nearly invisible from outside, juristic-office friendly, installed in 2–4 hours from 350 THB/sq.m. with a 3-year warranty.' : 'แทบมองไม่เห็น ไม่บังวิว ผ่านระเบียบนิติบุคคลคอนโด ติดตั้งเสร็จใน 2–4 ชม. ราคาเริ่มต้น 350 บาท/ตร.ม. รับประกัน 3 ปี';
+                link = isEn ? '/en/condo-bird-net/' : '/condo-bird-net/'; linkText = isEn ? 'View Condo Netting →' : 'ดูบริการงานคอนโด →';
             } else {
-                title = 'แนะนำ: ตาข่ายกันนก HDPE 2500D สำหรับบ้านเดี่ยว-โรงจอดรถ';
-                desc = 'กันนกมุดใต้หลังคาและขี้ใส่รถ 100% ทนแดด 6–7 ปี ลมยังถ่ายเทสบาย รับประกันงานติดตั้ง 3 ปี เริ่มต้น 350 บาท/ตร.ม.';
-                link = '/pigeon-control-home/'; linkText = 'ดูบริการงานบ้านและโรงจอดรถ →';
+                title = isEn ? 'Recommended: HDPE 2500D Bird Netting for Houses, Villas & Carports' : 'แนะนำ: ตาข่ายกันนก HDPE 2500D สำหรับบ้านเดี่ยว-โรงจอดรถ';
+                desc = isEn ? '100% stops pigeons nesting under roof eaves and dropping on cars. UV-stabilized for 6–7 years with a 3-year warranty from 350 THB/sq.m.' : 'กันนกมุดใต้หลังคาและขี้ใส่รถ 100% ทนแดด 6–7 ปี ลมยังถ่ายเทสบาย รับประกันงานติดตั้ง 3 ปี เริ่มต้น 350 บาท/ตร.ม.';
+                link = isEn ? '/en/pigeon-control-home/' : '/pigeon-control-home/'; linkText = isEn ? 'View Home & Carport Netting →' : 'ดูบริการงานบ้านและโรงจอดรถ →';
             }
             var contactHtml = '';
             if (p === 'other') {
-                contactHtml = '<span style="display:block;margin-top:6px;color:#9a3412;font-size:0.85rem;font-weight:600;">*พื้นที่ต่างจังหวัด รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป กรุณาส่งแบบ/รายละเอียดทาง LINE ก่อน</span>'
-                    + '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="color:#047857;font-weight:700;text-decoration:underline;">💬 ส่งแบบโครงการทาง LINE</a>';
+                contactHtml = isEn
+                    ? '<span style="display:block;margin-top:6px;color:#9a3412;font-size:0.85rem;font-weight:600;">*Other provinces: commercial &amp; factory projects from 100,000+ THB only — please send site specs via LINE first.</span>'
+                      + '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="color:#047857;font-weight:700;text-decoration:underline;">💬 Send Project Details via LINE</a>'
+                    : '<span style="display:block;margin-top:6px;color:#9a3412;font-size:0.85rem;font-weight:600;">*พื้นที่ต่างจังหวัด รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป กรุณาส่งแบบ/รายละเอียดทาง LINE ก่อน</span>'
+                      + '<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="color:#047857;font-weight:700;text-decoration:underline;">💬 ส่งแบบโครงการทาง LINE</a>';
             } else if (branchPhones[p]) {
                 contactHtml = '<a href="tel:' + branchPhones[p].tel + '" style="color:#b84e0a;font-weight:700;text-decoration:underline;">📞 ' + branchPhones[p].label + '</a>';
             }
+            var calcHref = isEn ? '/en/bird-net-price/' : '/bird-net-price/';
+            var calcText = isEn ? '🧮 Estimate Price Online' : '🧮 คำนวณงบประมาณเบื้องต้น';
             out.innerHTML = '<strong style="color:#1B4D5C;font-size:1.05rem;">' + title + '</strong><br>'
                 + '<span style="color:#475569;font-size:0.9rem;">' + desc + '</span><br>'
                 + '<div style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;">'
                 + contactHtml
                 + '<a href="' + link + '" style="color:#1B4D5C;font-weight:600;text-decoration:underline;">' + linkText + '</a>'
-                + '<a href="/bird-net-price/" style="color:#1B4D5C;font-weight:600;text-decoration:underline;">🧮 คำนวณงบประมาณเบื้องต้น</a>'
+                + '<a href="' + calcHref + '" style="color:#1B4D5C;font-weight:600;text-decoration:underline;">' + calcText + '</a>'
                 + '</div>';
         }
         if (prov) prov.addEventListener('change', recommend);

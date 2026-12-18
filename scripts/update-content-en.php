@@ -1986,6 +1986,34 @@ $en_service_areas_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_home_control_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">House, Villa, Roof &amp; Carport Bird Proofing Thailand — 3-Year Warranty</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Stop pigeons from nesting under roof eaves, dropping on cars in your carport, or roosting behind AC compressors permanently. Humane, UV-stabilized HDPE 2500D netting and SUS304 stainless steel bird spikes available for ALL residential sizes in <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong> — starting from 350 THB/sq.m.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Complete Residential Bird Proofing Solutions</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Carport &amp; Metal-Sheet Roof Truss Netting:</strong> Horizontal HDPE 2500D mesh keeps pigeons out of steel rafters so bird droppings never damage car paint again.</li>
+<li><strong>Roof Eaves, Soffits &amp; Attic Gaps:</strong> Safely remove old nests and seal entry points to eliminate morning cooing, odors, and bird mites.</li>
+<li><strong>Rooftop Solar Panel Clip-On Guard:</strong> Zero-drilling stainless clips keep pigeons from nesting and chewing DC cables under solar arrays without voiding panel warranties.</li>
+<li><strong>Safe for Kids &amp; Pets:</strong> 100% chemical-free physical barrier lasting 6–7 years outdoors.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">How much does bird netting for a house carport or roof eaves cost?</summary>
+<p style="margin:8px 0 0;color:#555;">Typical residential house/carport projects (20–50 sq.m.) range from 8,500 to 22,000 THB all-inclusive with HDPE 2500D netting, SUS304 hardware, labor, and a 3-year warranty. Check your exact dimensions on our <a href="/en/bird-net-price/">2026 Price Calculator</a>.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Home &amp; Villa Assessment in Our 3 Core Zones</h3>
+<p style="color:#e2e8f0;margin:0 0 14px;font-size:0.9rem;">Khon Kaen: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | Chiang Mai–Lamphun: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | Chonburi–Pattaya–Rayong: <a href="tel:0956292448" style="color:#fde68a;font-weight:600;">095-629-2448</a></p>
+<a href="https://line.me/ti/p/~phanupong_oil" target="_blank" rel="noopener" style="display:inline-block;background:#047857;color:white;padding:13px 26px;border-radius:8px;text-decoration:none;font-weight:600;">💬 Send Site Photos on LINE</a>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -2011,6 +2039,7 @@ $en_pages = array(
     'chonburi'       => array('title' => 'Bird Net Installation Chonburi & Amata City', 'content' => $en_chonburi_content),
     'lamphun'        => array('title' => 'Bird Net Installation Lamphun & NRIE', 'content' => $en_lamphun_content),
     'service-areas'  => array('title' => 'Bird Net Installation Service Areas Thailand', 'content' => $en_service_areas_content),
+    'pigeon-control-home' => array('title' => 'House, Villa & Carport Bird Proofing Thailand', 'content' => $en_home_control_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -2151,6 +2180,11 @@ $en_seo = array(
         'title' => 'Bird Net Installation Service Areas Thailand — Khon Kaen, Chiang Mai, Chonburi & B2B | Birds Go Away',
         'desc'  => 'Check Birds Go Away Thailand coverage: Full service (all job sizes) in Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), Chonburi (+Sriracha, Pattaya, Rayong) & 100,000+ THB B2B nationwide.',
         'focus' => 'bird net installation near me Thailand',
+    ),
+    'en/pigeon-control-home' => array(
+        'title' => 'House, Villa & Carport Pigeon Netting Thailand — From 350 THB/m² | Birds Go Away',
+        'desc'  => 'Humane HDPE 2500D bird netting & SUS304 spikes for houses, villas, roof eaves, carports & solar roofs in Khon Kaen, Chiang Mai, Lamphun, Chonburi, Sriracha, Pattaya & Rayong. 3-year warranty.',
+        'focus' => 'house roof pigeon netting Thailand',
     ),
 );
 
