@@ -1311,10 +1311,45 @@ function birdnet_og_meta_tags() {
     $site_url = rtrim(str_replace('http://', 'https://', get_site_url()), '/');
     $page_url = is_front_page() ? $site_url . '/' : str_replace('http://', 'https://', get_permalink());
     $site_name = 'Birds Go Away — ' . ($is_en ? 'Professional Bird Net Installation' : 'ตาข่ายกันนก');
-    $og_image = $site_url . '/wp-content/uploads/birdnet-assets/fb-cover.webp';
-    if (is_single() && has_post_thumbnail()) {
-        $thumb = get_the_post_thumbnail_url(get_the_ID(), 'large');
-        if ($thumb) $og_image = str_replace('http://', 'https://', $thumb);
+    $assets = $site_url . '/wp-content/uploads/birdnet-assets';
+    $og_image = $assets . '/fb-cover.webp';
+    if (is_single()) {
+        if (has_post_thumbnail()) {
+            $thumb = get_the_post_thumbnail_url(get_the_ID(), 'large');
+            if ($thumb) $og_image = str_replace('http://', 'https://', $thumb);
+        } elseif (function_exists('birdnet_get_topic_image')) {
+            $topic_img = birdnet_get_topic_image(get_post_field('post_name', get_the_ID()));
+            if ($topic_img) $og_image = $topic_img[0];
+        }
+    } elseif (is_page()) {
+        $og_slug = get_post_field('post_name', get_the_ID());
+        $og_page_map = array(
+            'service-hdpe'            => $assets . '/new-netting-corner.jpg',
+            'service-spikes'          => $assets . '/new-spikes-closeup.jpg',
+            'service-gel'             => $assets . '/new-gel-pestman.jpg',
+            'service-solar'           => $assets . '/solar-netting-new.jpg',
+            'condo-bird-net'          => $assets . '/new-netting-balcony.jpg',
+            'factory-bird-net'        => $assets . '/birdnet-20.webp',
+            'pigeon-control-home'     => $assets . '/birdnet-03.webp',
+            'bird-net-price'          => $assets . '/birdnet-07.webp',
+            'khon-kaen'               => $assets . '/birdnet-07.webp',
+            'maha-sarakham'           => $assets . '/birdnet-07.webp',
+            'chiang-mai'              => $assets . '/birdnet-05.webp',
+            'lamphun'                 => $assets . '/birdnet-20.webp',
+            'chonburi'                => $assets . '/birdnet-08.webp',
+            'sriracha'                => $assets . '/new-netting-balcony.jpg',
+            'pattaya'                 => $assets . '/birdnet-08.webp',
+            'rayong'                  => $assets . '/birdnet-20.webp',
+            'portfolio'               => $assets . '/birdnet-01.webp',
+            'about'                   => $assets . '/birdnet-15.webp',
+            'video-condo-bird-net'    => $assets . '/new-netting-balcony.jpg',
+            'video-factory-bird-net'  => $assets . '/birdnet-20.webp',
+            'video-bird-spikes'       => $assets . '/new-spikes-closeup.jpg',
+            'video-highrise-bird-net' => $assets . '/birdnet-15.webp',
+        );
+        if (isset($og_page_map[$og_slug])) {
+            $og_image = $og_page_map[$og_slug];
+        }
     }
     $locale = $is_en ? 'en_US' : 'th_TH';
     $og_type = is_single() ? 'article' : 'website';
@@ -1571,9 +1606,9 @@ add_action('template_redirect', 'birdnet_seo_redirects_and_410', 0);
 // Disable redundant WP core /wp-sitemap.xml so Googlebot focuses 100% on our Image+Video /sitemap.xml
 add_filter('wp_sitemaps_enabled', '__return_false');
 
-// SEO: Prevent indexing of thin WordPress archives (category/uncategorized, tag, author, date, search)
+// SEO: Prevent indexing of thin WordPress archives & 404 pages (category, tag, author, date, search, 404)
 function birdnet_noindex_thin_archives() {
-    if (is_category() || is_tag() || is_author() || is_date() || is_search()) {
+    if (is_category() || is_tag() || is_author() || is_date() || is_search() || is_404()) {
         echo '<meta name="robots" content="noindex, follow">' . "\n";
     }
 }
@@ -1698,6 +1733,7 @@ function birdnet_get_topic_image($slug) {
         'bird-control-gas-station-and-parking-lot-guide'=> array($assets . '/birdnet-12.webp', 'ติดตั้งหนามกันนกและตาข่ายกันนกปั๊มน้ำมัน คาร์แคร์ และอาคารจอดรถ Birds Go Away'),
         'bird-control-for-school-dormitory-apartment-guide' => array($assets . '/new-netting-condo.jpg', 'ติดตาข่ายกันนกหอพัก อพาร์ตเมนต์ แมนชั่น ใกล้มหาวิทยาลัย รับประกัน 3 ปี'),
         'bird-net-for-balcony-laundry-and-kids-safety-guide'=> array($assets . '/new-netting-balcony.jpg', 'ติดตาข่ายกันนกระเบียงตากผ้า ปลอดภัยต่อเด็กและครอบครัว ไร้ฝุ่นมูลนก'),
+        'sparrow-myna-bird-net-mesh-size-guide'             => array($assets . '/new-netting-corner.jpg', 'เลือกขนาดตาข่ายกันนก 18 มม. vs 25 มม. ป้องกันนกกระจอก นกเอี้ยง และนกพิราบ'),
     );
     return $map[$slug] ?? null;
 }
@@ -2319,6 +2355,46 @@ function birdnet_get_service_faqs($slug, $is_en = false) {
                 array(
                     'q' => 'What warranty is included for Khon Kaen & Maha Sarakham installations?',
                     'a' => 'Every installation includes a written 3-year warranty covering UV-stabilized HDPE 2500D netting, SUS304 stainless steel fittings, and workmanship. Call our HQ directly at 062-996-4994.',
+                ),
+            ),
+            'service-hdpe' => array(
+                array(
+                    'q' => 'Why choose HDPE 2500D netting instead of cheap nylon bird nets?',
+                    'a' => 'UV-stabilized HDPE 2500D (13 kg knot breaking strength) resists tropical Thai sun and coastal humidity for 6–7 years without turning brittle, whereas nylon nets often snap within 1–2 years.',
+                ),
+                array(
+                    'q' => 'How much does HDPE bird netting cost and where do you install?',
+                    'a' => 'Installation starts from 350 THB/sq.m. with a 3-year warranty. Full service for all job sizes in Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya, Rayong); commercial/factory projects from 100,000+ THB nationwide.',
+                ),
+            ),
+            'service-spikes' => array(
+                array(
+                    'q' => 'Will SUS304 stainless steel bird spikes rust near the beach in Pattaya or Sriracha?',
+                    'a' => 'No. Our 90-pin/m bird spikes use genuine marine-grade SUS304 stainless steel on a UV-resistant polycarbonate base, lasting 10+ years even in coastal salt air without rusting.',
+                ),
+                array(
+                    'q' => 'Do stainless bird spikes hurt pigeons?',
+                    'a' => 'No — all spike tips are blunt and 100% humane. They simply remove landing space on ledges, railings, signs, and AC units so birds move elsewhere safely.',
+                ),
+            ),
+            'service-solar' => array(
+                array(
+                    'q' => 'Does solar panel bird proofing void my panel warranty?',
+                    'a' => 'Never. We use non-drilling stainless steel clips that clamp onto the outer panel frame without piercing the panels or roof sheet, preserving 100% of your solar warranty.',
+                ),
+                array(
+                    'q' => 'How is solar panel bird mesh priced?',
+                    'a' => 'Pricing starts from 380 THB per perimeter meter (including nest removal prior to sealing and a 3-year warranty) for all job sizes in our 3 core zones, and 100,000+ THB commercial solar roofs nationwide.',
+                ),
+            ),
+            'service-gel' => array(
+                array(
+                    'q' => 'Is transparent bird repellent gel safe for hotel guests, kids, and pets?',
+                    'a' => 'Yes. Our non-toxic, odorless, UV-resistant gel is 100% humane and completely invisible from ground level — ideal for luxury hotels, resorts, cafes, and heritage facades.',
+                ),
+                array(
+                    'q' => 'How long does transparent bird gel last outdoors in Thailand?',
+                    'a' => 'Typically 1–2 years under tropical sun and rain without melting, running, or staining marble, timber, or painted concrete.',
                 ),
             ),
         );
