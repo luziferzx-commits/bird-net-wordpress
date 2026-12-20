@@ -354,13 +354,13 @@ $seo_expansion_pages = array(
 <!-- /wp:html -->',
     ),
 
-    // 6. Building-Type Landing Page: Condo Balcony Bird Net — GSC Pos 8.3 -> high-CTR upgrade
+    // 6. Building-Type Landing Page: Condo Balcony Bird Net — GSC Pos 7.0-10.8 -> Top 3 CTR & Condo Price Upgrade
     'condo-bird-net' => array(
         'title' => 'ตาข่ายกันนก คอนโด ระเบียงคอนโด',
         'seo'   => array(
-            'title' => 'ติดตาข่ายกันนก คอนโด เริ่ม 350.- ไม่บังวิว ผ่านนิติฯ | ขอนแก่น เชียงใหม่ ชลบุรี — Birds Go Away',
-            'desc'  => 'รับติดตาข่ายกันนก ระเบียงคอนโด และคอมเพรสเซอร์แอร์ ตาข่าย HDPE 2500D โปร่งแสงไม่บังวิว ผ่านกฎนิติฯ เสร็จใน 2-4 ชม. รับงานทุกขนาดในขอนแก่น เชียงใหม่ ชลบุรี-พัทยา-ศรีราชา ประกัน 3 ปี',
-            'focus' => 'ติดตาข่ายกันนก คอนโด',
+            'title' => 'ติดตาข่ายกันนก คอนโด ราคา 3,500–6,500.- (เริ่ม 350.-/ตร.ม.) ไม่บังวิว ผ่านนิติฯ | Birds Go Away',
+            'desc'  => 'เช็กราคาติดตาข่ายกันนก คอนโด 2026 (1 ระเบียง 3,500–6,500.- · 2 ระเบียง 6,500.-+) ตาข่าย HDPE 2500D โปร่งแสงไม่บังวิว ผ่านนิติฯ เสร็จใน 2-4 ชม. ประกัน 3 ปี (ขอนแก่น เชียงใหม่ ชลบุรี-ศรีราชา-พัทยา)',
+            'focus' => 'ติดตาข่ายกันนก คอนโด ราคา',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -400,27 +400,58 @@ $seo_expansion_pages = array(
 <li><strong>ราวกันตกและขอบปูนด้านนอก</strong> — เสริมด้วย <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> กันนกเกาะหน้าต่าง</li>
 </ul>
 
+<h2 style="color:#1B4D5C;margin-top:2rem;">ติดตาข่ายกันนก คอนโด ราคาเท่าไหร่? (ตารางราคา 2026)</h2>
+<div style="overflow-x:auto;margin:1rem 0;">
+<table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">รูปแบบระเบียงคอนโด</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">พื้นที่โดยประมาณ</th>
+<th style="padding:11px;text-align:left;border:1px solid #cbd5e1;">ราคาเบื้องต้น (รวมค่าแรง+ประกัน 3 ปี)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>คอนโด 1 ระเบียงมาตรฐาน (หน้าเดียว)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">8 – 12 ตร.ม.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>3,500 – 6,500 บาท</strong></td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>คอนโดห้องมุม (รูปตัว L) / 2 ระเบียง + คอมแอร์</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">15 – 25 ตร.ม.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>6,500 – 12,500 บาท</strong></td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>ระเบียงคอนโดริมทะเล (สแตนเลส SUS304 ทนไอเกลือ)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">10 – 25 ตร.ม.</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>4,500 – 13,500 บาท</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size:0.9rem;color:#475569;">👉 คำนวณงบตามขนาดระเบียงจริงได้ทันทีที่ <a href="/bird-net-price/"><strong>เครื่องคำนวณราคาติดตาข่ายกันนก 2026</strong></a> หรือชมคลิปงานคอนโดจริงที่ <a href="/video-condo-bird-net/">วิดีโองานระเบียงคอนโด</a></p>
+
 <h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อยเกี่ยวกับตาข่ายกันนกคอนโด</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนกคอนโดแล้ว ช่างแอร์จะเข้ามาล้างคอมแอร์ได้ไหม?</summary>
 <p style="margin:8px 0 0;color:#555;">ได้ครับ เราติดตั้งระบบสลิงหรือจุดปลดล็อกเฉพาะด้านคอมแอร์ หรือปิดด้านนอกคอมแอร์โดยเว้นพื้นที่ให้ช่างแอร์เข้าซ่อมบำรุงได้สะดวก</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ราคาติดตาข่ายกันนกระเบียงคอนโด 1 ห้อง ประมาณเท่าไหร่?</summary>
-<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. ขึ้นอยู่กับขนาดกว้าง×สูงของระเบียงและจำนวนด้านที่เปิด ส่งรูประเบียงมาทาง LINE เพื่อให้ทีมงานประเมินราคาฟรีได้เลยครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนก คอนโด ราคา 1 ห้อง ประมาณเท่าไหร่?</summary>
+<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. เฉลี่ยคอนโด 1 ระเบียง (8–12 ตร.ม.) อยู่ที่ 3,500–6,500 บาท รวมวัสดุตาข่าย HDPE 2500D สลิงสแตนเลส SUS304 ค่าแรงช่างติดตาข่ายกันนก และรับประกัน 3 ปี ส่งรูประเบียงมาทาง LINE เพื่อประเมินราคาฟรีได้เลยครับ</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ตาข่ายกันนกสีดำโปร่งแสง กับตาข่ายสีใส แบบไหนดีกว่ากันสำหรับคอนโด?</summary>
-<p style="margin:8px 0 0;color:#555;">ตาข่าย HDPE สี Transparent Black ทนแสง UV มากกว่าสีใสไนลอนหลายเท่า ไม่เหลืองกรอบง่าย และเมื่อมองจากระยะไกลจะกลืนกับเงาด้านในห้องจนแทบมองไม่เห็นครับ อ่านเพิ่มเติมได้ที่ <a href="/pigeon-net-condo-balcony-guide/">คู่มือเลือกตาข่ายกันนกคอนโด</a></p>
+<p style="margin:8px 0 0;color:#555;">ตาข่าย HDPE สี Transparent Black ทนแสง UV มากกว่าสีใสไนลอนหลายเท่า ไม่เหลืองกรอบง่าย และเมื่อมองจากระยะไกลจะกลืนกับเงาด้านในห้องจนแทบมองไม่เห็นครับ อ่านเพิ่มเติมได้ที่ <a href="/condo-juristic-approval-bird-net-guide/">วิธีขออนุญาตนิติบุคคลคอนโดให้ผ่านฉลุย</a></p>
 </details>
 
-<p style="margin-top:1.5rem;color:#555;">📍 พื้นที่ให้บริการติดตาข่ายกันนกคอนโด: <a href="/bangkok/">กรุงเทพฯ-ปริมณฑล</a> | <a href="/khon-kaen/">ขอนแก่น</a> | <a href="/chiang-mai/">เชียงใหม่</a> | <a href="/chonburi/">ชลบุรี</a> | <a href="/pattaya/">พัทยา</a> | <a href="/korat/">โคราช</a> | <a href="/udon-thani/">อุดรธานี</a></p>
+<p style="margin-top:1.5rem;color:#555;">📍 <strong>พื้นที่รับติดตาข่ายกันนกคอนโดรายห้อง (ไม่มีขั้นต่ำ):</strong> <a href="/khon-kaen/">ขอนแก่น</a> | <a href="/maha-sarakham/">มหาสารคาม</a> | <a href="/chiang-mai/">เชียงใหม่</a> | <a href="/lamphun/">ลำพูน</a> | <a href="/chonburi/">ชลบุรี</a> | <a href="/sriracha/">ศรีราชา–บางแสน</a> | <a href="/pattaya/">พัทยา</a> | <a href="/rayong/">ระยอง</a> <span style="font-size:0.86rem;color:#9a3412;">(จังหวัดอื่นรับเฉพาะงานโครงการเหมาอาคาร 100,000.-+ ดูที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</span></p>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ส่งรูประเบียงคอนโด ประเมินราคาฟรีทันที!</h3>
-<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">ไม่มีค่าใช้จ่ายแอบแฝง พร้อมเอกสารยื่นนิติบุคคลคอนโด</p>
-<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#06C755;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งรูปทาง LINE: phanupong_oil</a>
-<p style="margin-top:12px;"><a href="tel:0629964994" style="color:#fff;font-weight:600;">📞 โทร 062-996-4994</a> | <a href="/contact/" style="color:#fdba74;">📋 ขอใบเสนอราคา</a></p>
+<h3 style="color:white;margin:0 0 8px;">ส่งรูประเบียงคอนโด ประเมินราคาฟรีใน 15 นาที!</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">พร้อมเอกสารสเปคยื่นนิติบุคคลคอนโด รับงานทุกขนาดในขอนแก่น เชียงใหม่ ชลบุรี–พัทยา–ระยอง</p>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งรูปทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ขอนแก่น: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | เชียงใหม่: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | ชลบุรี–พัทยา: <a href="tel:0956292448" style="color:#fde68a;font-weight:600;">095-629-2448</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -497,9 +528,9 @@ $seo_expansion_pages = array(
     'bird-net-price' => array(
         'title' => 'ราคาติดตั้งตาข่ายกันนก หนามกันนก 2026',
         'seo'   => array(
-            'title' => 'ติดตาข่ายกันนก ราคา 350.-/ตร.ม. (คอนโด 3,500.-) ตารางราคา 2026 + คำนวณฟรี | Birds Go Away',
-            'desc'  => 'เช็กราคาติดตาข่ายกันนก 2026 เริ่ม 350.-/ตร.ม. คอนโด 1 ระเบียง 3,500–6,500.- · บ้าน/โรงจอดรถ 8,500.- · โรงงาน GMP ทั่วประเทศ | คำนวณราคาฟรีใน 10 วิ + ประกัน 3 ปี (ขอนแก่น เชียงใหม่ ชลบุรี)',
-            'focus' => 'ติดตาข่ายกันนก ราคา',
+            'title' => 'ราคาติดตั้งตาข่ายกันนก 2026 — เริ่ม 350.-/ตร.ม. (คอนโด 3,500.-) + คำนวณฟรี | Birds Go Away',
+            'desc'  => 'รับติดตาข่ายกันนก ราคาเริ่ม 350.-/ตร.ม. คอนโด 1 ระเบียง 3,500–6,500.- · บ้าน/โรงจอดรถ 8,500.- · โรงงาน GMP ทั่วประเทศ | รวมค่าแรงช่างติดตาข่ายกันนก+ประกัน 3 ปี คำนวณฟรีใน 10 วิ',
+            'focus' => 'ราคาติดตั้งตาข่ายกันนก',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -667,9 +698,9 @@ $seo_expansion_pages = array(
     'pigeon-control-home' => array(
         'title' => 'ตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม โรงจอดรถ',
         'seo'   => array(
-            'title' => 'ติดตาข่ายกันนก บ้าน ทาวน์โฮม โรงจอดรถ เริ่ม 350.- ประกัน 3 ปี | ขอนแก่น เชียงใหม่ ชลบุรี',
-            'desc'  => 'แก้ปัญหานกพิราบขี้ใส่รถและทำรังใต้หลังคาบ้านเดี่ยว ทาวน์โฮม ฝ้าชายคา และคอมแอร์ถาวร ด้วยตาข่าย HDPE 2500D และหนามสแตนเลส SUS304 รับงานทุกขนาดในขอนแก่น เชียงใหม่ ชลบุรี และใกล้เคียง',
-            'focus' => 'ตาข่ายกันนก บ้าน',
+            'title' => 'ติดตาข่ายกันนก บ้าน ทาวน์โฮม โรงจอดรถ (8,500.-+) กันนกขี้ใส่รถ 100% ประกัน 3 ปี | Birds Go Away',
+            'desc'  => 'แก้ปัญหานกพิราบขี้ใส่รถและทำรังใต้หลังคาบ้านเดี่ยว ทาวน์โฮม ฝ้าชายคา และคอมแอร์ถาวร งบเริ่ม 8,500.- (350.-/ตร.ม.) รับงานทุกขนาดในขอนแก่น เชียงใหม่ ชลบุรี-ศรีราชา-พัทยา-ระยอง',
+            'focus' => 'ตาข่ายกันนก บ้าน ทาวน์โฮม',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
@@ -2634,10 +2665,42 @@ $seo_expansion_posts = array(
 <p>Birds Go Away ให้บริการติดตั้งตาข่ายกันนก HDPE 2500D และหนามกันนกสแตนเลส SUS304 เริ่มต้น 350 บาท/ตร.ม. พร้อมรับประกัน 3 ปี รับงานทุกขนาดในเขต <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> เช็กงบประมาณทันทีที่ <a href="/bird-net-price/">เครื่องคำนวณราคา 2026</a> หรือชมตัวอย่างงานจริงที่ <a href="/video-condo-bird-net/">วิดีโองานคอนโด</a> ครับ</p>
 <!-- /wp:paragraph -->',
     ),
+
+    // Article 34: Thai Watsadu DIY Net vs Pro Bird Net Installer (Targets exact GSC queries: "ติด ตั้ง ตาข่ายกันนก ไท วัสดุ", "ช่างติดตาข่ายกันนก", "รับติดตาข่ายกันนก")
+    'bird-net-thaiwatsadu-diy-vs-pro-installer' => array(
+        'title' => 'ซื้อตาข่ายกันนกไทวัสดุมาติดเอง vs จ้างช่างติดตาข่ายกันนกมืออาชีพ แบบไหนคุ้มกว่า? (เทียบราคา 2026)',
+        'seo'   => array(
+            'title' => 'ตาข่ายกันนกไทวัสดุ ติดเอง vs จ้างช่างติดตาข่ายกันนก แบบไหนคุ้มกว่า (2026) | Birds Go Away',
+            'desc'  => 'เปรียบเทียบค่าใช้จ่ายและความทนทานระหว่างซื้อตาข่ายกันนกไทวัสดุ/ห้างวัสดุก่อสร้างมาติดเอง กับจ้างช่างรับติดตาข่ายกันนก HDPE 2500D พร้อมสลิง SUS304 และรับประกัน 3 ปี',
+            'focus' => 'ช่างติดตาข่ายกันนก',
+        ),
+        'content' => '
+<!-- wp:paragraph -->
+<p>เจ้าของบ้านและคอนโดจำนวนมากที่เริ่มหาข้อมูล<strong>ติดตาข่ายกันนก ราคา</strong> มักลังเลระหว่าง<strong>ซื้อตาข่ายกันนกจากห้างวัสดุก่อสร้าง (เช่น ไทวัสดุ โฮมโปร หรือสั่งออนไลน์) มาติดเอง</strong> กับ<strong>จ้างช่างติดตาข่ายกันนกมืออาชีพ</strong> บทความนี้เทียบต้นทุนจริง ความปลอดภัย และอายุการใช้งานให้เห็นชัดๆ ก่อนตัดสินใจครับ</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>เปรียบเทียบซื้อตาข่ายกันนกมาติดเอง vs จ้างช่างรับติดตาข่ายกันนก</h2>
+<!-- /wp:heading -->
+<!-- wp:list {"ordered":true} -->
+<ol>
+<li><strong>เกรดวัสดุและอายุการใช้งาน:</strong> ตาข่ายทั่วไปที่ขายตามร้านวัสดุก่อสร้างส่วนใหญ่มักเป็นไนลอนหรือตาข่ายพลาสติกบาง เมื่อโดนแดดจัดเมืองไทยมักกรอบขาดหรือยืดหย่อนภายใน 1–2 ปี ต่างจาก<strong>ตาข่าย HDPE 2500D เกรด UV-Stabilized</strong> ที่ช่างมืออาชีพใช้ ซึ่งทนแดดได้ 6–7 ปี แรงดึงขาดจุดปม 13 กก. และสี Transparent Black โปร่งแสงไม่บังวิว</li>
+<li><strong>ระบบยึดสลิงและความเรียบร้อย:</strong> การติดเองด้วยกาวสองหน้า เคเบิลไท หรือตะขอกาวมักหลุดเมื่อเจอลมแรงและเกิดช่องว่างให้นกพิราบมุดเข้ามาได้ ส่วนช่างติดตาข่ายกันนกจะขึงกรอบสลิงสแตนเลส SUS304 ตึงแนบสนิททุกด้าน ไม่มีช่องโหว่และไม่เป็นสนิม</li>
+<li><strong>ความปลอดภัยและค่าใช้จ่ายแอบแฝง:</strong> การปีนติดเองบนระเบียงคอนโดชั้นสูงหรือใต้หลังคาโรงจอดรถมีความเสี่ยงตกจากที่สูง และหากต้องซื้อสว่าน พุก สลิง และรื้อทำใหม่ภายหลัง ต้นทุนรวมมักใกล้เคียงหรือแพงกว่าจ้างช่างตั้งแต่แรก</li>
+</ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":2} -->
+<h2>จ้างช่างติดตาข่ายกันนก ราคาเท่าไหร่? (รวมครบจบในครั้งเดียว)</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>บริการ<strong>รับติดตั้งตาข่ายกันนก</strong>ของ Birds Go Away เริ่มต้นเพียง <strong>350 บาท/ตร.ม.</strong> (คอนโด 1 ระเบียงเฉลี่ย 3,500–6,500 บาท รวมตาข่าย HDPE 2500D สลิงสแตนเลส SUS304 ค่าแรงช่างติดตาข่ายกันนก และ<strong>รับประกันงานติดตั้ง 3 ปีเต็ม</strong>) รับงานทุกขนาดในเขต <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> ลองเช็กงบได้ทันทีที่ <a href="/bird-net-price/">ตารางราคาติดตั้งตาข่ายกันนก 2026</a>, <a href="/condo-bird-net/">ติดตาข่ายกันนก คอนโด ราคา</a> หรือดูรายละเอียดทุกบริการที่ <a href="/services/">บริการรับติดตาข่ายกันนก</a> ครับ</p>
+<!-- /wp:paragraph -->',
+    ),
 );
 
-// Create new SEO expansion pages; only sync live HTML for our interactive/policy tool pages (never overwrite admin-edited pages)
-$sync_content_slugs = array('bird-net-price', 'service-areas');
+// Create new SEO expansion pages; only sync live HTML for our interactive/policy/price tool pages (never overwrite admin-edited pages)
+$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net');
 echo "=== Creating SEO Expansion Landing Pages ===\n";
 foreach ($seo_expansion_pages as $slug => $page_data) {
     $existing = get_page_by_path($slug);

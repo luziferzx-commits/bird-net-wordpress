@@ -1746,6 +1746,7 @@ function birdnet_get_topic_image($slug) {
         'bird-net-for-balcony-laundry-and-kids-safety-guide'=> array($assets . '/new-netting-balcony.jpg', 'ติดตาข่ายกันนกระเบียงตากผ้า ปลอดภัยต่อเด็กและครอบครัว ไร้ฝุ่นมูลนก'),
         'sparrow-myna-bird-net-mesh-size-guide'             => array($assets . '/new-netting-corner.jpg', 'เลือกขนาดตาข่ายกันนก 18 มม. vs 25 มม. ป้องกันนกกระจอก นกเอี้ยง และนกพิราบ'),
         'pigeon-control-before-and-after-cleaning-disinfection-guide' => array($assets . '/after-install.webp', 'ขั้นตอนล้างขี้นกพิราบและฆ่าเชื้อก่อนติดตั้งตาข่ายกันนกอย่างถูกวิธี'),
+        'bird-net-thaiwatsadu-diy-vs-pro-installer'                 => array($assets . '/new-netting-balcony.jpg', 'เปรียบเทียบซื้อตาข่ายกันนกไทวัสดุติดเอง vs จ้างช่างติดตาข่ายกันนกมืออาชีพ'),
     );
     return $map[$slug] ?? null;
 }
@@ -1916,12 +1917,25 @@ function birdnet_enhance_blog_and_posts($content) {
             foreach ($neighbor_mesh[$reg_slug] as $n_url => $n_label) {
                 $mesh_html .= '<a href="' . esc_url($n_url) . '">📍 ตาข่ายกันนก ' . esc_html($n_label) . '</a>';
             }
-            $mesh_html .= '<a href="/bird-net-price/">🧮 คำนวณราคาเบื้องต้น</a>'
-                . '<a href="/condo-bird-net/">🏢 คอนโด/ระเบียง</a>'
+            $mesh_html .= '<a href="/bird-net-price/">🧮 ราคาติดตั้งตาข่ายกันนก 2026</a>'
+                . '<a href="/condo-bird-net/">🏢 ติดตาข่ายกันนก คอนโด ราคา</a>'
+                . '<a href="/services/">🛠️ ช่างติดตาข่ายกันนก</a>'
                 . '<a href="/factory-bird-net/">🏭 โรงงาน/โกดัง GMP</a>'
                 . '<a href="/pigeon-control-home/">🏠 บ้าน/โรงจอดรถ</a>'
                 . '</div></section>';
             $content .= $mesh_html;
+        }
+        // Boost #1 money page /chiang-mai/ for GSC high-volume query "เชียงใหม่ไล่นก" (79 impr, pos 6.5 -> Top 3!) without overwriting DB content
+        if ($reg_slug === 'chiang-mai') {
+            $cm_boost = '<section class="birdnet-seo-hub" aria-label="เชียงใหม่ไล่นกพิราบและราคากลาง">'
+                . '<h3>เชียงใหม่ไล่นกพิราบ — ราคากลาง &amp; โซนที่ทีมช่างเข้าไวภายใน 24 ชม.</h3>'
+                . '<p style="font-size:0.9rem;color:#475569;line-height:1.75;margin:0 0 0.75rem;">ทีมช่างประจำสาขาเชียงใหม่พร้อมให้บริการ<strong>เชียงใหม่ไล่นกและรับติดตาข่ายกันนกทุกขนาด</strong> (ไม่มีขั้นต่ำ) ครอบคลุม <strong>นิมมานเหมินท์ · ห้วยแก้ว · สันติธรรม · คูเมือง · หางดง · สันทราย · แม่เหียะ · สารภี · ดอยสะเก็ด · แม่ริม · ลำพูน</strong> คอนโด 1 ระเบียงเริ่ม <strong>3,500–6,500 บาท</strong> บ้านเดี่ยว/โรงจอดรถเริ่ม <strong>8,500 บาท</strong> (350.-/ตร.ม. รับประกัน 3 ปี โทรตรงสาขาเชียงใหม่ <a href="tel:0936415623" style="color:#b84e0a;font-weight:700;">093-641-5623</a>)</p>'
+                . '<div class="birdnet-hub-chips">'
+                . '<a href="/chiang-mai-pigeon-control-guide/">📖 คู่มือเชียงใหม่ไล่นกพิราบถาวร 2026</a>'
+                . '<a href="/lamphun/">📍 ตาข่ายกันนก ลำพูน นิคมฯ ภาคเหนือ</a>'
+                . '<a href="/bird-net-price/">🧮 คำนวณราคาติดตั้งตาข่ายกันนก</a>'
+                . '</div></section>';
+            $content .= $cm_boost;
         }
     }
 
@@ -2052,13 +2066,14 @@ function birdnet_enhance_blog_and_posts($content) {
         $home_hub = '<section class="birdnet-seo-hub" style="margin-top:2.5rem;">'
             . '<h3>บริการติดตั้งตาข่ายกันนกตามประเภทอาคาร &amp; เช็กราคา</h3>'
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.25rem;">'
-            . '<a href="/bird-net-price/">🧮 ตารางราคา &amp; คำนวณราคาฟรี</a>'
-            . '<a href="/service-areas/">📍 พื้นที่ให้บริการใกล้ฉัน (ทั่วประเทศ)</a>'
+            . '<a href="/bird-net-price/">🧮 ราคาติดตั้งตาข่ายกันนก 2026 &amp; คำนวณฟรี</a>'
+            . '<a href="/services/">🛠️ ช่างติดตาข่ายกันนก &amp; วิธีเลือกบริการ</a>'
+            . '<a href="/service-areas/">📍 พื้นที่ให้บริการใกล้ฉัน</a>'
             . '<a href="/video-condo-bird-net/">🎬 วิดีโองานคอนโด</a>'
             . '<a href="/video-factory-bird-net/">🎬 วิดีโองานโรงงาน</a>'
             . '<a href="/video-bird-spikes/">🎬 วิดีโอหนามกันนก</a>'
             . '<a href="/video-highrise-bird-net/">🎬 วิดีโอโรยตัวอาคารสูง</a>'
-            . '<a href="/condo-bird-net/">🏢 ตาข่ายกันนก คอนโด / ระเบียง</a>'
+            . '<a href="/condo-bird-net/">🏢 ติดตาข่ายกันนก คอนโด ราคา</a>'
             . '<a href="/factory-bird-net/">🏭 ตาข่ายกันนก โรงงาน / โกดัง GMP</a>'
             . '<a href="/pigeon-control-home/">🏠 ตาข่ายกันนก บ้าน / โรงจอดรถ</a>'
             . '<a href="/service-hdpe/">ตาข่ายกันนก HDPE 2500D</a>'
@@ -2263,12 +2278,13 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<div class="birdnet-hub-chips" style="margin-top:1rem;">'
             . '<a href="/khon-kaen/">ขอนแก่น</a>'
             . '<a href="/maha-sarakham/">มหาสารคาม</a>'
-            . '<a href="/chiang-mai/">เชียงใหม่</a>'
+            . '<a href="/chiang-mai/">เชียงใหม่ไล่นก</a>'
             . '<a href="/lamphun/">ลำพูน</a>'
             . '<a href="/chonburi/">ชลบุรี</a>'
             . '<a href="/sriracha/">ศรีราชา-บางแสน</a>'
             . '<a href="/pattaya/">พัทยา</a>'
             . '<a href="/rayong/">ระยอง</a>'
+            . '<a href="/services/">ช่างติดตาข่ายกันนก</a>'
             . '<a href="/service-areas/">เงื่อนไขจังหวัดอื่น (100,000.-+)</a>'
             . '</div></section>';
 

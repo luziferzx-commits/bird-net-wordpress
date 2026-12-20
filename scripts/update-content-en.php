@@ -2180,9 +2180,9 @@ $en_seo = array(
         'focus' => 'bird net installation Khon Kaen',
     ),
     'en/condo-bird-net' => array(
-        'title' => 'Condo Balcony Pigeon Netting Thailand — Invisible HDPE From 350 THB/m² | Birds Go Away',
-        'desc'  => 'Invisible Transparent Black HDPE balcony pigeon netting for condos in Khon Kaen, Chiang Mai, Chonburi, Sriracha & Pattaya. Juristic-approved, 2-4 hr install, 3-year warranty.',
-        'focus' => 'pigeon net for balcony',
+        'title' => 'Bird Netting for Balcony Thailand — Invisible Pigeon Net From 350 THB/m² | Birds Go Away',
+        'desc'  => 'Invisible Transparent Black HDPE bird netting for condo balconies in Khon Kaen, Chiang Mai, Chonburi, Sriracha & Pattaya (1 balcony 3,500–6,500 THB). Juristic-approved, 2-4 hr install, 3-yr warranty.',
+        'focus' => 'bird netting for balcony',
     ),
     'en/factory-bird-net' => array(
         'title' => 'Factory & Warehouse Bird Netting Thailand — GMP / HACCP Compliant (100k+ THB B2B) | Birds Go Away',
