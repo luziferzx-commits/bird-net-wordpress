@@ -2014,6 +2014,33 @@ $en_home_control_content = '
 </div>
 <!-- /wp:html -->';
 
+$en_mahasarakham_content = '
+<!-- wp:heading {"textAlign":"center","level":1} -->
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Maha Sarakham &amp; MSU — Full-Service Team From Khon Kaen HQ</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">Served directly by our neighboring Khon Kaen headquarters, Birds Go Away accepts <strong>ALL job sizes (no minimum)</strong> across <strong>Maha Sarakham, Kham Riang (MSU), Kantharawichai, and Mueang Maha Sarakham</strong> — including student dormitories, apartments, condos, houses, rooftop solar panels, and university buildings. Starting from 350 THB/sq.m. with a 3-year warranty.</p>
+<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div style="max-width:860px;margin:2rem auto;">
+<h2 style="color:#1B4D5C;">Fast Dispatch Across Maha Sarakham &amp; Mahasarakham University Area</h2>
+<ul style="color:#555;line-height:1.9;">
+<li><strong>Dormitories, Apartments &amp; Condos:</strong> Bulk pricing for multi-balcony buildings near MSU (Kham Riang &amp; Old Campus) using invisible Transparent Black HDPE 2500D netting.</li>
+<li><strong>Houses, Carports &amp; Solar Roofs:</strong> Zero-drilling clip-on solar guards and under-roof netting to permanently stop pigeons and bird mites.</li>
+<li><strong>Direct Khon Kaen HQ Warranty Support:</strong> Less than 1 hour from our head office for fast on-site assessment and 3-year warranty service.</li>
+</ul>
+<details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Is there a minimum budget or extra travel fee for Maha Sarakham?</summary>
+<p style="margin:8px 0 0;color:#555;">No minimum budget! Maha Sarakham is an official core full-service neighbor of our Khon Kaen HQ. Send site photos via LINE (phanupong_oil) or call 062-996-4994 for a free estimate.</p>
+</details>
+<div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
+<h3 style="color:white;margin:0 0 8px;">Free Quote — Maha Sarakham &amp; Khon Kaen HQ</h3>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;">📞 Call 062-996-4994</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;">💬 LINE: phanupong_oil</a> | <a href="/en/bird-net-price/" style="color:#fff;">🧮 Instant Price Calculator</a></p>
+</div>
+</div>
+<!-- /wp:html -->';
+
 // English pages with parent
 $en_pages = array(
     'home'       => array('title' => 'Home',             'content' => $en_home_content),
@@ -2040,6 +2067,7 @@ $en_pages = array(
     'lamphun'        => array('title' => 'Bird Net Installation Lamphun & NRIE', 'content' => $en_lamphun_content),
     'service-areas'  => array('title' => 'Bird Net Installation Service Areas Thailand', 'content' => $en_service_areas_content),
     'pigeon-control-home' => array('title' => 'House, Villa & Carport Bird Proofing Thailand', 'content' => $en_home_control_content),
+    'maha-sarakham'  => array('title' => 'Bird Net Installation Maha Sarakham', 'content' => $en_mahasarakham_content),
 );
 
 foreach ($en_pages as $slug => $page_data) {
@@ -2185,6 +2213,11 @@ $en_seo = array(
         'title' => 'House, Villa & Carport Pigeon Netting Thailand — From 350 THB/m² | Birds Go Away',
         'desc'  => 'Humane HDPE 2500D bird netting & SUS304 spikes for houses, villas, roof eaves, carports & solar roofs in Khon Kaen, Chiang Mai, Lamphun, Chonburi, Sriracha, Pattaya & Rayong. 3-year warranty.',
         'focus' => 'house roof pigeon netting Thailand',
+    ),
+    'en/maha-sarakham' => array(
+        'title' => 'Bird Net Installation Maha Sarakham & MSU — Full-Service From 350 THB | Birds Go Away',
+        'desc'  => 'Full-service bird netting & SUS304 spikes in Maha Sarakham & MSU area (all job sizes: dorms, condos, houses & solar panels) directly from Khon Kaen HQ. 3-year warranty. Call 062-996-4994',
+        'focus' => 'bird net installation Maha Sarakham',
     ),
 );
 

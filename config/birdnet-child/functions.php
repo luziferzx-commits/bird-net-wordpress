@@ -130,6 +130,7 @@ function birdnet_get_lang_urls() {
         '/lamphun/'        => '/en/lamphun/',
         '/service-areas/'  => '/en/service-areas/',
         '/pigeon-control-home/' => '/en/pigeon-control-home/',
+        '/maha-sarakham/'  => '/en/maha-sarakham/',
     );
     $en_to_th = array_flip($th_to_en);
 
@@ -457,14 +458,14 @@ function birdnet_schema_jsonld() {
                         'priceRange' => '฿350+',
                         'address' => array(
                             '@type' => 'PostalAddress',
-                            'streetAddress' => '88/38 หมู่บ้าน Klever ซอย5 ต.บ้านเป็ด',
-                            'addressLocality' => 'อ.เมืองขอนแก่น',
-                            'addressRegion' => 'ขอนแก่น',
+                            'streetAddress' => $is_en ? '88/38 Klever Village Soi 5, Ban Pet' : '88/38 หมู่บ้าน Klever ซอย5 ต.บ้านเป็ด',
+                            'addressLocality' => $is_en ? 'Mueang Khon Kaen' : 'อ.เมืองขอนแก่น',
+                            'addressRegion' => $is_en ? 'Khon Kaen' : 'ขอนแก่น',
                             'postalCode' => '40000',
                             'addressCountry' => 'TH',
                         ),
                         'geo' => array('@type' => 'GeoCoordinates', 'latitude' => '16.4322', 'longitude' => '102.8236'),
-                        'areaServed' => array('ขอนแก่น', 'มหาสารคาม'),
+                        'areaServed' => $is_en ? array('Khon Kaen', 'Maha Sarakham') : array('ขอนแก่น', 'มหาสารคาม'),
                     ),
                     array(
                         '@type' => 'HomeAndConstructionBusiness',
@@ -475,28 +476,28 @@ function birdnet_schema_jsonld() {
                         'priceRange' => '฿350+',
                         'address' => array(
                             '@type' => 'PostalAddress',
-                            'addressLocality' => 'อ.เมืองเชียงใหม่',
-                            'addressRegion' => 'เชียงใหม่',
+                            'addressLocality' => $is_en ? 'Mueang Chiang Mai' : 'อ.เมืองเชียงใหม่',
+                            'addressRegion' => $is_en ? 'Chiang Mai' : 'เชียงใหม่',
                             'addressCountry' => 'TH',
                         ),
                         'geo' => array('@type' => 'GeoCoordinates', 'latitude' => '18.7883', 'longitude' => '98.9853'),
-                        'areaServed' => array('เชียงใหม่', 'ลำพูน'),
+                        'areaServed' => $is_en ? array('Chiang Mai', 'Lamphun') : array('เชียงใหม่', 'ลำพูน'),
                     ),
                     array(
                         '@type' => 'HomeAndConstructionBusiness',
                         'name' => $is_en ? 'Birds Go Away — Chonburi, Sriracha, Pattaya & Rayong Branch' : 'Birds Go Away — สาขาชลบุรี-ศรีราชา-พัทยา-ระยอง',
                         'telephone' => '+66956292448',
-                        'url' => $site_url . ($is_en ? '/en/pattaya/' : '/chonburi/'),
+                        'url' => $site_url . ($is_en ? '/en/chonburi/' : '/chonburi/'),
                         'image' => $cover_url,
                         'priceRange' => '฿350+',
                         'address' => array(
                             '@type' => 'PostalAddress',
-                            'addressLocality' => 'อ.เมืองชลบุรี',
-                            'addressRegion' => 'ชลบุรี',
+                            'addressLocality' => $is_en ? 'Mueang Chonburi' : 'อ.เมืองชลบุรี',
+                            'addressRegion' => $is_en ? 'Chonburi' : 'ชลบุรี',
                             'addressCountry' => 'TH',
                         ),
                         'geo' => array('@type' => 'GeoCoordinates', 'latitude' => '13.3611', 'longitude' => '100.9847'),
-                        'areaServed' => array('ชลบุรี', 'ศรีราชา', 'พัทยา', 'ระยอง'),
+                        'areaServed' => $is_en ? array('Chonburi', 'Sriracha', 'Pattaya', 'Rayong') : array('ชลบุรี', 'ศรีราชา', 'พัทยา', 'ระยอง'),
                     ),
                 ),
                 'hasOfferCatalog' => array(
@@ -615,16 +616,25 @@ function birdnet_schema_jsonld() {
         }
     }
 
-    // Service + Offer schema on service & use-case landing pages
-    $service_meta_map = array(
+    // Service + Offer schema on service & use-case landing pages (fully localized TH & EN!)
+    $service_meta_map = $is_en ? array(
+        'service-hdpe' => array('name' => 'HDPE 2500D Bird Netting Installation', 'desc' => 'UV-stabilized Transparent Black HDPE 2500D bird netting with 6-7 year lifespan and 3-year warranty for condos, houses, and factories.', 'price' => '350'),
+        'service-spikes' => array('name' => 'SUS304 Stainless Steel Bird Spikes Installation', 'desc' => 'Rust-proof marine-grade SUS304 stainless steel bird spikes (90 pins/m) with 10+ year lifespan for ledges, railings, signs, and AC units.', 'price' => '350'),
+        'service-gel' => array('name' => 'Non-Toxic Transparent Bird Repellent Gel Installation', 'desc' => 'Invisible UV-resistant non-toxic bird deterrent gel safe for guests, kids, and pets — ideal for luxury hotels, resorts, and storefronts.', 'price' => '350'),
+        'service-solar' => array('name' => 'Solar Panel Bird Proofing Mesh Installation', 'desc' => 'Zero-drilling clip-on bird mesh for rooftop solar panels that stops pigeon nesting and DC wire damage without voiding panel warranties.', 'price' => '380'),
+        'condo-bird-net' => array('name' => 'Condo Balcony Pigeon Netting Installation', 'desc' => 'Nearly invisible Transparent Black HDPE balcony bird netting, juristic-approved, installed in 2-4 hours with a 3-year warranty.', 'price' => '350'),
+        'factory-bird-net' => array('name' => 'Factory & Warehouse Bird Netting (GMP/HACCP)', 'desc' => 'Industrial 18x18 mm HDPE bird proofing for factories & warehouses compliant with GMP/HACCP audits, SAFESIRI rope-access crew & licensed engineers.', 'price' => '350'),
+        'pigeon-control-home' => array('name' => 'House, Villa & Carport Bird Proofing Installation', 'desc' => 'Humane HDPE 2500D bird netting and SUS304 spikes for houses, villas, roof eaves, carports, and AC units with a 3-year warranty.', 'price' => '350'),
+        'bird-net-price' => array('name' => '2026 Bird Netting Prices & Instant Calculator Thailand', 'desc' => 'Transparent 2026 bird net installation pricing starting from 350 THB/sq.m. Full service in Khon Kaen, Chiang Mai & Chonburi-Rayong; 100,000+ THB B2B nationwide.', 'price' => '350'),
+    ) : array(
         'service-hdpe' => array('name' => 'บริการติดตั้งตาข่ายกันนก HDPE 2500D', 'desc' => 'ตาข่ายกันนก HDPE สี Transparent Black ทนแดด UV อายุ 6-7 ปี รับประกันงานติดตั้ง 3 ปี เหมาะกับคอนโด โรงงาน บ้าน อาคาร', 'price' => '350'),
         'service-spikes' => array('name' => 'บริการติดตั้งหนามกันนกสแตนเลส SUS304', 'desc' => 'หนามกันนกสแตนเลสแท้ SUS304 90 ขา/เมตร ไม่เป็นสนิม อายุ 10+ ปี ปรับองศาได้ เหมาะกับขอบหน้าต่าง ราวระเบียง ป้าย ชายคา', 'price' => '350'),
         'service-gel' => array('name' => 'บริการติดตั้งเจลไล่นกพิราบ Non-toxic', 'desc' => 'เจลไล่นกสูตรปลอดภัยไร้สารพิษ มองไม่เห็นจากภายนอก เหมาะกับโรงแรม รีสอร์ท อาคารหรู โชว์รูม', 'price' => '350'),
-        'service-solar' => array('name' => 'บริการติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์', 'desc' => 'ตะแกรง/ตาข่ายกันนกใต้แผงโซลาร์เซลล์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน ป้องกันนกทำรังและสายไฟลัดวงจร', 'price' => '350'),
+        'service-solar' => array('name' => 'บริการติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์', 'desc' => 'ตะแกรง/ตาข่ายกันนกใต้แผงโซลาร์เซลล์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน ป้องกันนกทำรังและสายไฟลัดวงจร', 'price' => '380'),
         'condo-bird-net' => array('name' => 'บริการติดตั้งตาข่ายกันนก คอนโด ระเบียงคอนโด', 'desc' => 'ติดตาข่ายกันนกคอนโดสีใสโปร่งแสง ไม่บังวิว ผ่านกฎนิติบุคคล ติดตั้งเสร็จใน 2-4 ชม. รับประกัน 3 ปี', 'price' => '350'),
         'factory-bird-net' => array('name' => 'บริการติดตั้งตาข่ายกันนก โรงงาน โกดัง คลังสินค้า', 'desc' => 'ติดตั้งตาข่ายกันนกโรงงานอุตสาหกรรม โกดังสินค้า รองรับมาตรฐาน GMP/HACCP ทีม Safety + วิศวกร กว. คุมงานทุกไซต์', 'price' => '350'),
         'pigeon-control-home' => array('name' => 'บริการติดตั้งตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม โรงจอดรถ', 'desc' => 'ติดตาข่ายกันนกบ้านเดี่ยว ทาวน์โฮม ใต้หลังคา โรงจอดรถ และคอมเพรสเซอร์แอร์ แก้นกพิราบถาวร รับประกัน 3 ปี', 'price' => '350'),
-        'bird-net-price' => array('name' => 'ตารางราคาติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์', 'desc' => 'ราคาติดตั้งตาข่ายกันนกเริ่มต้น 350 บาท/ตร.ม. พร้อมเครื่องคำนวณราคาประเมินเบื้องต้นและบริการสำรวจหน้างานฟรีทั่วประเทศ', 'price' => '350'),
+        'bird-net-price' => array('name' => 'ตารางราคาติดตั้งตาข่ายกันนก หนามกันนก เจลไล่นก โซลาร์เซลล์', 'desc' => 'ราคาติดตั้งตาข่ายกันนกเริ่มต้น 350 บาท/ตร.ม. รับงานทุกขนาดในขอนแก่น เชียงใหม่ ชลบุรี และใกล้เคียง พร้อมงานโครงการ 100,000 บาทขึ้นไปทั่วประเทศ', 'price' => '350'),
     );
     if (is_page() && isset($service_meta_map[$post_slug])) {
         $sm = $service_meta_map[$post_slug];
@@ -645,9 +655,9 @@ function birdnet_schema_jsonld() {
                     'price' => $sm['price'],
                     'priceCurrency' => 'THB',
                     'unitCode' => 'MTK',
-                    'unitText' => 'ตร.ม.',
+                    'unitText' => $is_en ? 'sq.m.' : 'ตร.ม.',
                 ),
-                'url' => $site_url . '/contact/',
+                'url' => $site_url . ($is_en ? '/en/contact/' : '/contact/'),
             ),
         ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
         echo '<script type="application/ld+json">' . $service_schema . '</script>' . "\n";
@@ -1678,6 +1688,7 @@ function birdnet_llms_txt() {
     echo "- [House, Villa, Roof & Carport Bird Proofing Thailand (EN)]({$site}/en/pigeon-control-home/)\n";
     echo "- [Factory & Warehouse GMP/HACCP Bird Netting Thailand (EN — Nationwide 100k+ THB)]({$site}/en/factory-bird-net/)\n";
     echo "- [Khon Kaen & Isan Bird Netting (Full-Service HQ)]({$site}/en/khon-kaen/)\n";
+    echo "- [Maha Sarakham & MSU Bird Netting (Full-Service Neighbor)]({$site}/en/maha-sarakham/)\n";
     echo "- [Chiang Mai & Lamphun Bird Netting (Full-Service)]({$site}/en/chiang-mai/)\n";
     echo "- [Lamphun & Northern Region Industrial Estate Bird Netting (Full-Service)]({$site}/en/lamphun/)\n";
     echo "- [Chonburi, Amata City & Bangsaen Bird Netting (Full-Service)]({$site}/en/chonburi/)\n";
@@ -1734,6 +1745,7 @@ function birdnet_get_topic_image($slug) {
         'bird-control-for-school-dormitory-apartment-guide' => array($assets . '/new-netting-condo.jpg', 'ติดตาข่ายกันนกหอพัก อพาร์ตเมนต์ แมนชั่น ใกล้มหาวิทยาลัย รับประกัน 3 ปี'),
         'bird-net-for-balcony-laundry-and-kids-safety-guide'=> array($assets . '/new-netting-balcony.jpg', 'ติดตาข่ายกันนกระเบียงตากผ้า ปลอดภัยต่อเด็กและครอบครัว ไร้ฝุ่นมูลนก'),
         'sparrow-myna-bird-net-mesh-size-guide'             => array($assets . '/new-netting-corner.jpg', 'เลือกขนาดตาข่ายกันนก 18 มม. vs 25 มม. ป้องกันนกกระจอก นกเอี้ยง และนกพิราบ'),
+        'pigeon-control-before-and-after-cleaning-disinfection-guide' => array($assets . '/after-install.webp', 'ขั้นตอนล้างขี้นกพิราบและฆ่าเชื้อก่อนติดตั้งตาข่ายกันนกอย่างถูกวิธี'),
     );
     return $map[$slug] ?? null;
 }
@@ -1828,7 +1840,8 @@ function birdnet_enhance_blog_and_posts($content) {
             'sriracha'         => 'Sriracha, Bangsaen & Laem Chabang',
             'chiang-mai'       => 'Chiang Mai & Lamphun',
             'lamphun'          => 'Lamphun & Northern Region Industrial Estate',
-            'khon-kaen'        => 'Khon Kaen & Maha Sarakham',
+            'khon-kaen'           => 'Khon Kaen & Maha Sarakham',
+            'maha-sarakham'       => 'Maha Sarakham & Neighboring Isan',
             'phuket'           => 'Phuket',
             'bird-net-price'   => 'Thailand (2026 Pricing)',
             'condo-bird-net'      => 'Thailand Condo Balconies',
@@ -1916,7 +1929,8 @@ function birdnet_enhance_blog_and_posts($content) {
     if (is_page() && birdnet_is_english()) {
         $en_slug = get_post_field('post_name', get_the_ID());
         $en_mesh = array(
-            'khon-kaen'        => array('/en/chiang-mai/' => 'Chiang Mai', '/en/chonburi/' => 'Chonburi & Amata', '/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya'),
+            'khon-kaen'        => array('/en/maha-sarakham/' => 'Maha Sarakham', '/en/chiang-mai/' => 'Chiang Mai', '/en/chonburi/' => 'Chonburi & Amata', '/en/pattaya/' => 'Pattaya'),
+            'maha-sarakham'    => array('/en/khon-kaen/' => 'Khon Kaen HQ', '/en/chiang-mai/' => 'Chiang Mai', '/en/condo-bird-net/' => 'Condo & Dorm Nets', '/en/pigeon-control-home/' => 'Home & Carport'),
             'chiang-mai'       => array('/en/lamphun/' => 'Lamphun (NRIE)', '/en/khon-kaen/' => 'Khon Kaen HQ', '/en/chonburi/' => 'Chonburi', '/en/pattaya/' => 'Pattaya'),
             'lamphun'          => array('/en/chiang-mai/' => 'Chiang Mai', '/en/chonburi/' => 'Chonburi & Amata', '/en/rayong/' => 'Rayong & EEC', '/en/factory-bird-net/' => 'Factory GMP Netting'),
             'chonburi'         => array('/en/sriracha/' => 'Sriracha & Bangsaen', '/en/pattaya/' => 'Pattaya & Jomtien', '/en/rayong/' => 'Rayong & EEC', '/en/chiang-mai/' => 'Chiang Mai'),
@@ -2090,7 +2104,8 @@ function birdnet_enhance_blog_and_posts($content) {
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
             . '<a href="/en/bird-net-price/">🧮 2026 Price Table &amp; Calculator</a>'
             . '<a href="/en/service-areas/">🗺️ Service Areas &amp; Coverage</a>'
-            . '<a href="/en/khon-kaen/">📍 Khon Kaen &amp; Maha Sarakham</a>'
+            . '<a href="/en/khon-kaen/">📍 Khon Kaen HQ</a>'
+            . '<a href="/en/maha-sarakham/">📍 Maha Sarakham</a>'
             . '<a href="/en/chiang-mai/">📍 Chiang Mai</a>'
             . '<a href="/en/lamphun/">📍 Lamphun (NRIE)</a>'
             . '<a href="/en/chonburi/">📍 Chonburi &amp; Amata</a>'
