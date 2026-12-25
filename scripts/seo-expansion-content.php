@@ -729,7 +729,51 @@ $seo_expansion_pages = array(
 </div>
 </div>
 
+<h2 style="color:#1B4D5C;margin-top:2rem;">ตารางราคาติดตั้งตาข่ายกันนก บ้านเดี่ยว ทาวน์โฮม &amp; โรงจอดรถ (อัปเดต 2026)</h2>
+<p style="color:#555;margin-bottom:12px;">ราคาประเมินรวมวัสดุตาข่าย HDPE 2500D สลิงสแตนเลส SUS304 ค่าแรงช่าง และรับประกันงานติดตั้ง 3 ปีเต็ม (ไม่มีค่าใช้จ่ายแอบแฝง)</p>
+<div style="overflow-x:auto;margin:1rem 0 1.5rem;">
+<table style="width:100%;border-collapse:collapse;font-size:0.93rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">จุดติดตั้งในบ้าน / ทาวน์โฮม</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">งบประมาณเบื้องต้น</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">ระยะเวลาติดตั้ง</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>โรงจอดรถ 1–2 คัน (20–35 ตร.ม.)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">8,500 – 15,000 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ครึ่งวัน (3–5 ชม.)</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>ปิดช่องใต้หลังคา / ฝ้าชายคา / จั่วบ้าน (15–40 ตร.ม.)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">6,500 – 18,000 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ครึ่งวัน – 1 วัน</td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>คอมแอร์ + ราวระเบียง / ขอบบัว (<a href="/service-spikes/">หนาม SUS304</a>)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">3,500 – 8,500 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">2 – 3 ชั่วโมง</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>บ้านเดี่ยว + <a href="/service-solar/">กันนกใต้แผงโซลาร์เซลล์</a> รอบบ้าน</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">12,000 – 25,000 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ครึ่งวัน – 1 วัน</td>
+</tr>
+</tbody>
+</table>
+</div>
+
 <h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ติดตาข่ายกันนกบ้านและทาวน์โฮม</h2>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนกบ้านเดี่ยว ทาวน์โฮม และโรงจอดรถ ราคาเท่าไหร่?</summary>
+<p style="margin:8px 0 0;color:#555;">ราคาติดตั้งเริ่มต้น 350 บาท/ตร.ม. สำหรับโรงจอดรถบ้านเดี่ยวหรือทาวน์โฮมเฉลี่ยอยู่ที่ <strong>8,500 – 15,000 บาท</strong> (ปิดใต้หลังคาหรือรวมรอบบ้าน 8,500 – 22,000 บาท) ราคานี้รวมตาข่าย <a href="/service-hdpe/">HDPE 2500D</a> สลิงสแตนเลส SUS304 ค่าแรงช่าง และรับประกัน 3 ปีเต็มครับ ลองคำนวณงบได้ที่ <a href="/bird-net-price/">หน้าคำนวณราคา 2026</a></p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับติดตาข่ายกันนกบ้านเดี่ยวและทาวน์โฮมในจังหวัดไหนบ้าง?</summary>
+<p style="margin:8px 0 0;color:#555;">สำหรับงานบ้านเดี่ยว ทาวน์โฮม และคอนโดทุกขนาด เรามีทีมช่างประจำพร้อมเข้าสำรวจฟรีใน 3 พื้นที่หลักและจังหวัดติดกัน ได้แก่ <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี (+ศรีราชา พัทยา บางแสน ระยอง)</a> ส่วนจังหวัดอื่นๆ ทั่วประเทศรับเฉพาะงานโครงการ โรงงาน โกดัง หรืออาคารขนาดใหญ่มูลค่า 100,000 บาทขึ้นไปครับ</p>
+</details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตั้งตาข่ายกันนกที่โรงจอดรถหรือบ้านเดี่ยว ใช้เวลากี่ชั่วโมง?</summary>
 <p style="margin:8px 0 0;color:#555;">งานบ้านเดี่ยวหรือทาวน์โฮมทั่วไปใช้เวลาเพียงครึ่งวันถึง 1 วัน (3-6 ชั่วโมง) เก็บงานเรียบร้อยไม่เลอะเทอะครับ</p>
@@ -739,12 +783,14 @@ $seo_expansion_pages = array(
 <p style="margin:8px 0 0;color:#555;">ปลอดภัย 100% ครับ เราไม่ใช้ยาเบื่อหรือสารเคมีอันตราย ทุกวิธีเป็นระบบป้องกันทางกายภาพและสูตร Non-toxic ปลอดภัยทั้งเด็ก ผู้สูงอายุ สัตว์เลี้ยง และนกครับ</p>
 </details>
 
-<p style="margin-top:1.5rem;color:#555;">อ่านเพิ่มเติม: <a href="/stop-birds-nesting-roof-aircon/">นกทำรังใต้หลังคาและคอมแอร์ แก้อย่างไร?</a> | <a href="/bird-net-price/">เช็กราคา &amp; คำนวณราคาเบื้องต้น</a></p>
+<p style="margin-top:1.5rem;color:#555;">อ่านเพิ่มเติม: <a href="/stop-birds-nesting-roof-aircon/">นกทำรังใต้หลังคาและคอมแอร์ แก้อย่างไร?</a> | <a href="/pigeon-mite-allergies-home/">อันตรายจากไรนกพิราบในบ้าน</a> | <a href="/bird-net-price/">เช็กราคา &amp; คำนวณราคาเบื้องต้น</a></p>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ส่งรูปจุดที่นกมาเกาะในบ้าน ประเมินราคาฟรี!</h3>
-<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a></p>
+<h3 style="color:white;margin:0 0 8px;">ส่งรูปจุดที่นกมาเกาะในบ้าน ประเมินราคาฟรีใน 15 นาที!</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">รับงานบ้าน/ทาวน์โฮมทุกขนาดใน ขอนแก่น (+มหาสารคาม) · เชียงใหม่ (+ลำพูน) · ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</p>
+<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรขอนแก่น 062-996-4994</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">เชียงใหม่: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | ชลบุรี–พัทยา–ระยอง: <a href="tel:0956292448" style="color:#fde68a;font-weight:600;">095-629-2448</a></p>
+<p style="margin-top:10px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 กรอกแบบฟอร์มขอใบเสนอราคา</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -2700,7 +2746,7 @@ $seo_expansion_posts = array(
 );
 
 // Create new SEO expansion pages; only sync live HTML for our interactive/policy/price tool pages (never overwrite admin-edited pages)
-$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net');
+$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net', 'pigeon-control-home');
 echo "=== Creating SEO Expansion Landing Pages ===\n";
 foreach ($seo_expansion_pages as $slug => $page_data) {
     $existing = get_page_by_path($slug);
