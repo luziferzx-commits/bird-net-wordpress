@@ -25,62 +25,57 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก กรุงเทพฯ และปริมณฑล — ติดตั้งคอนโด บ้าน โรงงาน รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง อาคารขนาดใหญ่ กรุงเทพฯ ปริมณฑล (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ครอบคลุมทั่วกรุงเทพมหานคร นนทบุรี ปทุมธานี สมุทรปราการ นครปฐม และสมุทรสาคร โดยทีมช่างผ่านอบรมโรยตัว SAFESIRI และวิศวกร กว. คุมงาน รับประกันงานติดตั้ง 3 ปี</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงาน โกดัง คลังสินค้า โรงแรม โรงพยาบาล มหาวิทยาลัย และงานเหมาคอนโดทั้งโครงการ</strong> ในกรุงเทพฯ และปริมณฑล (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. พร้อมทีมโรยตัว SAFESIRI และ จป.หัวหน้างาน รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:1.5rem 0;">
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏢 เชี่ยวชาญคอนโดและอาคารสูง</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">ตาข่าย HDPE สี Transparent Black โปร่งแสง มองแทบไม่เห็นจากด้านนอก ผ่านระเบียบนิติบุคคลคอนโด</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏭 โรงงาน &amp; คลังสินค้ามาตรฐาน GMP</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ออกเอกสารความปลอดภัย จป.หัวหน้างาน, JSA และใบรับรองโรยตัว SAFESIRI ครบชุด พร้อมเข้างานนิคมฯ รอบกรุงเทพฯ</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏭 รองรับโรงงาน-โกดังมาตรฐาน GMP</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">ออกเอกสารความปลอดภัย จป. และใบรับรองโรยตัวครบชุด พร้อมทำงานในนิคมอุตสาหกรรมรอบกรุงเทพฯ</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏢 อาคารสูง โรงแรม &amp; โรงพยาบาล</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ตาข่าย HDPE สี Transparent Black และเจลไล่นกใสสำหรับงานเหมาอาคารทั้งโครงการ โชว์รูม และศูนย์การค้า</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ รับประกัน 3 ปี ราคาเริ่มต้น 350.-/ตร.ม.</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">ส่งรูปหน้างานประเมินราคาเบื้องต้นฟรีทาง LINE พร้อมนัดสำรวจหน้างานและเสนอราคาชัดเจน</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🧾 นิติบุคคล &amp; รับประกัน 3 ปี</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">บริษัท รีเช็ค บิ้วดิ้ง จำกัด รองรับ PO/วางบิล ออกใบกำกับภาษีเต็มรูปแบบ พร้อมรับประกันงานติดตั้ง 3 ปี</p>
 </div>
 </div>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">บริการป้องกันนกพิราบครบวงจรในกรุงเทพฯ</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">บริการป้องกันนกสำหรับงานโครงการในกรุงเทพฯ และปริมณฑล (100,000 บาทขึ้นไป)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก ระเบียงคอนโด</strong></a> — กันนกพิราบเกาะระเบียงและคอมเพรสเซอร์แอร์ 100% ไม่บังวิว ติดตั้งเสร็จใน 2-4 ชม.</li>
-<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D</strong></a> — เหนียวทนแดดจัด UV-Stabilized แรงดึงขาดจุดปม 13 kg อายุ 6-7 ปี</li>
-<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — 90 ขา/เมตร ไม่เป็นสนิม เหมาะกับชายคา บัวผนัง ป้ายอาคาร และคอมแอร์</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ระบบคลิปยึดขอบแผง ไม่เจาะแผง ไม่เสียประกัน ป้องกันนกกัดสายไฟ</li>
-<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและคลังสินค้า</strong></a> — แก้ปัญหามูลนกตกใส่สินค้าในโรงงานและศูนย์กระจายสินค้า</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงาน โกดัง และศูนย์กระจายสินค้า</strong></a> — ขึงปิดโครงหลังคาและ Loading Dock ผ่าน Audit GMP/HACCP/BRC</li>
+<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D เกรดอุตสาหกรรม</strong></a> — UV-Stabilized แรงดึงขาดจุดปม 13 kg อายุการใช้งาน 6-7 ปี</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304 (90 ขา/เมตร)</strong></a> — กันนกเกาะบัวอาคาร คานเหล็ก ป้ายขนาดใหญ่ และโครงหลังคาโรงงาน</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและอาคารพาณิชย์</strong></a> — ระบบคลิปไม่เจาะแผง ป้องกันนกกัดสายไฟ DC ลดเสี่ยงไฟไหม้</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการในกรุงเทพฯ และปริมณฑล</h2>
-<p style="color:#555;line-height:1.8;"><strong>กรุงเทพมหานครทุกเขต:</strong> สุขุมวิท, อโศก, พระราม 9, รัชดา, ลาดพร้าว, รามอินทรา, เกษตร-นวมินทร์, บางนา, ศรีนครินทร์, อ่อนนุช, สาทร, สีลม, พระราม 3, ธนบุรี, บางแค, ตลิ่งชัน, ดอนเมือง, สายไหม, มีนบุรี, ลาดกระบัง</p>
-<p style="color:#555;line-height:1.8;"><strong>ปริมณฑล:</strong> นนทบุรี (แจ้งวัฒนะ ปากเกร็ด บางใหญ่ รัตนาธิเบศร์), ปทุมธานี (รังสิต ลำลูกกา คลองหลวง นวนคร), สมุทรปราการ (บางพลี เทพารักษ์ บางปู), นครปฐม, สมุทรสาคร</p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับเหมางานโครงการ กรุงเทพฯ และปริมณฑล</h2>
+<p style="color:#555;line-height:1.8;"><strong>กรุงเทพมหานคร:</strong> นิคมฯ ลาดกระบัง, บางชัน, บางนา-ตราด, มีนบุรี, ดอนเมือง, พระราม 2, พระราม 3, สุขุมวิท, สาทร, รัชดา และอาคารสูงทุกเขต</p>
+<p style="color:#555;line-height:1.8;"><strong>ปริมณฑล:</strong> <a href="/nonthaburi-pathumthani/">นนทบุรี–ปทุมธานี (นวนคร/บางกะดี)</a>, <a href="/samut-prakan/">สมุทรปราการ (บางพลี/บางปู)</a>, นครปฐม, สมุทรสาคร และ <a href="/ayutthaya-saraburi/">อยุธยา–สระบุรี</a></p>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก กรุงเทพฯ</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — งานโครงการตาข่ายกันนก กรุงเทพฯ</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนกคอนโดในกรุงเทพฯ ราคาเท่าไหร่?</summary>
-<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. สำหรับระเบียงคอนโดทั่วไปประเมินราคาเบื้องต้นได้ทันทีเพียงส่งรูประเบียงและขนาดกว้าง×สูงทาง LINE: phanupong_oil</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในกรุงเทพฯ รับติดตาข่ายกันนกคอนโดรายห้องหรือบ้านเดี่ยวไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในกรุงเทพฯ และปริมณฑลทีมงานรับเฉพาะ<strong>งานโครงการ โรงงาน โกดัง โรงแรม อาคารขนาดใหญ่ หรือเหมาทั้งอาคารมูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น (งานคอนโดรายห้องและบ้านพักทั่วไปรับทุกขนาดใน 3 โซนหลัก ขอนแก่น เชียงใหม่ และชลบุรี–ระยอง ดูรายละเอียดที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนกคอนโด นิติบุคคลจะอนุญาตไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">ตาข่าย HDPE สี Transparent Black ของเราเส้นบางและโปร่งแสง มองจากภายนอกแทบไม่เห็น จึงผ่านระเบียบนิติบุคคลคอนโดส่วนใหญ่ และเราสามารถออกเอกสารสเปควัสดุให้ยื่นขอนิติบุคคลได้ครับ</p>
-</details>
-<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานโรงงานหรือโกดังในสมุทรปราการ ปทุมธานี นวนคร ไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับครับ ทีมช่างมีใบรับรองการทำงานบนที่สูง จป.หัวหน้างาน และวิศวกร กว. พร้อมยื่นเอกสาร Safety เข้าติดตั้งในนิคมอุตสาหกรรมและคลังสินค้าทุกแห่ง</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานโรงงานหรือโกดังในสมุทรปราการ ปทุมธานี นวนคร ลาดกระบัง ไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">รับครับ ทีมช่างมีใบรับรองการทำงานบนที่สูง SAFESIRI ใบ จป.หัวหน้างาน และวิศวกร กว. พร้อมยื่นเอกสาร Safety เข้าติดตั้งในนิคมอุตสาหกรรมและคลังสินค้าทุกแห่ง รวมถึงเข้างานช่วงวันหยุดโรงงานได้ครับ</p>
 </details>
 
 <div style="margin:2.5rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! ตาข่ายกันนก กรุงเทพฯ-ปริมณฑล</h3>
-<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">ส่งรูปหน้างานมาทาง LINE หรือโทรปรึกษาทีมงานส่วนกลางได้ทุกวัน 08:00-20:00 น.</p>
-<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 กรอกฟอร์มขอใบเสนอราคา</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ กรุงเทพฯ-ปริมณฑล (100,000.-+)</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">สำหรับโรงงาน โกดัง โรงแรม อาคารขนาดใหญ่ — ส่งแบบแปลนหรือรูปหน้างานทาง LINE เพื่อนัดวิศวกรสำรวจฟรี</p>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ติดต่อฝ่ายโครงการส่วนกลาง: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a> | <a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาสำหรับนิติบุคคล</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -504,6 +499,37 @@ $seo_expansion_pages = array(
 <li><strong>แผงโซลาร์รูฟท็อปโรงงาน</strong> — ติดตั้ง <a href="/service-solar/">ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a> ป้องกันนกกัดสายไฟ DC ลดเสี่ยงอัคคีภัย</li>
 </ul>
 
+<h2 style="color:#1B4D5C;margin-top:2rem;">ตัวอย่างงบประมาณงานโครงการโรงงาน &amp; โกดัง (อัปเดต 2026)</h2>
+<p style="color:#555;margin-bottom:12px;">รองรับงานโรงงาน/โกดังทุกขนาดใน 3 โซนหลัก (ขอนแก่น เชียงใหม่ ชลบุรี–ระยอง) และรับงานโครงการมูลค่า <strong>100,000 บาทขึ้นไปทั่วประเทศ</strong> (ออกใบกำกับภาษีและรองรับระบบจัดซื้อ PO/วางบิล)</p>
+<div style="overflow-x:auto;margin:1rem 0 1.5rem;">
+<table style="width:100%;border-collapse:collapse;font-size:0.92rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">ขนาดพื้นที่โครงหลังคา / คลังสินค้า</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">งบประมาณโครงการเบื้องต้น</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">เอกสาร &amp; การรับประกัน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>300 – 500 ตร.ม.</strong> (โกดังขนาดกลาง / Loading Dock)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">100,000 – 175,000 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">Safety ครบชุด + ประกัน 3 ปี</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>500 – 1,000 ตร.ม.</strong> (โรงงานอาหาร / คลังสินค้า GMP)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">175,000 – 320,000 บาท</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">วิศวกร กว. คุมงาน + จป. + ประกัน 3 ปี</td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>1,000 ตร.ม. ขึ้นไป</strong> (ศูนย์กระจายสินค้า / โรงงานขนาดใหญ่)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ราคาโครงการพิเศษตาม BOQ</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">วางแผนเข้างานวันหยุดไม่กระทบไลน์ผลิต</td>
+</tr>
+</tbody>
+</table>
+</div>
+
 <h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนกโรงงานและโกดัง</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">โรงงานอาหารหรือคลังสินค้าต้องใช้ตาข่ายแบบไหนให้ผ่าน Audit GMP/HACCP?</summary>
@@ -511,14 +537,16 @@ $seo_expansion_pages = array(
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ให้บริการติดตั้งโรงงานในนิคมอุตสาหกรรมจังหวัดใดบ้าง?</summary>
-<p style="margin:8px 0 0;color:#555;">ให้บริการทั่วประเทศ โดยเฉพาะนิคมอุตสาหกรรมใน <a href="/rayong/">ระยอง</a>, <a href="/chonburi/">ชลบุรี (อมตะนคร/ปิ่นทอง/อีสเทิร์นซีบอร์ด)</a>, <a href="/bangkok/">กรุงเทพฯ-ปริมณฑล</a>, <a href="/korat/">นครราชสีมา (สุรนารี/นวนคร)</a>, <a href="/khon-kaen/">ขอนแก่น</a> และ <a href="/chiang-mai/">เชียงใหม่-ลำพูน</a></p>
+<p style="margin:8px 0 0;color:#555;">ให้บริการทั่วประเทศ (งานโครงการ 100,000 บาทขึ้นไป) โดยเฉพาะนิคมอุตสาหกรรมใน <a href="/rayong/">ระยอง</a>, <a href="/chonburi/">ชลบุรี (อมตะนคร/ปิ่นทอง/อีสเทิร์นซีบอร์ด)</a>, <a href="/bangkok/">กรุงเทพฯ-ปริมณฑล</a>, <a href="/samut-prakan/">สมุทรปราการ (บางปู/บางพลี)</a>, <a href="/ayutthaya-saraburi/">อยุธยา-สระบุรี (โรจนะ/ไฮเทค)</a>, <a href="/korat/">นครราชสีมา (สุรนารี/นวนคร)</a>, <a href="/khon-kaen/">ขอนแก่น</a> และ <a href="/chiang-mai/">เชียงใหม่-ลำพูน</a></p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">นัดวิศวกรสำรวจหน้างานโรงงาน/โกดัง ฟรี!</h3>
-<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">ประเมินพื้นที่และจัดทำใบเสนอราคาอย่างเป็นทางการภายใน 1-2 วันทำการ</p>
-<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทร 062-996-4994</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 LINE: phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาสำหรับนิติบุคคล</a></p>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">ประเมินพื้นที่และจัดทำใบเสนอราคาอย่างเป็นทางการภายใน 1-2 วันทำการ (รองรับ PO/วางบิล นิติบุคคล)</p>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโรงงานทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ขอนแก่น/อีสาน: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | กลาง/ทั่วประเทศ: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a></p>
+<p style="margin-top:6px;color:#e2e8f0;font-size:0.9rem;">เชียงใหม่/เหนือ: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | ชลบุรี–EEC–ระยอง: <a href="tel:0956292448" style="color:#fde68a;font-weight:600;">095-629-2448</a></p>
+<p style="margin-top:10px;"><a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาสำหรับนิติบุคคล</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -859,37 +887,41 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก นนทบุรี ปทุมธานี รังสิต — คอนโด บ้านเดี่ยว โรงงาน รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง นนทบุรี ปทุมธานี นวนคร (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">รับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ครอบคลุมทั่วจังหวัดนนทบุรีและปทุมธานี แจ้งวัฒนะ ปากเกร็ด รัตนาธิเบศร์ บางใหญ่ บางบัวทอง รังสิต คลองหลวง ลำลูกกา และนิคมฯ นวนคร โดยทีมช่างมืออาชีพและวิศวกร กว. รับประกัน 3 ปี</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงานอุตสาหกรรม โกดัง คลังสินค้า อาคารขนาดใหญ่ และงานเหมาโครงการ</strong> ในนนทบุรีและปทุมธานี นิคมฯ นวนคร สวนอุตสาหกรรมบางกะดี คลองหลวง และแจ้งวัฒนะ (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">บริการยอดนิยมในพื้นที่นนทบุรีและปทุมธานี</h2>
+<h2 style="color:#1B4D5C;">บริการงานโครงการในพื้นที่นนทบุรีและปทุมธานี (100,000 บาทขึ้นไป)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก คอนโดแจ้งวัฒนะ-งามวงศ์วาน-รังสิต</strong></a> — สีดำโปร่งแสง ไม่บังวิว ผ่านกฎนิติบุคคล ติดเสร็จใน 2-4 ชม.</li>
-<li><a href="/pigeon-control-home/"><strong>ตาข่ายกันนก บ้านเดี่ยว-ทาวน์โฮม โซนบางใหญ่-ราชพฤกษ์-ลำลูกกา</strong></a> — ปิดใต้หลังคา โรงจอดรถ และกันนกเกาะคอมแอร์</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์บนหลังคาบ้านและโรงงาน ไม่เจาะแผง ไม่เสียประกัน</li>
-<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและโกดัง นวนคร-บางกะดี-คลองหลวง</strong></a> — ทีม Safety ครบชุด รองรับมาตรฐาน GMP/HACCP</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและโกดัง นวนคร–บางกะดี–คลองหลวง–ลาดหลุมแก้ว</strong></a> — ปิดโครงหลังคาและช่องระบายลม ผ่าน Audit GMP/HACCP ทีม Safety ครบชุด</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและอาคารพาณิชย์</strong></a> — ป้องกันนกทำรังและกัดสายไฟใต้แผงโซลาร์ ไม่เจาะแผง ไม่เสียประกัน</li>
+<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D งานเหมาอาคารสูง / ศูนย์ราชการ / มหาวิทยาลัย</strong></a> — ออกเอกสารสเปคและใบกำกับภาษีเต็มรูปแบบ</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกเกาะคานเหล็ก Loading Dock และบัวอาคารขนาดใหญ่ ไม่เป็นสนิม 10+ ปี</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
-<p style="color:#555;line-height:1.8;"><strong>นนทบุรี:</strong> เมืองนนทบุรี, งามวงศ์วาน, แจ้งวัฒนะ, ปากเกร็ด, เมืองทองธานี, รัตนาธิเบศร์, ราชพฤกษ์, บางใหญ่, บางบัวทอง, ไทรน้อย</p>
-<p style="color:#555;line-height:1.8;"><strong>ปทุมธานี:</strong> รังสิต, ฟิวเจอร์พาร์ค, คลองหลวง, ธัญบุรี, ลำลูกกา, สามโคก, นิคมอุตสาหกรรมนวนคร, สวนอุตสาหกรรมบางกะดี, <a href="/bangkok/">กรุงเทพฯ</a></p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการ (100,000.-+)</h2>
+<p style="color:#555;line-height:1.8;"><strong>ปทุมธานี:</strong> นิคมอุตสาหกรรมนวนคร, สวนอุตสาหกรรมบางกะดี, คลองหลวง, ธัญบุรี, รังสิต, ลำลูกกา, ลาดหลุมแก้ว, สามโคก</p>
+<p style="color:#555;line-height:1.8;"><strong>นนทบุรี &amp; ใกล้เคียง:</strong> แจ้งวัฒนะ, ปากเกร็ด, เมืองทองธานี, บางใหญ่, บางบัวทอง, ไทรน้อย, <a href="/bangkok/">กรุงเทพฯ</a>, <a href="/ayutthaya-saraburi/">อยุธยา–สระบุรี</a></p>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก นนทบุรี ปทุมธานี</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — งานโครงการตาข่ายกันนก นนทบุรี ปทุมธานี</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตาข่ายกันนกบ้านจัดสรรหรือคอนโดแถวแจ้งวัฒนะ รังสิต บางใหญ่ ราคาเท่าไหร่?</summary>
-<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. สามารถลองคำนวณงบเบื้องต้นได้ที่ <a href="/bird-net-price/">หน้าตารางราคาและเครื่องคำนวณ</a> หรือส่งรูปทาง LINE เพื่อรับราคาสุทธิฟรีครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในนนทบุรีและปทุมธานี รับติดตาข่ายกันนกบ้านเดี่ยวหรือคอนโดรายห้องไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในพื้นที่นนทบุรีและปทุมธานีรับเฉพาะ<strong>งานโครงการ โรงงาน โกดัง หรืออาคารขนาดใหญ่มูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น สำหรับงานบ้าน/คอนโดรายห้องรับทุกขนาดใน 3 โซนหลัก ขอนแก่น เชียงใหม่ และชลบุรี–ระยองครับ (<a href="/service-areas/">เช็กพื้นที่ให้บริการ</a>)</p>
+</details>
+<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">มีเอกสาร Safety เข้าติดตั้งในนิคมฯ นวนครและบางกะดีครบไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ครบครับ เรามีใบรับรองโรยตัว SAFESIRI ใบ จป.หัวหน้างาน วิศวกร กว. ประกันอุบัติเหตุ และออกใบกำกับภาษีในนามบริษัท รีเช็ค บิ้วดิ้ง จำกัด ครับ</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! ตาข่ายกันนก นนทบุรี-ปทุมธานี</h3>
-<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ นนทบุรี–ปทุมธานี (100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการส่วนกลาง: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -905,35 +937,35 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก สมุทรปราการ บางนา บางพลี — คอนโด บ้าน &amp; โรงงานบางปู รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง สมุทรปราการ บางพลี บางปู (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">ผู้เชี่ยวชาญติดตั้งตาข่ายกันนก HDPE ทนไอทะเล หนามกันนกสแตนเลส SUS304 และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ทั่วสมุทรปราการ บางนา-ตราด บางพลี เทพารักษ์ ศรีนครินทร์ สุขุมวิทสายเก่า และนิคมอุตสาหกรรมบางปู-บางพลี-ลาดกระบัง</p>
+<p class="has-text-align-center">ผู้เชี่ยวชาญติดตั้งตาข่ายกันนก HDPE 2500D ทนไอเค็มทะเล หนามกันนกสแตนเลส SUS304 และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงาน โกดัง คลังสินค้า และอาคารขนาดใหญ่</strong> ในนิคมอุตสาหกรรมบางปู บางพลี บางนา-ตราด เทพารักษ์ กิ่งแก้ว และบางเสาธง (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">บริการป้องกันนกครบวงจรในสมุทรปราการ</h2>
+<h2 style="color:#1B4D5C;">บริการงานโครงการและโรงงานในสมุทรปราการ (100,000 บาทขึ้นไป)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและคลังสินค้าบางพลี-บางปู-บางเสาธง</strong></a> — กันนกเข้าโครงหลังคาโรงงาน ผ่าน Audit GMP/HACCP พร้อมใบ จป. และใบเซอร์โรยตัว</li>
-<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก คอนโดแบริ่ง-ลาซาล-สำโรง-ปากน้ำ</strong></a> — โปร่งแสงไม่บังวิว ติดเสร็จใน 2-4 ชม.</li>
-<li><a href="/pigeon-control-home/"><strong>ตาข่ายกันนก บ้านเดี่ยว-ทาวน์โฮม โซนบางนา-เทพารักษ์-กิ่งแก้ว</strong></a> — ป้องกันนกทำรังใต้หลังคาและโรงจอดรถ</li>
-<li><a href="/service-spikes/"><strong>หนามกันนกสแตนเลส SUS304</strong></a> — ทนไอเค็มโซนบางปู-ปากน้ำ ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและคลังสินค้าบางพลี–บางปู–บางเสาธง</strong></a> — กันนกเข้าโครงหลังคาโรงงาน ผ่าน Audit GMP/HACCP พร้อมใบ จป. และใบเซอร์โรยตัว SAFESIRI</li>
+<li><a href="/service-spikes/"><strong>หนามกันนกสแตนเลส SUS304 แท้</strong></a> — ทนไอเค็มโซนบางปู–ปากน้ำ ไม่เป็นสนิม 10+ ปี เหมาะกับ Loading Dock และคานโครงเหล็ก</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและคลังสินค้า</strong></a> — ระบบคลิปไม่เจาะแผง ป้องกันนกทำรังและกัดสายไฟ DC</li>
+<li><a href="/service-hdpe/"><strong>งานเหมาอาคารสูง โรงพยาบาล และศูนย์กระจายสินค้า</strong></a> — ควบคุมงานโดยวิศวกร กว. ออกใบกำกับภาษีได้</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
-<p style="color:#555;line-height:1.8;">เมืองสมุทรปราการ, ปากน้ำ, สำโรง, แบริ่ง, ลาซาล, บางนา, ศรีนครินทร์, เทพารักษ์, บางพลี, กิ่งแก้ว, บางเสาธง, พระประแดง, พระสมุทรเจดีย์, นิคมฯ บางปู, นิคมฯ บางพลี, <a href="/bangkok/">กรุงเทพฯ</a>, <a href="/chonburi/">ชลบุรี</a></p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการ (100,000.-+)</h2>
+<p style="color:#555;line-height:1.8;">นิคมฯ บางปู, นิคมฯ บางพลี, บางนา-ตราด, กิ่งแก้ว, บางเสาธง, เทพารักษ์, ศรีนครินทร์, ปากน้ำ, พระประแดง, พระสมุทรเจดีย์, <a href="/bangkok/">กรุงเทพฯ</a>, <a href="/chonburi/">ชลบุรี</a></p>
 
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานติดตั้งตาข่ายกันนกโกดังและโรงงานในนิคมฯ บางปูและบางพลีไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับครับ ทีมงานพร้อมเอกสาร Safety ครบชุด ใบ จป.หัวหน้างาน วิศวกร กว. และสามารถนัดติดตั้งช่วงวันหยุดโรงงานได้ครับ</p>
+<p style="margin:8px 0 0;color:#555;">รับครับ ทีมงานพร้อมเอกสาร Safety ครบชุด ใบ จป.หัวหน้างาน วิศวกร กว. และสามารถนัดติดตั้งช่วงวันหยุดโรงงานได้ (เฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป ส่วนงานบ้าน/คอนโดรายห้องรับใน <a href="/chonburi/">ชลบุรี–ศรีราชา–พัทยา–ระยอง</a>, <a href="/khon-kaen/">ขอนแก่น</a> และ <a href="/chiang-mai/">เชียงใหม่</a> ครับ)</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก สมุทรปราการ-บางนา</h3>
-<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ สมุทรปราการ–บางนา (100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการส่วนกลาง: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -1037,36 +1069,36 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก อยุธยา สระบุรี — นิคมฯ โรจนะ ไฮเทค บางปะอิน &amp; บ้านพัก รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง อยุธยา สระบุรี — นิคมฯ โรจนะ ไฮเทค (โครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">ผู้เชี่ยวชาญติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ครอบคลุมจังหวัดพระนครศรีอยุธยาและสระบุรี รองรับทั้งโรงงานอุตสาหกรรมในนิคมฯ โรจนะ ไฮเทค บางปะอิน หนองแค วังน้อย โกดังสินค้า และบ้านจัดสรร ควบคุมงานโดยวิศวกร กว. พร้อมใบรับรอง Safety ครบชุด</p>
+<p class="has-text-align-center">ผู้เชี่ยวชาญติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงานอุตสาหกรรมในนิคมฯ โรจนะ ไฮเทค บางปะอิน หนองแค วังน้อย และคลังสินค้าขนาดใหญ่</strong> (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. พร้อมใบรับรอง Safety ครบชุด รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">บริการป้องกันนกสำหรับโรงงานและที่พักอาศัยในอยุธยา-สระบุรี</h2>
+<h2 style="color:#1B4D5C;">บริการป้องกันนกสำหรับโรงงานและโครงการในอยุธยา–สระบุรี (100,000.-+)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและคลังสินค้า โรจนะ-ไฮเทค-บางปะอิน-หนองแค</strong></a> — ปิดโครงหลังคาและช่องระบายลม ผ่าน Audit GMP/HACCP/BRC ไม่กระทบสายการผลิต</li>
-<li><a href="/pigeon-control-home/"><strong>ตาข่ายกันนก บ้านเดี่ยว-ทาวน์โฮม และโรงจอดรถ</strong></a> — ป้องกันนกพิราบทำรังใต้หลังคาและขี้ใส่รถยนต์</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ปกป้องโซลาร์รูฟท็อปโรงงานและบ้านพัก ระบบคลิปไม่เจาะแผง ไม่เสียประกัน</li>
-<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกเกาะคานเหล็ก ป้ายโรงงาน โบราณสถาน และอาคารพาณิชย์</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานและคลังสินค้า โรจนะ–ไฮเทค–บางปะอิน–หนองแค</strong></a> — ปิดโครงหลังคาและช่องระบายลม ผ่าน Audit GMP/HACCP/BRC ไม่กระทบสายการผลิต</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงาน</strong></a> — ปกป้องแผงโซลาร์โรงงานจากรังนกและสายไฟชำรุด ระบบคลิปไม่เจาะแผง ไม่เสียประกัน</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกเกาะคานเหล็ก ป้ายโรงงาน โครงสร้าง Loading Dock และอาคารขนาดใหญ่</li>
+<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D UV-Stabilized</strong></a> — ทนแดด 6-7 ปี ไม่เปื่อยยุ่ยเป็นขุยปนเปื้อนสินค้า</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
-<p style="color:#555;line-height:1.8;"><strong>อยุธยา:</strong> อ.พระนครศรีอยุธยา, อุทัย (นิคมฯ โรจนะ), บางปะอิน (นิคมฯ ไฮเทค/บางปะอิน), วังน้อย, เสนา, นครหลวง</p>
-<p style="color:#555;line-height:1.8;"><strong>สระบุรี &amp; ใกล้เคียง:</strong> อ.เมืองสระบุรี, หนองแค (นิคมฯ เหมราช/SIL), แก่งคอย, มวกเหล็ก, อ่างทอง, ลพบุรี, <a href="/nonthaburi-pathumthani/">ปทุมธานี-นวนคร</a></p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการ (100,000.-+)</h2>
+<p style="color:#555;line-height:1.8;"><strong>อยุธยา:</strong> อุทัย (นิคมฯ โรจนะ), บางปะอิน (นิคมฯ ไฮเทค/บางปะอิน), วังน้อย, อ.พระนครศรีอยุธยา, นครหลวง</p>
+<p style="color:#555;line-height:1.8;"><strong>สระบุรี &amp; ใกล้เคียง:</strong> หนองแค (นิคมฯ WHA/SIL), แก่งคอย, อ.เมืองสระบุรี, มวกเหล็ก, อ่างทอง, ลพบุรี, <a href="/nonthaburi-pathumthani/">ปทุมธานี–นวนคร</a></p>
 
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">มีเอกสาร Safety และใบเซอร์โรยตัวสำหรับเข้างานโรงงานในนิคมฯ โรจนะและบางปะอินไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">มีครบถ้วนครับ บริษัท รีเช็ค บิ้วดิ้ง จำกัด จดทะเบียนนิติบุคคลถูกต้อง พร้อมใบรับรองโรยตัว SAFESIRI ใบ จป.หัวหน้างาน วิศวกร กว. ประกันอุบัติเหตุ และใบกำกับภาษีเต็มรูปแบบครับ</p>
+<p style="margin:8px 0 0;color:#555;">มีครบถ้วนครับ บริษัท รีเช็ค บิ้วดิ้ง จำกัด จดทะเบียนนิติบุคคลถูกต้อง พร้อมใบรับรองโรยตัว SAFESIRI ใบ จป.หัวหน้างาน วิศวกร กว. ประกันอุบัติเหตุ และใบกำกับภาษีเต็มรูปแบบ (รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไปครับ)</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">นัดสำรวจหน้างานฟรี! ตาข่ายกันนก อยุธยา-สระบุรี</h3>
-<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาเบื้องต้น</a></p>
+<h3 style="color:white;margin:0 0 8px;">นัดวิศวกรสำรวจโรงงาน อยุธยา–สระบุรี (โครงการ 100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการส่วนกลาง: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -1082,34 +1114,34 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก หัวหิน ชะอำ — คอนโดริมทะเล พูลวิลล่า &amp; รีสอร์ท ไม่บังวิว รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงแรม รีสอร์ท งานโครงการ หัวหิน ชะอำ (100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D โปร่งแสงไม่บังวิวทะเล หนามกันนกสแตนเลส SUS304 ทนไอเกลือ และเจลไล่นกพิราบ Non-toxic ในพื้นที่หัวหิน ชะอำ ปราณบุรี เขาตะเกียบ เพชรบุรี และประจวบคีรีขันธ์ เหมาะสำหรับคอนโดตากอากาศ พูลวิลล่า และโรงแรมริมชายหาด รับประกันงานติดตั้ง 3 ปี</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D โปร่งแสงไม่บังวิวทะเล หนามกันนกสแตนเลส SUS304 ทนไอเกลือ และเจลไล่นกใส Non-toxic สำหรับ<strong>โรงแรม รีสอร์ท อาคารพาณิชย์ และงานเหมาคอนโดทั้งโครงการ</strong> ในหัวหิน ชะอำ ปราณบุรี เพชรบุรี และประจวบคีรีขันธ์ (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) รับประกันงานติดตั้ง 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">แก้ปัญหานกพิราบสำหรับคอนโดและรีสอร์ทหัวหิน-ชะอำ</h2>
+<h2 style="color:#1B4D5C;">แก้ปัญหานกพิราบสำหรับโรงแรม รีสอร์ท และงานเหมาโครงการหัวหิน–ชะอำ</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก คอนโดริมทะเลหัวหิน-ชะอำ</strong></a> — สี Transparent Black มองไม่บังวิวทะเล ผ่านกฎนิติบุคคล เหมาะสำหรับห้องพักตากอากาศที่ไม่ได้อยู่ประจำ</li>
-<li><a href="/service-gel/"><strong>เจลไล่นกใสสำหรับโรงแรมและพูลวิลล่า</strong></a> — ไม่ทิ้งคราบ มองไม่เห็นจากด้านนอก รักษาภาพลักษณ์รีสอร์ทหรู</li>
-<li><a href="/service-spikes/"><strong>หนามกันนกสแตนเลส SUS304 แท้</strong></a> — ทนไอทะเลและความชื้นสูง ไม่เป็นสนิม 10+ ปี</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์พูลวิลล่าและบ้านพักตากอากาศ</li>
+<li><a href="/service-gel/"><strong>เจลไล่นกใสสำหรับโรงแรมและรีสอร์ทระดับ 5 ดาว</strong></a> — ไม่ทิ้งคราบ มองไม่เห็นจากด้านนอก รักษาภาพลักษณ์อาคารหรูริมทะเล</li>
+<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE สี Transparent Black (งานเหมาทั้งโครงการ/นิติบุคคล)</strong></a> — โปร่งแสงไม่บังวิวทะเล ทนลมและแดดจัด 6-7 ปี</li>
+<li><a href="/service-spikes/"><strong>หนามกันนกสแตนเลส SUS304 แท้</strong></a> — ทนไอเกลือทะเลและความชื้นสูง ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงแรมและรีสอร์ท</strong></a> — ระบบคลิปไม่เจาะแผง ป้องกันนกทำรังและกัดสายไฟ</li>
 </ul>
 
-<p style="color:#555;line-height:1.8;"><strong>พื้นที่ให้บริการ:</strong> อ.หัวหิน, เขาตะเกียบ, เขาเต่า, ปราณบุรี, อ.ชะอำ, อ.เมืองเพชรบุรี, กุยบุรี, ประจวบคีรีขันธ์, นครปฐม, ราชบุรี</p>
+<p style="color:#555;line-height:1.8;"><strong>พื้นที่รับงานโครงการ (100,000.-+):</strong> อ.หัวหิน, เขาตะเกียบ, เขาเต่า, ปราณบุรี, อ.ชะอำ, อ.เมืองเพชรบุรี, กุยบุรี, ประจวบคีรีขันธ์, นครปฐม, ราชบุรี</p>
 
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">คอนโดตากอากาศหัวหินที่เจ้าของอยู่กรุงเทพฯ นัดช่างเข้าติดตั้งได้ไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">ได้ครับ เราสามารถประสานงานรับกุญแจกับนิติบุคคลหรือผู้ดูแลห้อง พร้อมถ่ายรูปก่อน-หลังติดตั้งส่งรายงานให้เจ้าของห้องตรวจสอบอย่างละเอียดครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในหัวหิน–ชะอำ รับติดตาข่ายกันนกคอนโดรายห้องหรือบ้านพักตากอากาศเดี่ยวไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในพื้นที่หัวหิน–ชะอำรับเฉพาะ<strong>งานโครงการ โรงแรม รีสอร์ท หรือเหมาอาคารทั้งโครงการมูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น (สำหรับงานคอนโดรายห้องและบ้านพักรับทุกขนาดใน 3 โซนหลัก ขอนแก่น เชียงใหม่ และชลบุรี–พัทยา–ระยอง ดูรายละเอียดที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก หัวหิน-ชะอำ</h3>
-<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ หัวหิน–ชะอำ (100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการส่วนกลาง: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a> | <a href="/factory-bird-net/" style="color:#fff;">🏢 ดูมาตรฐานงานโครงการ</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -2746,7 +2778,7 @@ $seo_expansion_posts = array(
 );
 
 // Create new SEO expansion pages; only sync live HTML for our interactive/policy/price tool pages (never overwrite admin-edited pages)
-$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net', 'pigeon-control-home');
+$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net', 'pigeon-control-home', 'factory-bird-net', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'hua-hin-prachuap');
 echo "=== Creating SEO Expansion Landing Pages ===\n";
 foreach ($seo_expansion_pages as $slug => $page_data) {
     $existing = get_page_by_path($slug);
