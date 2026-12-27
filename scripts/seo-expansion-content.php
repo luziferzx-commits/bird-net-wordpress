@@ -91,62 +91,57 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก นครราชสีมา (โคราช) — บริการติดตั้งครบวงจร รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง รีสอร์ท นครราชสีมา โคราช (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">รับติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ในจังหวัดนครราชสีมา (โคราช) ปากช่อง เขาใหญ่ สีคิ้ว ปักธงชัย และเขตอุตสาหกรรมสุรนารี-นวนคร โคราช โดยทีมวิศวกร กว. และช่างมืออาชีพจากภาคอีสาน</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นกใส และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงาน โกดัง รีสอร์ทเขาใหญ่–ปากช่อง โรงพยาบาล และอาคารขนาดใหญ่</strong> ในจังหวัดนครราชสีมาและเขตอุตสาหกรรมสุรนารี–นวนคร โคราช (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:1.5rem 0;">
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🚀 ทีมงานภาคอีสาน เข้าหน้างานไว</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">สำนักงานใหญ่ตั้งอยู่ภาคอีสาน เดินทางสำรวจและติดตั้งในโคราชและปากช่องได้รวดเร็ว</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏭 โรงงานเขตสุรนารี &amp; นวนคร โคราช</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">เอกสาร Safety ครบชุด จป.หัวหน้างาน + ใบเซอร์โรยตัว SAFESIRI รองรับ Audit GMP/HACCP</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏗️ ครบทั้งบ้าน รีสอร์ท และโรงงาน</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">เชี่ยวชาญทั้งคอนโดตัวเมืองโคราช รีสอร์ทเขาใหญ่ โกดังสินค้า และโรงงานเขตอุตสาหกรรมสุรนารี</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏨 รีสอร์ท โรงแรม เขาใหญ่–ปากช่อง</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">งานเหมาโครงการรีสอร์ทและอาคารขนาดใหญ่ด้วยเจลไล่นกใสและตาข่ายสีดำโปร่งแสงไม่เสียทัศนียภาพ</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ รับประกัน 3 ปี ซ่อมฟรี</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">วัสดุเกรดส่งออก HDPE 2500D ทนแดดอีสาน ไม่เปื่อยยุ่ย พร้อมบริการหลังการขายตลอดอายุประกัน</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ รับประกัน 3 ปี ออกใบกำกับภาษีได้</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">นิติบุคคลบริษัท รีเช็ค บิ้วดิ้ง จำกัด รองรับระบบ PO/วางบิล วัสดุ HDPE 2500D ทนแดดอีสาน 6-7 ปี</p>
 </div>
 </div>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">บริการแก้ปัญหานกพิราบในจังหวัดนครราชสีมา</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">บริการป้องกันนกสำหรับงานโครงการในจังหวัดนครราชสีมา (100,000.-+)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE</strong></a> — ป้องกันนกพิราบเข้าใต้หลังคา โรงจอดรถ ระเบียงคอนโด และโกดังเก็บสินค้า 100%</li>
-<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — ป้องกันนกเกาะป้ายร้านค้า อาคารพาณิชย์ ชายคาบ้าน ไม่เป็นสนิมตลอดอายุการใช้งาน</li>
-<li><a href="/service-gel/"><strong>เจลไล่นกพิราบ</strong></a> — สูตรใสไร้สารพิษ เหมาะกับโรงแรม คาเฟ่ และรีสอร์ทโซนเขาใหญ่-ปากช่องที่เน้นความสวยงาม</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์บนหลังคาบ้านและโรงงาน ระบบคลิปไม่เจาะแผง</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงาน โกดัง และคลังสินค้าสุรนารี–นวนคร โคราช</strong></a> — ปิดใต้โครงหลังคาและ Loading Dock ผ่านมาตรฐาน GMP/HACCP</li>
+<li><a href="/service-gel/"><strong>เจลไล่นกใส Non-toxic สำหรับโรงแรมและรีสอร์ทเขาใหญ่–ปากช่อง</strong></a> — ไม่ทิ้งคราบ รักษาภาพลักษณ์โครงการระดับไฮเอนด์</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — ป้องกันนกเกาะคานเหล็ก ป้ายขนาดใหญ่ และโครงหลังคาโรงงาน ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและอาคารพาณิชย์</strong></a> — ระบบคลิปไม่เจาะแผง ป้องกันนกกัดสายไฟ DC</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการในนครราชสีมาและจังหวัดใกล้เคียง</h2>
-<p style="color:#555;line-height:1.8;"><strong>เขตเมืองโคราช:</strong> อ.เมืองนครราชสีมา, จอหอ, หัวทะเล, โคกกรวด, สุรนารี, บ้านใหม่, หนองจะบก, โพธิ์กลาง</p>
-<p style="color:#555;line-height:1.8;"><strong>อำเภอสำคัญ:</strong> ปากช่อง, เขาใหญ่, สูงเนิน (นวนคร โคราช), สีคิ้ว, ปักธงชัย, โชคชัย, พิมาย, บัวใหญ่, ด่านขุนทด</p>
-<p style="color:#555;line-height:1.8;"><strong>จังหวัดใกล้เคียง:</strong> บุรีรัมย์, สุรินทร์, ชัยภูมิ, <a href="/khon-kaen/">ขอนแก่น</a>, สระบุรี</p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการในนครราชสีมาและใกล้เคียง (100,000.-+)</h2>
+<p style="color:#555;line-height:1.8;"><strong>นครราชสีมา:</strong> เขตอุตสาหกรรมสุรนารี, นวนคร โคราช (สูงเนิน), ปากช่อง, เขาใหญ่, อ.เมืองนครราชสีมา, สีคิ้ว, ปักธงชัย, โชคชัย</p>
+<p style="color:#555;line-height:1.8;"><strong>จังหวัดใกล้เคียง:</strong> บุรีรัมย์, สุรินทร์, ชัยภูมิ, <a href="/khon-kaen/">ขอนแก่น (สาขาหลักรับทุกขนาดงาน)</a>, <a href="/ayutthaya-saraburi/">สระบุรี</a></p>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก โคราช</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — งานโครงการตาข่ายกันนก โคราช</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตั้งตาข่ายกันนกในโคราช ราคาเริ่มต้นเท่าไหร่?</summary>
-<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. ขึ้นอยู่กับขนาดพื้นที่และความสูง ส่งรูปหน้างานมาประเมินราคาเบื้องต้นฟรีทาง LINE ก่อนตัดสินใจได้ครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในโคราชรับติดตาข่ายกันนกบ้านเดี่ยวหรือคอนโดรายห้องไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในจังหวัดนครราชสีมาทีมงานรับเฉพาะ<strong>งานโครงการ โรงงาน โกดัง รีสอร์ท หรืออาคารขนาดใหญ่มูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น (งานบ้าน/คอนโดรายห้องรับทุกขนาดใน 3 โซนหลัก ขอนแก่น (+มหาสารคาม), เชียงใหม่ (+ลำพูน) และ ชลบุรี–พัทยา–ระยอง ดูที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับติดตาข่ายกันนกโรงงานในเขตอุตสาหกรรมสุรนารีและนวนคร โคราช ไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับครับ เรามีประสบการณ์ติดตั้งตาข่ายกันนกในโรงงานและโกดังขนาดใหญ่ พร้อมเอกสาร จป. และใบรับรองโรยตัว SAFESIRI ครบถ้วน</p>
-</details>
-<details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">โซนปากช่อง-เขาใหญ่ รับติดตั้งเจลไล่นกหรือกันนกโซลาร์เซลล์ไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับครับ เรามีบริการครบทั้งเจลไล่นกสำหรับรีสอร์ท/บ้านพักตากอากาศ และตาข่ายกันนกใต้แผงโซลาร์เซลล์แบบไม่เจาะแผง</p>
+<p style="margin:8px 0 0;color:#555;">รับครับ เรามีประสบการณ์ติดตั้งตาข่ายกันนกในโรงงานและโกดังขนาดใหญ่ พร้อมเอกสาร จป. วิศวกร กว. และใบรับรองโรยตัว SAFESIRI ครบถ้วนครับ</p>
 </details>
 
 <div style="margin:2.5rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ปรึกษาฟรี! ตาข่ายกันนก โคราช นครราชสีมา</h3>
-<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">โทรสอบถามหรือส่งรูปหน้างานทาง LINE เพื่อประเมินราคาฟรีได้เลย</p>
-<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ โคราช นครราชสีมา (100,000.-+)</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">สำหรับโรงงาน โกดัง รีสอร์ท อาคารใหญ่ — ส่งแบบแปลนหรือรูปหน้างานทาง LINE เพื่อนัดวิศวกรสำรวจฟรี</p>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการอีสาน: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -162,19 +157,19 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก อุดรธานี และภาคอีสานตอนบน — ติดตั้งมืออาชีพ รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง อาคารใหญ่ อุดรธานี (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">รับติดตั้งตาข่ายกันนก HDPE หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ทั่วจังหวัดอุดรธานี หนองคาย หนองบัวลำภู เลย สกลนคร และบึงกาฬ โดยทีมช่างมืออาชีพจากบริษัท รีเช็ค บิ้วดิ้ง จำกัด มีวิศวกร กว. คุมงาน รับประกัน 3 ปี</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นกใส และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงาน โกดัง คลังสินค้า มหาวิทยาลัย โรงพยาบาล และอาคารขนาดใหญ่</strong> ในจังหวัดอุดรธานี หนองคาย สกลนคร และเลย (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:1.5rem 0;">
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">⚡ ใกล้สำนักงานใหญ่ เข้าบริการเร็ว</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">ทีมช่างประจำขอนแก่นเดินทางเข้าพื้นที่อุดรธานีได้สะดวก นัดสำรวจหน้างานและบริการหลังการขายได้ไว</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">⚡ ใกล้สำนักงานใหญ่ขอนแก่น</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">ทีมวิศวกรและช่างประจำภาคอีสานเดินทางสำรวจหน้างานโครงการในอุดรธานีและอีสานตอนบนได้รวดเร็ว</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
 <h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏛️ มาตรฐานงานภาครัฐและเอกชน</h3>
@@ -186,33 +181,32 @@ $seo_expansion_pages = array(
 </div>
 </div>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">บริการป้องกันนกครบวงจรในจังหวัดอุดรธานี</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">บริการป้องกันนกสำหรับงานโครงการในอุดรธานีและอีสานตอนบน (100,000.-+)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D</strong></a> — เหมาะกับระเบียงคอนโด บ้านจัดสรร อาคารพาณิชย์ และคลังสินค้าในอุดรธานี</li>
-<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — ป้องกันนกเกาะขอบปูน บัวอาคาร คานหลังคา ปั๊มน้ำมัน และป้ายโฆษณา</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกพิราบทำรังใต้แผงโซลาร์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน</li>
-<li><a href="/service-gel/"><strong>เจลไล่นกพิราบ Non-toxic</strong></a> — สำหรับโรงแรม โชว์รูม และร้านอาหารที่ต้องการความสวยงาม</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงาน โกดัง โรงสี และศูนย์กระจายสินค้า</strong></a> — ปิดโครงหลังคาและช่องระบายลม ผ่านมาตรฐาน GMP/HACCP</li>
+<li><a href="/service-hdpe/"><strong>งานเหมาอาคารราชการ โรงพยาบาล และมหาวิทยาลัย</strong></a> — พร้อมเอกสาร BOQ และใบรับรองวิศวกร กว.</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกเกาะบัวอาคาร คานหลังคา ป้ายขนาดใหญ่ ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและอาคารใหญ่</strong></a> — ระบบคลิปไม่เจาะแผง ไม่เสียประกันแผงโซลาร์</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการในอุดรธานีและใกล้เคียง</h2>
-<p style="color:#555;line-height:1.8;"><strong>เขตอุดรธานี:</strong> อ.เมืองอุดรธานี, หนองสำโรง, บ้านเลื่อม, หมากแข้ง, กุมภวาปี, บ้านดุง, หนองหาน, เพ็ญ, บ้านผือ, น้ำโสม</p>
-<p style="color:#555;line-height:1.8;"><strong>จังหวัดใกล้เคียง:</strong> หนองคาย, หนองบัวลำภู, สกลนคร, เลย, บึงกาฬ, <a href="/khon-kaen/">ขอนแก่น</a></p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการ (100,000.-+)</h2>
+<p style="color:#555;line-height:1.8;"><strong>อุดรธานี &amp; อีสานตอนบน:</strong> อ.เมืองอุดรธานี, นิคมอุตสาหกรรมอุดรธานี, กุมภวาปี, หนองหาน, หนองคาย, หนองบัวลำภู, สกลนคร, เลย, บึงกาฬ, <a href="/khon-kaen/">ขอนแก่น (สาขาหลักรับทุกขนาดงาน)</a></p>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก อุดรธานี</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — งานโครงการตาข่ายกันนก อุดรธานี</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดตั้งตาข่ายกันนกในอุดรธานีคิดราคาอย่างไร?</summary>
-<p style="margin:8px 0 0;color:#555;">ราคาเริ่มต้น 350 บาท/ตร.ม. สามารถส่งรูปและขนาดพื้นที่เบื้องต้นมาทาง LINE เพื่อประเมินราคาฟรีได้ทันทีครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในอุดรธานีรับติดตาข่ายกันนกบ้านพักหรือคอนโดรายห้องไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในจังหวัดอุดรธานี หนองคาย สกลนคร และเลย ทีมงานรับเฉพาะ<strong>งานโครงการ โรงงาน โกดัง อาคารราชการ หรือเหมาอาคารมูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น (งานบ้าน/คอนโดรายห้องรับทุกขนาดใน <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี–พัทยา–ระยอง</a> ดูที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานติดตั้งในจังหวัดหนองคาย สกลนคร และเลย ด้วยไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับครับ เราให้บริการทั่วภาคอีสานตอนบน ทั้งบ้านพัก คอนโด โรงแรม อาคารราชการ และโรงงานอุตสาหกรรม</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รองรับงานจัดซื้อจัดจ้างภาครัฐ โรงพยาบาล และนิคมอุตสาหกรรมอุดรธานีไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">รองรับเต็มรูปแบบครับ บริษัท รีเช็ค บิ้วดิ้ง จำกัด จดทะเบียนนิติบุคคลถูกต้อง พร้อมเอกสาร Safety, จป.หัวหน้างาน, วิศวกร กว. และใบกำกับภาษีครับ</p>
 </details>
 
 <div style="margin:2.5rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ปรึกษาฟรี! ประเมินราคาตาข่ายกันนก อุดรธานี</h3>
-<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">ส่งรูปหน้างานทาง LINE หรือโทรคุยกับทีมวิศวกรได้เลยครับ</p>
-<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/contact/" style="color:#fff;">📋 ขอใบเสนอราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ อุดรธานี–อีสานตอนบน (100,000.-+)</h3>
+<p style="color:#ddd;margin:0 0 16px;font-size:0.92rem;">สำหรับโรงงาน โกดัง มหาวิทยาลัย โรงพยาบาล — ส่งแบบแปลนหรือรูปหน้างานทาง LINE เพื่อประเมินราคาฟรี</p>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการอีสาน: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -834,11 +828,11 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก ภูเก็ต และภาคใต้ — วัสดุทนไอทะเล ไม่เป็นสนิม รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงแรม รีสอร์ท งานโครงการ ภูเก็ต ภาคใต้ (100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ สำหรับโรงแรม รีสอร์ท พูลวิลล่า คอนโด และโรงงานในจังหวัดภูเก็ต สุราษฎร์ธานี หาดใหญ่ สงขลา กระบี่ และพังงา ออกแบบให้ทนลมมรสุมและไอเกลือทะเลโดยเฉพาะ</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นกใส และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงแรม รีสอร์ท อาคารขนาดใหญ่ และโรงงาน</strong> ในภูเก็ต สุราษฎร์ธานี (สมุย) กระบี่ พังงา และหาดใหญ่–สงขลา (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ออกแบบทนลมมรสุมและไอเกลือทะเลโดยเฉพาะ รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
@@ -849,29 +843,29 @@ $seo_expansion_pages = array(
 <p style="margin:0;font-size:0.9rem;color:#555;">ใช้อุปกรณ์ยึดและหนามกันนกเกรด SUS304 แท้ พร้อมตาข่าย HDPE UV-Stabilized อายุ 6-7 ปี เหมาะกับสภาพอากาศภาคใต้</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏨 งานโรงแรม รีสอร์ท &amp; พูลวิลล่า</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">เลือกใช้เจลไล่นกใสหรือตาข่ายสี Transparent Black ที่ไม่รบกวนวิวทะเลและภาพลักษณ์รีสอร์ทระดับ 5 ดาว</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🏨 งานเหมาโรงแรม &amp; รีสอร์ทระดับ 5 ดาว</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">เลือกใช้เจลไล่นกใสหรือตาข่ายสี Transparent Black ที่ไม่รบกวนวิวทะเลและภาพลักษณ์โครงการรีสอร์ท</p>
 </div>
 <div style="background:#f8f9fa;padding:1.25rem;border-radius:12px;border-left:4px solid #E8792E;">
-<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ ทีมวิศวกร กว. คุมงานทั่วประเทศ</h3>
-<p style="margin:0;font-size:0.9rem;color:#555;">จดทะเบียนนิติบุคคลถูกต้อง ออกใบกำกับภาษี รับประกันงานติดตั้ง 3 ปี</p>
+<h3 style="margin:0 0 8px;color:#1B4D5C;font-size:1rem;">🛡️ ทีมวิศวกร กว. คุมงานโครงการ</h3>
+<p style="margin:0;font-size:0.9rem;color:#555;">จดทะเบียนนิติบุคคลถูกต้อง ออกใบกำกับภาษี รองรับ PO/วางบิล และรับประกันงานติดตั้ง 3 ปี</p>
 </div>
 </div>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการในภูเก็ตและภาคใต้</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการในภูเก็ตและภาคใต้ (100,000.-+)</h2>
 <p style="color:#555;line-height:1.8;"><strong>จังหวัดภูเก็ต:</strong> เมืองภูเก็ต, ป่าตอง, กะตะ, กะรน, กมลา, บางเทา, เชิงทะเล, ถลาง, กะทู้, ราไวย์</p>
 <p style="color:#555;line-height:1.8;"><strong>ภาคใต้ตอนบน-ล่าง:</strong> พังงา (เขาหลัก), กระบี่, สุราษฎร์ธานี (เกาะสมุย), นครศรีธรรมราช, สงขลา (หาดใหญ่), ชุมพร, ตรัง</p>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — ตาข่ายกันนก ภูเก็ตและภาคใต้</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">คำถามที่พบบ่อย — งานโครงการตาข่ายกันนก ภูเก็ตและภาคใต้</h2>
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับงานโรงแรม รีสอร์ท หรือคอนโดในภูเก็ตและสมุยไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับครับ ทีมงานเดินทางให้บริการทั่วประเทศ รองรับทั้งงานโครงการโรงแรม รีสอร์ท อาคารพาณิชย์ และโรงงานอุตสาหกรรมในภาคใต้ครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในภูเก็ตและภาคใต้ รับงานโรงแรม รีสอร์ท หรือคอนโดรายห้องไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ในภูเก็ตและภาคใต้ทีมงานรับเฉพาะ<strong>งานโครงการ โรงแรม รีสอร์ท โรงงาน หรือเหมาอาคารทั้งโครงการมูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น ไม่ได้รับงานคอนโดรายห้องหรือบ้านเดี่ยวทั่วไปครับ (งานรายย่อยรับทุกขนาดใน 3 โซนหลัก ขอนแก่น เชียงใหม่ และชลบุรี–พัทยา–ระยอง ดูที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคาฟรี! ตาข่ายกันนก ภูเก็ต-ภาคใต้</h3>
-<a href="tel:0889514924" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 088-951-4924</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาเบื้องต้น</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ ภูเก็ต–ภาคใต้ (100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการส่วนกลาง: <a href="tel:0889514924" style="color:#fde68a;font-weight:600;">088-951-4924</a> | <a href="/factory-bird-net/" style="color:#fff;">🏢 ดูมาตรฐานงานโครงการ</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -981,36 +975,35 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก พิษณุโลก และภาคเหนือตอนล่าง — บริการไล่นกพิราบ รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง อาคารใหญ่ พิษณุโลก (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ในจังหวัดพิษณุโลก สุโขทัย พิจิตร อุตรดิตถ์ กำแพงเพชร เพชรบูรณ์ และนครสวรรค์ โดยทีมช่างมืออาชีพจากภาคเหนือและวิศวกร กว. คุมงาน รับประกัน 3 ปี</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นกใส และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงาน โกดัง โรงพยาบาล มหาวิทยาลัย และอาคารราชการขนาดใหญ่</strong> ในจังหวัดพิษณุโลก นครสวรรค์ สุโขทัย พิจิตร อุตรดิตถ์ กำแพงเพชร และเพชรบูรณ์ (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">บริการป้องกันนกครบวงจรในพิษณุโลกและจังหวัดใกล้เคียง</h2>
+<h2 style="color:#1B4D5C;">บริการป้องกันนกสำหรับงานโครงการในพิษณุโลกและภาคเหนือตอนล่าง (100,000.-+)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D</strong></a> — เหมาะกับคอนโด หอพักรอบมหาวิทยาลัยนเรศวร อาคารพาณิชย์ และโกดังสินค้า</li>
-<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกพิราบเกาะชายคา ป้ายร้าน ขอบหน้าต่าง และปั๊มน้ำมัน ไม่เป็นสนิม 10+ ปี</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์ ระบบคลิปไม่เจาะแผง ไม่เสียประกัน</li>
-<li><a href="/service-gel/"><strong>เจลไล่นกพิราบ Non-toxic</strong></a> — สำหรับโรงแรม โรงพยาบาล วัด และอาคารที่เน้นความสวยงาม</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงาน โกดัง โรงสี และคลังสินค้า</strong></a> — ปิดใต้โครงหลังคาและช่องระบายลม ผ่านมาตรฐาน GMP/HACCP</li>
+<li><a href="/service-hdpe/"><strong>งานเหมาอาคารมหาวิทยาลัย โรงพยาบาล และหน่วยงานราชการ</strong></a> — ออกเอกสารสเปค BOQ และใบกำกับภาษีเต็มรูปแบบ</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกเกาะบัวอาคาร คานหลังคา และโครงสร้างขนาดใหญ่ ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและอาคารใหญ่</strong></a> — ระบบคลิปไม่เจาะแผง ไม่เสียประกันแผงโซลาร์</li>
 </ul>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่ให้บริการ</h2>
-<p style="color:#555;line-height:1.8;"><strong>พิษณุโลก:</strong> อ.เมืองพิษณุโลก, ท่าโพธิ์ (โซน ม.นเรศวร), อรัญญิก, หัวรอ, วังทอง, พรหมพิราม, บางระกำ</p>
-<p style="color:#555;line-height:1.8;"><strong>ภาคเหนือตอนล่าง:</strong> สุโขทัย, พิจิตร, อุตรดิตถ์, กำแพงเพชร, เพชรบูรณ์, นครสวรรค์, <a href="/chiang-mai/">เชียงใหม่</a></p>
+<h2 style="color:#1B4D5C;margin-top:2rem;">พื้นที่รับงานโครงการ (100,000.-+)</h2>
+<p style="color:#555;line-height:1.8;"><strong>พิษณุโลก &amp; ภาคเหนือตอนล่าง:</strong> อ.เมืองพิษณุโลก, วังทอง, พรหมพิราม, สุโขทัย, พิจิตร, อุตรดิตถ์, กำแพงเพชร, เพชรบูรณ์, นครสวรรค์, <a href="/chiang-mai/">เชียงใหม่ (สาขาหลักรับทุกขนาดงาน)</a></p>
 
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ทีมช่างเข้าติดตั้งในจังหวัดพิษณุโลกและนครสวรรค์ได้จริงไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">ได้ครับ เรามีทีมช่างให้บริการครอบคลุมทั้งภาคเหนือและภาคอีสาน สามารถนัดสำรวจและเข้าติดตั้งในพิษณุโลกและจังหวัดใกล้เคียงได้โดยตรง พร้อมรับประกัน 3 ปีครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในพิษณุโลกและนครสวรรค์รับติดตาข่ายกันนกบ้านเดี่ยวหรือหอพักขนาดเล็กไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในพื้นที่พิษณุโลกและภาคเหนือตอนล่างทีมงานรับเฉพาะ<strong>งานโครงการ โรงงาน โกดัง อาคารราชการ หรือเหมาอาคารมูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น (งานบ้าน/คอนโดรายห้องรับทุกขนาดใน <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a>, <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a> และ <a href="/chonburi/">ชลบุรี–พัทยา–ระยอง</a> ดูที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ปรึกษาฟรี! ตาข่ายกันนก พิษณุโลก-ภาคเหนือตอนล่าง</h3>
-<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 093-641-5623</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ พิษณุโลก–ภาคเหนือตอนล่าง (100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการภาคเหนือ: <a href="tel:0936415623" style="color:#fde68a;font-weight:600;">093-641-5623</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -1157,34 +1150,34 @@ $seo_expansion_pages = array(
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก อุบลราชธานี และภาคอีสานใต้ — ติดตั้งครบวงจร รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก โรงงาน โกดัง อาคารใหญ่ อุบลราชธานี (งานโครงการ 100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D ทนแดดจัด หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ทั่วจังหวัดอุบลราชธานี วารินชำราบ ศรีสะเกษ สุรินทร์ บุรีรัมย์ ยโสธร และอำนาจเจริญ โดยทีมวิศวกร กว. ประจำภาคอีสาน รับประกันงานติดตั้ง 3 ปี</p>
+<p class="has-text-align-center">รับเหมาติดตั้งตาข่ายกันนก HDPE 2500D ทนแดดจัด หนามกันนกสแตนเลส SUS304 เจลไล่นกใส และตาข่ายกันนกโซลาร์รูฟท็อป สำหรับ<strong>โรงงาน โกดัง โรงสี โรงพยาบาล มหาวิทยาลัย และอาคารขนาดใหญ่</strong> ในจังหวัดอุบลราชธานี ศรีสะเกษ สุรินทร์ บุรีรัมย์ ยโสธร และอำนาจเจริญ (<strong>รับเฉพาะงานโครงการมูลค่า 100,000 บาทขึ้นไป</strong>) ควบคุมงานโดยวิศวกร กว. รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">บริการป้องกันนกพิราบครบวงจรในอุบลราชธานีและอีสานใต้</h2>
+<h2 style="color:#1B4D5C;">บริการป้องกันนกสำหรับงานโครงการในอุบลราชธานีและอีสานใต้ (100,000.-+)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D UV-Stabilized</strong></a> — ทนแดดร้อนภาคอีสานได้ 6-7 ปี เหมาะกับบ้าน คอนโด หอพัก อาคารพาณิชย์ และโกดังสินค้า</li>
-<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — เหมาะกับปั๊มน้ำมัน โชว์รูม อาคารราชการ และวัด ไม่เป็นสนิม 10+ ปี</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังและกัดสายไฟใต้แผงโซลาร์ ระบบคลิปไม่เจาะแผง</li>
-<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงาน โกดัง โรงสี และคลังสินค้า</strong></a> — ทีม Safety ครบชุด ออกใบกำกับภาษีได้</li>
+<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงาน โกดัง โรงสี และคลังสินค้า</strong></a> — ทีม Safety ครบชุด ผ่านมาตรฐาน GMP/HACCP ออกใบกำกับภาษีได้</li>
+<li><a href="/service-hdpe/"><strong>ตาข่ายกันนก HDPE 2500D UV-Stabilized งานเหมาอาคารขนาดใหญ่</strong></a> — ทนแดดร้อนภาคอีสานได้ 6-7 ปี เหมาะกับโรงพยาบาล มหาวิทยาลัย และศูนย์ราชการ</li>
+<li><a href="/service-spikes/"><strong>หนามกันนก สแตนเลส SUS304</strong></a> — กันนกเกาะโครงหลังคา โชว์รูม อาคารราชการ และวัด ไม่เป็นสนิม 10+ ปี</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกโซลาร์รูฟท็อปโรงงานและอาคารใหญ่</strong></a> — ป้องกันนกทำรังและกัดสายไฟใต้แผงโซลาร์ ระบบคลิปไม่เจาะแผง</li>
 </ul>
 
-<p style="color:#555;line-height:1.8;"><strong>พื้นที่ให้บริการภาคอีสานใต้:</strong> อ.เมืองอุบลราชธานี, วารินชำราบ, เดชอุดม, พิบูลมังสาหาร, ศรีสะเกษ, ยโสธร, อำนาจเจริญ, สุรินทร์, บุรีรัมย์, <a href="/korat/">นครราชสีมา</a>, <a href="/khon-kaen/">ขอนแก่น</a></p>
+<p style="color:#555;line-height:1.8;"><strong>พื้นที่รับงานโครงการภาคอีสานใต้ (100,000.-+):</strong> อ.เมืองอุบลราชธานี, วารินชำราบ, เดชอุดม, ศรีสะเกษ, ยโสธร, อำนาจเจริญ, สุรินทร์, บุรีรัมย์, <a href="/korat/">นครราชสีมา</a>, <a href="/khon-kaen/">ขอนแก่น (สาขาหลักรับทุกขนาดงาน)</a></p>
 
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับติดตั้งตาข่ายกันนกในจังหวัดอุบลราชธานี บุรีรัมย์ และสุรินทร์ มีรับประกันไหม?</summary>
-<p style="margin:8px 0 0;color:#555;">รับประกันงานติดตั้ง 3 ปีเต็มเหมือนทุกพื้นที่ครับ หากตาข่ายหลุด หย่อน หรือนกกลับมาในระยะประกัน ทีมช่างภาคอีสานเข้าดูแลซ่อมแซมฟรีครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ในอุบลราชธานี ศรีสะเกษ สุรินทร์ บุรีรัมย์ รับติดตาข่ายกันนกบ้านหรือคอนโดรายห้องไหม?</summary>
+<p style="margin:8px 0 0;color:#555;">ต้องขออภัยครับ ในโซนอีสานใต้ทีมงานรับเฉพาะ<strong>งานโครงการ โรงงาน โกดัง โรงพยาบาล หรือเหมาอาคารมูลค่า 100,000 บาทขึ้นไป</strong>เท่านั้น พร้อมรับประกันงานติดตั้ง 3 ปีเต็ม (งานบ้าน/คอนโดรายห้องรับทุกขนาดใน <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a>, <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> และ <a href="/chonburi/">ชลบุรี–พัทยา–ระยอง</a> ดูที่ <a href="/service-areas/">พื้นที่ให้บริการ</a>)</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ปรึกษาฟรี! ตาข่ายกันนก อุบลราชธานี-อีสานใต้</h3>
-<a href="tel:0629964994" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 062-996-4994</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ขอใบเสนอราคางานโครงการ อุบลราชธานี–อีสานใต้ (100,000.-+)</h3>
+<a href="https://line.me/ti/p/~phanupong_oil" style="display:inline-block;background:#047857;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">💬 ส่งแบบ/รูปโครงการทาง LINE: phanupong_oil</a>
+<p style="margin-top:12px;color:#e2e8f0;font-size:0.9rem;">ฝ่ายโครงการอีสาน: <a href="tel:0629964994" style="color:#fde68a;font-weight:600;">062-996-4994</a> | <a href="/factory-bird-net/" style="color:#fff;">🏭 ดูมาตรฐานงานโรงงาน</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -1194,40 +1187,40 @@ $seo_expansion_pages = array(
     'chiang-rai-lamphun' => array(
         'title' => 'ตาข่ายกันนก เชียงราย ลำพูน ลำปาง',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนก เชียงราย ลำพูน ลำปาง ไล่นกพิราบ นิคมฯ ภาคเหนือ | Birds Go Away',
-            'desc'  => 'บริการติดตั้งตาข่ายกันนก เชียงราย ลำพูน ลำปาง พะเยา แพร่ น่าน ไล่นกพิราบ คอนโด บ้าน รีสอร์ท โรงงานนิคมฯ ภาคเหนือ ลำพูน ทีมช่างภาคเหนือรับประกัน 3 ปี โทร 093-641-5623',
-            'focus' => 'ตาข่ายกันนก เชียงราย ลำพูน',
+            'title' => 'ตาข่ายกันนก ลำพูน (รับทุกขนาด) & งานโครงการ เชียงราย ลำปาง (100,000.-+) | Birds Go Away',
+            'desc'  => 'บริการติดตั้งตาข่ายกันนก ลำพูน นิคมฯ ภาคเหนือ (รับทุกขนาดงานจากสาขาเชียงใหม่) และรับงานโครงการโรงงาน รีสอร์ท มหาวิทยาลัย ในเชียงราย ลำปาง พะเยา แพร่ น่าน (มูลค่า 100,000.-+) โทร 093-641-5623',
+            'focus' => 'ตาข่ายกันนก ลำพูน เชียงราย',
         ),
         'content' => '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก เชียงราย ลำพูน ลำปาง — ทีมช่างภาคเหนือ รับประกัน 3 ปี</h1>
+<h1 class="has-text-align-center wp-block-heading">ตาข่ายกันนก ลำพูน (รับทุกขนาด) &amp; งานโครงการ เชียงราย–ลำปาง (100,000.-+)</h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">บริการรับติดตั้งตาข่ายกันนก HDPE 2500D หนามกันนกสแตนเลส SUS304 เจลไล่นก และตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ครอบคลุมจังหวัดเชียงราย ลำพูน (รวมนิคมอุตสาหกรรมภาคเหนือ) ลำปาง พะเยา แพร่ และน่าน โดยทีมช่างประจำภาคเหนือจากสาขาเชียงใหม่ เข้าหน้างานไว รับประกัน 3 ปี</p>
+<p class="has-text-align-center">ทีมช่างประจำภาคเหนือจาก<a href="/chiang-mai/">สาขาเชียงใหม่</a> ให้บริการติดตั้งตาข่ายกันนก HDPE 2500D หนามสแตนเลส SUS304 และกันนกโซลาร์เซลล์ <strong>รับทุกขนาดงาน (บ้าน คอนโด หอพัก โรงงาน) ในจังหวัดลำพูนและนิคมฯ ภาคเหนือ</strong> ส่วนจังหวัด<strong>เชียงราย ลำปาง พะเยา แพร่ และน่าน รับเฉพาะงานโครงการโรงงาน โกดัง โรงแรม มหาวิทยาลัย มูลค่า 100,000 บาทขึ้นไป</strong> รับประกัน 3 ปี</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
 <div style="max-width:860px;margin:2rem auto;">
-<h2 style="color:#1B4D5C;">บริการป้องกันนกครบวงจรในเชียงราย ลำพูน และลำปาง</h2>
+<h2 style="color:#1B4D5C;">ขอบเขตบริการภาคเหนือตอนบน (แบ่งตามพื้นที่ชัดเจน)</h2>
 <ul style="color:#555;line-height:1.9;">
-<li><a href="/factory-bird-net/"><strong>ตาข่ายกันนก โรงงานนิคมอุตสาหกรรมภาคเหนือ (ลำพูน) และโกดัง</strong></a> — รองรับมาตรฐาน GMP/HACCP พร้อมใบรับรอง Safety และ จป.</li>
-<li><a href="/condo-bird-net/"><strong>ตาข่ายกันนก คอนโด หอพัก รอบ ม.แม่ฟ้าหลวง และตัวเมืองเชียงราย</strong></a> — สีดำโปร่งแสง ไม่บังวิว ติดตั้งรวดเร็ว</li>
-<li><a href="/service-gel/"><strong>เจลไล่นกสำหรับรีสอร์ท คาเฟ่ และโรงแรมเชียงราย-ลำปาง</strong></a> — ใสไร้สารพิษ ไม่ทำลายความสวยงามของอาคาร</li>
-<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ป้องกันนกทำรังใต้แผงโซลาร์ ระบบคลิปไม่เจาะแผง</li>
+<li><a href="/lamphun/"><strong>ลำพูน &amp; นิคมอุตสาหกรรมภาคเหนือ (รับงานทุกขนาด ไม่มีขั้นต่ำ)</strong></a> — รับติดตั้งทั้งบ้านเดี่ยว ทาวน์โฮม หอพัก และโรงงานในนิคมฯ ภาคเหนือ ผ่าน Audit GMP/HACCP</li>
+<li><a href="/factory-bird-net/"><strong>เชียงราย ลำปาง พะเยา แพร่ น่าน (เฉพาะงานโครงการ 100,000 บาทขึ้นไป)</strong></a> — รับเหมางานโรงงาน โกดัง โรงแรม รีสอร์ท มหาวิทยาลัย และอาคารขนาดใหญ่ พร้อมเอกสาร Safety ครบชุด</li>
+<li><a href="/service-gel/"><strong>เจลไล่นกใสสำหรับโรงแรมและรีสอร์ทโครงการใหญ่</strong></a> — ไม่ทิ้งคราบ รักษาภาพลักษณ์อาคาร</li>
+<li><a href="/service-solar/"><strong>ตาข่ายกันนกใต้แผงโซล่าร์เซลล์</strong></a> — ระบบคลิปไม่เจาะแผง ไม่เสียประกันแผงโซลาร์</li>
 </ul>
 
-<p style="color:#555;line-height:1.8;"><strong>พื้นที่ให้บริการภาคเหนือตอนบน:</strong> อ.เมืองเชียงราย, แม่สาย, เชียงแสน, แม่จัน (โซน มฟล.), อ.เมืองลำพูน, นิคมฯ ภาคเหนือ, อ.เมืองลำปาง, พะเยา, แพร่, น่าน, <a href="/chiang-mai/">เชียงใหม่</a></p>
+<p style="color:#555;line-height:1.8;"><strong>รับทุกขนาดงาน:</strong> <a href="/chiang-mai/">เชียงใหม่ทุกอำเภอ</a> และ <a href="/lamphun/">ลำพูน (เมืองลำพูน / นิคมฯ ภาคเหนือ / บ้านธิ / ป่าซาง)</a><br><strong>เฉพาะงานโครงการ 100,000.-+:</strong> เชียงราย, ลำปาง, พะเยา, แพร่, น่าน (<a href="/service-areas/">ดูเงื่อนไขพื้นที่ให้บริการ</a>)</p>
 
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
-<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ทีมงานประจำเชียงใหม่เดินทางไปติดตั้งที่ลำพูน ลำปาง และเชียงรายได้เร็วแค่ไหน?</summary>
-<p style="margin:8px 0 0;color:#555;">ลำพูนอยู่ติดเชียงใหม่สามารถเข้าสำรวจและติดตั้งได้ภายใน 1-2 วัน ส่วนลำปางและเชียงรายสามารถนัดคิวเข้าพื้นที่ได้ทุกสัปดาห์โดยไม่ต้องรอทีมจากกรุงเทพฯ ครับ</p>
+<summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ลำพูนกับเชียงราย–ลำปาง มีเงื่อนไขขั้นต่ำต่างกันอย่างไร?</summary>
+<p style="margin:8px 0 0;color:#555;"><strong>ลำพูน</strong>อยู่ติดสาขาเชียงใหม่จึงรับงานทุกขนาด (บ้าน คอนโด หอพัก โรงงาน ไม่มีขั้นต่ำ) เข้าติดตั้งได้ภายใน 1–2 วัน ส่วน<strong>เชียงราย ลำปาง พะเยา แพร่ น่าน</strong>รับเฉพาะงานโครงการ โรงงาน รีสอร์ท หรือเหมาอาคารมูลค่า 100,000 บาทขึ้นไปครับ</p>
 </details>
 
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
-<h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! ตาข่ายกันนก เชียงราย-ลำพูน-ลำปาง</h3>
-<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรเลย 093-641-5623</a>
-<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#06C755;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
+<h3 style="color:white;margin:0 0 8px;">ประเมินราคาฟรี! สาขาเชียงใหม่–ลำพูน &amp; งานโครงการภาคเหนือ</h3>
+<a href="tel:0936415623" style="display:inline-block;background:#E8792E;color:white;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:600;font-size:1.05rem;">📞 โทรสาขาภาคเหนือ 093-641-5623</a>
+<p style="margin-top:12px;"><a href="https://line.me/ti/p/~phanupong_oil" style="color:#4ade80;font-weight:600;font-size:1rem;">💬 แอดไลน์ phanupong_oil</a> | <a href="/bird-net-price/" style="color:#fff;">🧮 คำนวณราคาฟรี</a></p>
 </div>
 </div>
 <!-- /wp:html -->',
@@ -2778,7 +2771,7 @@ $seo_expansion_posts = array(
 );
 
 // Create new SEO expansion pages; only sync live HTML for our interactive/policy/price tool pages (never overwrite admin-edited pages)
-$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net', 'pigeon-control-home', 'factory-bird-net', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'hua-hin-prachuap');
+$sync_content_slugs = array('bird-net-price', 'service-areas', 'condo-bird-net', 'pigeon-control-home', 'factory-bird-net', 'bangkok', 'nonthaburi-pathumthani', 'samut-prakan', 'ayutthaya-saraburi', 'hua-hin-prachuap', 'korat', 'udon-thani', 'phuket', 'phitsanulok', 'ubon-ratchathani', 'chiang-rai-lamphun');
 echo "=== Creating SEO Expansion Landing Pages ===\n";
 foreach ($seo_expansion_pages as $slug => $page_data) {
     $existing = get_page_by_path($slug);
