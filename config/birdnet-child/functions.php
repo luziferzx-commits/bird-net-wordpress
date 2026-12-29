@@ -1674,7 +1674,7 @@ function birdnet_llms_txt() {
     echo "- [ศรีราชา บางแสน แหลมฉบัง (รับงานทุกขนาด)]({$site}/sriracha/)\n";
     echo "- [พัทยา จอมเทียน คอนโดริมทะเล]({$site}/pattaya/)\n";
     echo "- [ระยอง นิคมฯ EEC]({$site}/rayong/)\n";
-    echo "- [หัวหิน ชะอำ เพชรบุรี คอนโดริมทะเล]({$site}/hua-hin-prachuap/)\n";
+    echo "- [หัวหิน ชะอำ เพชรบุรี โรงแรม รีสอร์ท (งานโครงการ 100,000.-+)]({$site}/hua-hin-prachuap/)\n";
     echo "- [นครราชสีมา โคราช ปากช่อง]({$site}/korat/)\n";
     echo "- [อุดรธานี หนองคาย อีสานตอนบน]({$site}/udon-thani/)\n";
     echo "- [มหาสารคาม ร้อยเอ็ด กาฬสินธุ์]({$site}/maha-sarakham/)\n";
@@ -2884,6 +2884,71 @@ function birdnet_price_calculator_js() {
     <?php
 }
 add_action('wp_footer', 'birdnet_price_calculator_js');
+
+// Technical SEO (Round 25): Fix broken /author/ 404 on CLI-created posts & eliminate internal 301 redirect links
+function birdnet_fix_author_link($link, $author_id, $author_nicename) {
+    $target = birdnet_is_english() ? '/en/about/' : '/about/';
+    return home_url($target);
+}
+add_filter('author_link', 'birdnet_fix_author_link', 20, 3);
+
+function birdnet_fix_empty_author_name($display_name) {
+    if (trim((string) $display_name) === '') {
+        return birdnet_is_english() ? 'Birds Go Away Engineering Team' : 'ทีมวิศวกร Birds Go Away';
+    }
+    return $display_name;
+}
+add_filter('the_author', 'birdnet_fix_empty_author_name', 20);
+
+function birdnet_redirect_bare_author_404() {
+    if (empty($_SERVER['REQUEST_URI'])) return;
+    $path = strtok($_SERVER['REQUEST_URI'], '?');
+    if ($path === '/author' || $path === '/author/') {
+        wp_redirect(home_url('/about/'), 301);
+        exit;
+    }
+}
+add_action('template_redirect', 'birdnet_redirect_bare_author_404', 2);
+
+function birdnet_normalize_internal_301_links($html) {
+    if (!is_string($html) || $html === '') return $html;
+    $site = rtrim(home_url('/'), '/');
+    $replacements = array(
+        'href="/contact"'        => 'href="/contact/"',
+        "href='/contact'"        => "href='/contact/'",
+        'href="/portfolio"'      => 'href="/portfolio/"',
+        "href='/portfolio'"      => "href='/portfolio/'",
+        'href="/services"'       => 'href="/services/"',
+        "href='/services'"       => "href='/services/'",
+        'href="/en/contact"'     => 'href="/en/contact/"',
+        "href='/en/contact'"     => "href='/en/contact/'",
+        'href="/en/portfolio"'   => 'href="/en/portfolio/"',
+        "href='/en/portfolio'"   => "href='/en/portfolio/'",
+        'href="/en/services"'    => 'href="/en/services/"',
+        "href='/en/services'"    => "href='/en/services/'",
+        'href="/en/"'            => 'href="/en/home/"',
+        "href='/en/'"            => "href='/en/home/'",
+        'href="' . $site . '/en/"' => 'href="' . $site . '/en/home/"',
+        "href='" . $site . "/en/'" => "href='" . $site . "/en/home/'",
+        'href="' . $site . '/2026/05/15/bird-net-pricing-guide/"' => 'href="' . $site . '/bird-net-pricing-guide/"',
+        "href='" . $site . "/2026/05/15/bird-net-pricing-guide/'" => "href='" . $site . "/bird-net-pricing-guide/'",
+        'href="/2026/05/15/bird-net-pricing-guide/"'              => 'href="/bird-net-pricing-guide/"',
+    );
+    return strtr($html, $replacements);
+}
+add_filter('the_content', 'birdnet_normalize_internal_301_links', 25);
+add_filter('wp_nav_menu_items', 'birdnet_normalize_internal_301_links', 25);
+
+function birdnet_fix_nav_en_redirect($atts) {
+    if (!empty($atts['href'])) {
+        $site = rtrim(home_url('/'), '/');
+        if ($atts['href'] === $site . '/en/' || $atts['href'] === '/en/') {
+            $atts['href'] = $site . '/en/home/';
+        }
+    }
+    return $atts;
+}
+add_filter('nav_menu_link_attributes', 'birdnet_fix_nav_en_redirect', 25);
 
 // Facebook Auto Poster
 require_once get_stylesheet_directory() . '/facebook-auto-poster.php';
