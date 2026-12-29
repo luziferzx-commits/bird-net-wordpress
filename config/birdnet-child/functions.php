@@ -1768,6 +1768,19 @@ function birdnet_captions_vtt_endpoint() {
 }
 add_action('template_redirect', 'birdnet_captions_vtt_endpoint', 1);
 
+// Google Search Console: Permanent HTML verification file (survives ephemeral Railway container redeploys)
+function birdnet_gsc_verification_endpoint() {
+    if (empty($_SERVER['REQUEST_URI'])) return;
+    $uri = strtok($_SERVER['REQUEST_URI'], '?');
+    if ($uri !== '/googlefed49ab6f0350375.html') return;
+    status_header(200);
+    header('Content-Type: text/html; charset=utf-8');
+    header('Cache-Control: public, max-age=86400');
+    echo 'google-site-verification: googlefed49ab6f0350375.html';
+    exit;
+}
+add_action('init', 'birdnet_gsc_verification_endpoint', 1);
+
 // IndexNow: Verification key file + instant push to Bing, ChatGPT Search, Yandex & Seznam on post publish
 define('BIRDNET_INDEXNOW_KEY', 'bga8f9c2e4d6a1b3c5e7f90123456789');
 
