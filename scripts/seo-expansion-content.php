@@ -2124,14 +2124,48 @@ $seo_expansion_posts = array(
     'solar-panel-bird-net-price' => array(
         'title' => 'ตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ราคาเท่าไหร่? วิธีคิดราคาและเช็กลิสต์ก่อนติดตั้ง',
         'seo'   => array(
-            'title' => 'ตาข่ายกันนกโซลาร์เซลล์ ราคา 380.-/เมตร (ไม่เจาะแผง ไม่เสียประกัน 2026) | Birds Go Away',
-            'desc'  => 'เช็กราคาติดตาข่ายกันนกใต้แผงโซล่าร์เซลล์ 2026 เริ่ม 380.-/เมตรรอบแผง ระบบคลิปสแตนเลสไม่เจาะแผง ไม่เสียประกัน เก็บรังนกเก่าฟรี ประกันงานติดตั้ง 3 ปี (ขอนแก่น เชียงใหม่ ชลบุรี-ระยอง)',
+            'title' => 'ตาข่ายกันนกโซลาร์เซลล์ ราคาเท่าไหร่? เริ่ม 380.-/ม. (5kW ~6,800.-) ไม่เจาะแผง 2026',
+            'desc'  => 'เช็กราคาติดตาข่ายกันนกใต้แผงโซล่าร์เซลล์ 2026 เริ่ม 380.-/เมตร (บ้าน 5kW ~6,800–9,500.- · 10kW ~11,000–16,000.-) คลิปสแตนเลสไม่เจาะแผง ไม่เสียประกัน เก็บรังนกเก่าให้ ประกัน 3 ปี',
             'focus' => 'ตาข่ายกันนกโซลาร์เซลล์ ราคา',
         ),
         'content' => '
 <!-- wp:paragraph -->
 <p>บ้านและโรงงานที่ติดโซลาร์รูฟท็อปมักสอบถามเข้ามาว่า <strong>“ติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์ ราคาเท่าไหร่?”</strong> เพราะการคิดราคาจะแตกต่างจากตาข่ายระเบียงคอนโดครับ</p>
 <!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2>ตารางราคาติดตั้งตาข่ายกันนกใต้แผงโซลาร์เซลล์ 2026 (ตามขนาดระบบ)</h2>
+<!-- /wp:heading -->
+<!-- wp:html -->
+<div style="overflow-x:auto;margin:1rem 0 1.5rem;">
+<table style="width:100%;border-collapse:collapse;font-size:0.92rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">ขนาดระบบโซลาร์เซลล์</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">ความยาวรอบแผงโดยประมาณ</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">งบประมาณเบื้องต้น (2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>บ้านพัก 5 kW</strong> (8–10 แผง)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">18 – 24 เมตร</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>6,800 – 9,500 บาท</strong></td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>บ้านเดี่ยวขนาดใหญ่ 10 kW</strong> (16–20 แผง)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">28 – 40 เมตร</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>11,000 – 16,000 บาท</strong></td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>โซลาร์รูฟท็อปโรงงาน / โกดัง (20 kW+)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ประเมินตามแบบ Layout แผง</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>ราคาโครงการ (ทั่วประเทศ 100,000.-+)</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- /wp:html -->
 
 <!-- wp:heading {"level":2} -->
 <h2>วิธีคิดราคาติดตั้งตาข่ายกันนกใต้แผงโซลาร์เซลล์</h2>
@@ -2151,9 +2185,17 @@ $seo_expansion_posts = array(
 <ul>
 <li><strong>ต้องใช้ระบบคลิปยึดขอบแผง (Solar Clip) ห้ามเจาะกรอบแผงเด็ดขาด</strong> เพื่อรักษาสิทธิ์ประกันแผงโซลาร์ 10–25 ปี</li>
 <li><strong>อุปกรณ์ยึดและตะแกรงต้องทนแดดจัดและไม่เป็นสนิม</strong> เพราะอุณหภูมิบนหลังคาสูงกว่า 60°C</li>
-<li><strong>ช่างต้องมีอุปกรณ์เซฟตี้ทำงานบนหลังคาครบชุด</strong> และเก็บเศษรังนกออกก่อนปิดล้อมทุกด้าน อ่านเพิ่มเติมที่ <a href="/service-solar/">บริการติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a></li>
+<li><strong>ช่างต้องมีอุปกรณ์เซฟตี้ทำงานบนหลังคาครบชุด</strong> และเก็บเศษรังนกออกก่อนปิดล้อมทุกด้าน อ่านเพิ่มเติมที่ <a href="/service-solar/">บริการติดตั้งตาข่ายกันนกใต้แผงโซล่าร์เซลล์</a> และ <a href="/solar-panel-pigeon-fire-risk-guide/">ความเสี่ยงไฟไหม้จากนกพิราบทำรังใต้แผงโซลาร์</a></li>
 </ul>
-<!-- /wp:list -->',
+<!-- /wp:list -->
+
+<!-- wp:html -->
+<div style="margin:1.75rem 0;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:1.25rem;">
+<h3 style="margin:0 0 10px;color:#1B4D5C;">คำถามที่พบบ่อย — กันนกใต้แผงโซลาร์เซลล์</h3>
+<details style="margin-bottom:10px;"><summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ติดกันนกใต้แผงโซลาร์เซลล์ทำให้ประกันแผงขาดไหม?</summary><p style="margin:8px 0 0;color:#555;">ไม่ขาด 100% ครับ ทีมงาน Birds Go Away ใช้คลิปสแตนเลสหนีบขอบอลูมิเนียมของแผงโดยไม่มีการเจาะสกรูหรือเจาะหลังคาแม้แต่รูเดียว</p></details>
+<details><summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">รับติดกันนกโซลาร์เซลล์บ้านพักในจังหวัดไหนบ้าง?</summary><p style="margin:8px 0 0;color:#555;">งานบ้านพักทุกขนาดรับใน 3 โซนหลักและจังหวัดใกล้เคียง: <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a> โทร <a href="tel:0629964994">062-996-4994</a> · <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> โทร <a href="tel:0936415623">093-641-5623</a> · <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> โทร <a href="tel:0956292448">095-629-2448</a> ส่วนจังหวัดอื่นรับงานโครงการโซลาร์รูฟท็อปโรงงาน/อาคารใหญ่มูลค่า 100,000 บาทขึ้นไปครับ</p></details>
+</div>
+<!-- /wp:html -->',
     ),
 
     // Article 16: Warehouse Loading Dock Bird Control
@@ -2189,8 +2231,8 @@ $seo_expansion_posts = array(
     'chiang-mai-pigeon-control-guide' => array(
         'title' => 'เชียงใหม่ไล่นกพิราบ วิธีแก้ถาวรสำหรับคอนโด บ้าน โรงงาน (เทียบตาข่าย หนาม เจล ปี 2026)',
         'seo'   => array(
-            'title' => 'เชียงใหม่ไล่นกพิราบ วิธีไล่นกถาวร คอนโด บ้าน โรงงาน เริ่ม 350.- | Birds Go Away',
-            'desc'  => 'รวมวิธีไล่นกพิราบในเชียงใหม่ที่ได้ผลถาวร 100% เปรียบเทียบตาข่ายกันนก HDPE หนามสแตนเลส SUS304 และเจลไล่นก พร้อมบริการทีมช่างประจำเชียงใหม่-ลำพูน โทร 093-641-5623',
+            'title' => 'เชียงใหม่ไล่นกพิราบ ราคา 350.-/ตร.ม. (คอนโด 3,500.-) ทีมช่างเชียงใหม่ ประกัน 3 ปี',
+            'desc'  => 'บริการเชียงใหม่ไล่นกพิราบถาวร 100% คอนโดนิมมาน–ห้วยแก้ว 3,500–6,500.- · บ้านหางดง–สันทราย 8,500.- · โรงงานลำพูน | ตาข่าย HDPE หนาม SUS304 เจลใส ทีมช่างประจำเชียงใหม่ โทร 093-641-5623',
             'focus' => 'เชียงใหม่ไล่นก',
         ),
         'content' => '
@@ -2210,10 +2252,44 @@ $seo_expansion_posts = array(
 <!-- /wp:list -->
 
 <!-- wp:heading {"level":2} -->
+<h2>ตารางราคาบริการเชียงใหม่ไล่นก &amp; ติดตาข่ายกันนก (อัปเดต 2026)</h2>
+<!-- /wp:heading -->
+<!-- wp:html -->
+<div style="overflow-x:auto;margin:1rem 0 1.5rem;">
+<table style="width:100%;border-collapse:collapse;font-size:0.92rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">ประเภทหน้างานในเชียงใหม่–ลำพูน</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">งบประมาณเบื้องต้น</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">ระยะเวลาติดตั้ง</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>คอนโด 1 ระเบียง</strong> (นิมมาน / ห้วยแก้ว / สันติธรรม / มช.)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>3,500 – 6,500 บาท</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">2 – 3 ชั่วโมง</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>บ้านเดี่ยว / ทาวน์โฮม / โรงจอดรถ</strong> (หางดง / สันทราย / แม่ริม / สารภี)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>8,500 – 18,000 บาท</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ครึ่งวัน – 1 วัน</td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>โรงงาน / โกดัง</strong> (นิคมฯ ภาคเหนือ ลำพูน / สันกำแพง)</td>
+<td style="padding:11px;border:1px solid #cbd5e1;"><strong>เริ่มต้น 350.-/ตร.ม. (ประเมินตาม BOQ)</strong></td>
+<td style="padding:11px;border:1px solid #cbd5e1;">นัดวันหยุดได้ ไม่กระทบผลิต</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":2} -->
 <h2>ขั้นตอนเรียกทีมช่างไล่นกเชียงใหม่ Birds Go Away</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>สาขาเชียงใหม่ของเราให้บริการครบทุกขนาดงานไม่มีขั้นต่ำ ครอบคลุมทั่ว<strong>จังหวัดเชียงใหม่และลำพูน</strong> เริ่มต้นเพียง 350 บาท/ตร.ม. พร้อมรับประกันงานติดตั้ง 3 ปี ดูรายละเอียดเพิ่มเติมที่หน้า <a href="/chiang-mai/">ตาข่ายกันนก เชียงใหม่</a>, <a href="/lamphun/">ตาข่ายกันนก ลำพูน</a> หรือทดลองคำนวณงบได้ทันทีที่ <a href="/bird-net-price/">ตารางราคาและเครื่องคำนวณราคา 2026</a> หรือโทรตรงสาขาเชียงใหม่ <a href="tel:0936415623">093-641-5623</a> ครับ</p>
+<p>สาขาเชียงใหม่ของเราให้บริการครบทุกขนาดงานไม่มีขั้นต่ำ ครอบคลุมทั่ว<strong>จังหวัดเชียงใหม่และลำพูน</strong> เริ่มต้นเพียง 350 บาท/ตร.ม. พร้อมรับประกันงานติดตั้ง 3 ปี ดูรายละเอียดเพิ่มเติมที่หน้า <a href="/chiang-mai/">ตาข่ายกันนก เชียงใหม่</a>, <a href="/lamphun/">ตาข่ายกันนก ลำพูน</a>, <a href="/condo-bird-net/">ติดตาข่ายกันนกคอนโด</a> หรือทดลองคำนวณงบได้ทันทีที่ <a href="/bird-net-price/">ตารางราคาและเครื่องคำนวณราคา 2026</a> หรือโทรตรงสาขาเชียงใหม่ <a href="tel:0936415623"><strong>093-641-5623</strong></a> ครับ</p>
 <!-- /wp:paragraph -->',
     ),
 
@@ -2221,8 +2297,8 @@ $seo_expansion_posts = array(
     'bird-net-installation-cost-guide' => array(
         'title' => 'ติดตาข่ายกันนก ราคาเท่าไหร่? เช็กค่าติดตั้งคอนโด บ้าน โรงงาน ปี 2026 แบบละเอียด',
         'seo'   => array(
-            'title' => 'ติดตาข่ายกันนก ราคาเท่าไหร่? เช็กงบคอนโด บ้าน โรงงาน ปี 2026 | Birds Go Away',
-            'desc'  => 'คำนวณค่าติดตาข่ายกันนก ราคาเริ่มต้น 350 บาท/ตร.ม. รวมวัสดุ HDPE 2500D และค่าแรงช่างติดตาข่ายกันนกพร้อมรับประกัน 3 ปี ดูตัวอย่างงบ 10–300 ตร.ม. ก่อนตัดสินใจ',
+            'title' => 'ติดตาข่ายกันนก ราคาเท่าไหร่ 2026? ช่างติดตาข่ายกันนก เริ่ม 350.- (คอนโด 3,500.-)',
+            'desc'  => 'คำนวณค่าติดตาข่ายกันนก ราคาเริ่มต้น 350 บาท/ตร.ม. คอนโด 1 ระเบียง 3,500–6,500.- · บ้าน/โรงจอดรถ 8,500.- รวมวัสดุ HDPE 2500D ค่าแรงช่างติดตาข่ายกันนก และรับประกัน 3 ปี',
             'focus' => 'ติดตาข่ายกันนก ราคา',
         ),
         'content' => '
@@ -2810,13 +2886,24 @@ foreach ($seo_expansion_pages as $slug => $page_data) {
     }
 }
 
-// Create any new SEO expansion blog posts (never overwrite existing admin-edited posts)
+// Create any new SEO expansion blog posts (only sync explicitly listed high-impact price/guide posts; never overwrite admin-edited posts)
+$sync_post_slugs = array('solar-panel-bird-net-price', 'chiang-mai-pigeon-control-guide');
 echo "=== Creating SEO Expansion Blog Posts ===\n";
 foreach ($seo_expansion_posts as $slug => $post_data) {
     $existing = get_page_by_path($slug, OBJECT, 'post');
     if ($existing) {
         $pid = $existing->ID;
-        echo "SEO Blog Post exists: {$post_data['title']} (ID: {$pid})\n";
+        if (in_array($slug, $sync_post_slugs, true)) {
+            wp_update_post(array(
+                'ID'           => $pid,
+                'post_title'   => $post_data['title'],
+                'post_content' => $post_data['content'],
+                'post_excerpt' => $post_data['seo']['desc'] ?? '',
+            ));
+            echo "Synced SEO Blog Post content: {$post_data['title']} (ID: {$pid})\n";
+        } else {
+            echo "SEO Blog Post exists: {$post_data['title']} (ID: {$pid})\n";
+        }
     } else {
         $pid = wp_insert_post(array(
             'post_title'   => $post_data['title'],
