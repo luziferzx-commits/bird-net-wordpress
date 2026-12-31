@@ -1820,8 +1820,8 @@ $seo_expansion_posts = array(
     'how-to-clean-pigeon-droppings-safely' => array(
         'title' => 'วิธีทำความสะอาดขี้นกพิราบอย่างปลอดภัย ลดเสี่ยงเชื้อโรค + ป้องกันไม่ให้กลับมา',
         'seo'   => array(
-            'title' => 'วิธีทำความสะอาดขี้นกพิราบอย่างปลอดภัย ลดเสี่ยงเชื้อโรค | Birds Go Away',
-            'desc'  => 'ขั้นตอนล้างขี้นกพิราบบนระเบียงและพื้นบ้านอย่างถูกวิธี ป้องกันการสูดดมสปอร์เชื้อราโรคปอดอักเสบ พร้อมวิธีป้องกันถาวรไม่ให้นกกลับมาขี้อีก',
+            'title' => 'วิธีล้างขี้นกพิราบอย่างปลอดภัย (5 ขั้นตอน ห้ามกวาดแห้ง!) + วิธีกันไม่ให้กลับมา',
+            'desc'  => 'ขี้นกพิราบแห้งห้ามกวาด! ดู 5 ขั้นตอนล้างและฆ่าเชื้อขี้นกพิราบบนระเบียงคอนโด-พื้นบ้านลดเสี่ยงเชื้อราปอดอักเสบ พร้อมวิธีติดตาข่ายกันนกถาวร (คอนโดเริ่ม 3,500.-)',
             'focus' => 'วิธีทำความสะอาดขี้นกพิราบ',
         ),
         'content' => '
@@ -1843,11 +1843,49 @@ $seo_expansion_posts = array(
 <!-- /wp:list -->
 
 <!-- wp:heading {"level":2} -->
+<h2>ข้อควรทำ vs ข้อห้ามที่คนมักพลาดตอนล้างขี้นกพิราบ</h2>
+<!-- /wp:heading -->
+<!-- wp:html -->
+<div style="overflow-x:auto;margin:1rem 0 1.5rem;">
+<table style="width:100%;border-collapse:collapse;font-size:0.92rem;">
+<thead>
+<tr style="background:#1B4D5C;color:#fff;">
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">✅ สิ่งที่ควรทำ (ปลอดภัย)</th>
+<th style="padding:11px;text-align:left;border:1px solid #1B4D5C;">❌ ข้อห้ามอันตราย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;">พรมน้ำผสมน้ำยาฆ่าเชื้อ (ไฮเตอร์ 1:10 หรือเดทตอล) ทิ้งไว้ 10–15 นาที</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ห้ามใช้ไม้กวาดกวาดขี้นกแห้ง หรือใช้เครื่องดูดฝุ่นบ้านดูดเด็ดขาด</td>
+</tr>
+<tr style="background:#f8fafc;">
+<td style="padding:11px;border:1px solid #cbd5e1;">สวมหน้ากาก N95 + ถุงมือยาง + ปิดประตู/ปิดแอร์ก่อนเริ่มล้าง</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ห้ามฉีดเครื่องฉีดน้ำแรงดันสูงใส่ขี้นกแห้งทันที (ละอองเชื้อราฟุ้งเข้าห้อง)</td>
+</tr>
+<tr>
+<td style="padding:11px;border:1px solid #cbd5e1;">เก็บเศษรังนกและมูลนกใส่ถุงขยะ 2 ชั้น มัดปากถุงให้แน่นก่อนทิ้ง</td>
+<td style="padding:11px;border:1px solid #cbd5e1;">ห้ามปล่อยเศษขนนกหรือไรนกพิราบค้างไว้บนคอมแอร์ (<a href="/pigeon-mite-allergies-home/">อันตรายจากไรนกพิราบ</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":2} -->
 <h2>ทำอย่างไรไม่ให้นกพิราบกลับมาขี้ซ้ำอีก?</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>นกพิราบจะจดจำพื้นที่ที่เคยทำรังและจะบินกลับมาที่เดิมเสมอแม้ล้างสะอาดแล้ว วิธีเดียวที่จะไม่ต้องคอยเสี่ยงเชื้อโรคล้างขี้นกซ้ำๆ คือการติดตั้ง <a href="/condo-bird-net/">ตาข่ายกันนก HDPE</a> ปิดพื้นที่ระเบียง หรือ <a href="/service-spikes/">หนามกันนกสแตนเลส</a> บนจุดเกาะ เพื่อตัดวงจรนกพิราบอย่างถาวรครับ</p>
-<!-- /wp:paragraph -->',
+<p>นกพิราบจะจดจำพื้นที่ที่เคยทำรังและจะบินกลับมาที่เดิมเสมอแม้ล้างสะอาดแล้ว วิธีเดียวที่จะไม่ต้องคอยเสี่ยงเชื้อโรคล้างขี้นกซ้ำๆ คือการติดตั้ง <a href="/condo-bird-net/"><strong>ติดตาข่ายกันนก คอนโด (งบ 3,500–6,500.-)</strong></a> ปิดพื้นที่ระเบียง, <a href="/pigeon-control-home/">ตาข่ายกันนกบ้านเดี่ยวและโรงจอดรถ</a> หรือ <a href="/service-spikes/">หนามกันนกสแตนเลส SUS304</a> บนจุดเกาะ เพื่อตัดวงจรนกพิราบอย่างถาวรครับ เช็กงบเบื้องต้นได้ทันทีที่ <a href="/bird-net-price/">ตารางราคาติดตั้งตาข่ายกันนก 2026</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div style="margin:1.75rem 0;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:1.25rem;">
+<h3 style="margin:0 0 10px;color:#1B4D5C;">คำถามที่พบบ่อย — การทำความสะอาดและกันขี้นกพิราบ</h3>
+<details style="margin-bottom:10px;"><summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ล้างขี้นกพิราบใช้น้ำยาอะไรฆ่าเชื้อได้ดีที่สุด?</summary><p style="margin:8px 0 0;color:#555;">แนะนำผสมน้ำยาฟอกขาว (โซเดียมไฮโปคลอไรต์) ในอัตราส่วน 1:10 กับน้ำสะอาด หรือใช้น้ำยาฆ่าเชื้ออเนกประสงค์ฉีดพรมให้ชุ่มก่อนเช็ดและขัดล้าง เพื่อฆ่าเชื้อราและแบคทีเรียในมูลนกครับ</p></details>
+<details><summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">ล้างขี้นกพิราบเสร็จแล้ว อยากติดตาข่ายกันนกถาวรต้องติดต่อสาขาไหน?</summary><p style="margin:8px 0 0;color:#555;">Birds Go Away รับติดตาข่ายกันนกทุกขนาด (คอนโด บ้าน โรงงาน) ใน 3 พื้นที่หลักและจังหวัดติดกัน: <a href="/khon-kaen/">ขอนแก่น (+มหาสารคาม)</a> โทร <a href="tel:0629964994">062-996-4994</a> · <a href="/chiang-mai/">เชียงใหม่ (+ลำพูน)</a> โทร <a href="tel:0936415623">093-641-5623</a> · <a href="/chonburi/">ชลบุรี (+ศรีราชา–พัทยา–ระยอง)</a> โทร <a href="tel:0956292448">095-629-2448</a> หรือส่งรูปประเมินฟรีทาง LINE: <a href="https://line.me/ti/p/~phanupong_oil">phanupong_oil</a> (จังหวัดอื่นรับเฉพาะงานโครงการ 100,000.-+)</p></details>
+</div>
+<!-- /wp:html -->',
     ),
 
     // Article 7: Stop Birds Nesting Under Roof & Aircon
@@ -2887,7 +2925,7 @@ foreach ($seo_expansion_pages as $slug => $page_data) {
 }
 
 // Create any new SEO expansion blog posts (only sync explicitly listed high-impact price/guide posts; never overwrite admin-edited posts)
-$sync_post_slugs = array('solar-panel-bird-net-price', 'chiang-mai-pigeon-control-guide');
+$sync_post_slugs = array('solar-panel-bird-net-price', 'chiang-mai-pigeon-control-guide', 'how-to-clean-pigeon-droppings-safely');
 echo "=== Creating SEO Expansion Blog Posts ===\n";
 foreach ($seo_expansion_posts as $slug => $post_data) {
     $existing = get_page_by_path($slug, OBJECT, 'post');
