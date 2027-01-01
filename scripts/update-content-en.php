@@ -1636,10 +1636,10 @@ $en_phuket_content = '
 
 $en_price_content = '
 <!-- wp:heading {"textAlign":"center","level":1} -->
-<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Prices 2026 — Starting From 350 THB / sq.m.</h1>
+<h1 class="has-text-align-center wp-block-heading">Bird Net Installation Prices 2027 — Starting From 350 THB / sq.m.</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">Transparent 2026 pricing for HDPE 2500D balcony pigeon netting, SUS304 stainless steel bird spikes, solar panel bird mesh, and invisible bird gel. Full service for ALL job sizes in <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong>. Commercial &amp; factory projects from 100,000+ THB nationwide.</p>
+<p class="has-text-align-center">Transparent 2027 pricing for HDPE 2500D balcony pigeon netting, SUS304 stainless steel bird spikes, solar panel bird mesh, and invisible bird gel. Full service for ALL job sizes in <strong>Khon Kaen (+Maha Sarakham), Chiang Mai (+Lamphun), and Chonburi (+Sriracha, Pattaya &amp; Rayong)</strong>. Commercial &amp; factory projects from 100,000+ THB nationwide.</p>
 <!-- /wp:paragraph -->
 <!-- wp:html -->
 <div style="max-width:860px;margin:1.75rem auto;">
@@ -1680,7 +1680,7 @@ $en_price_content = '
 </div>
 </div>
 
-<h2 style="color:#1B4D5C;margin-top:2rem;">Typical 2026 Installation Budget Guide</h2>
+<h2 style="color:#1B4D5C;margin-top:2rem;">Typical 2027 Installation Budget Guide</h2>
 <div style="overflow-x:auto;margin:1rem 0;">
 <table style="width:100%;border-collapse:collapse;font-size:0.9rem;">
 <thead>
@@ -1748,7 +1748,7 @@ $en_sriracha_content = '
 </ul>
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Do you install balcony pigeon netting for serviced apartments and condos in Sriracha?</summary>
-<p style="margin:8px 0 0;color:#555;">Yes! Our Transparent Black HDPE 2500D netting is nearly invisible from the street, juristic-office friendly, and includes a 3-year warranty. Check your estimated cost on our <a href="/en/bird-net-price/">2026 Price Calculator</a>.</p>
+<p style="margin:8px 0 0;color:#555;">Yes! Our Transparent Black HDPE 2500D netting is nearly invisible from the street, juristic-office friendly, and includes a 3-year warranty. Check your estimated cost on our <a href="/en/bird-net-price/">2027 Price Calculator</a>.</p>
 </details>
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">Free Quote — Sriracha, Bangsaen &amp; Chonburi</h3>
@@ -1795,7 +1795,7 @@ $en_condo_content = '
 <li><strong>Virtually Invisible &amp; Juristic-Approved:</strong> Thin matte-black fibers absorb sunlight rather than reflecting glare, making the net nearly undetectable from street level.</li>
 <li><strong>Rust-Proof SUS304 Perimeter Cables:</strong> Tensioned stainless steel wire frame and anchors resist coastal humidity in <a href="/en/sriracha/">Sriracha</a> and <a href="/en/pattaya/">Pattaya</a> with zero rust stains.</li>
 <li><strong>100% Humane &amp; Child/Pet Friendly:</strong> Physical barrier blocks pigeons without harming birds, people, or pets.</li>
-<li><strong>Transparent Pricing:</strong> Typical 1-balcony installation (8–12 sq.m.) costs 3,500–6,500 THB all-inclusive. Check your estimate instantly on our <a href="/en/bird-net-price/">2026 Price Calculator</a>.</li>
+<li><strong>Transparent Pricing:</strong> Typical 1-balcony installation (8–12 sq.m.) costs 3,500–6,500 THB all-inclusive. Check your estimate instantly on our <a href="/en/bird-net-price/">2027 Price Calculator</a>.</li>
 </ul>
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Will my condo juristic office approve Transparent Black HDPE bird netting?</summary>
@@ -1981,7 +1981,7 @@ $en_service_areas_content = '
 
 <details style="margin-bottom:12px;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">Can I check if my province and project size qualify before calling?</summary>
-<p style="margin:8px 0 0;color:#475569;">Yes! Use our interactive <a href="/en/bird-net-price/">2026 Bird Netting Price &amp; Coverage Calculator</a> to get an instant budget estimate and branch contact.</p>
+<p style="margin:8px 0 0;color:#475569;">Yes! Use our interactive <a href="/en/bird-net-price/">2027 Bird Netting Price &amp; Coverage Calculator</a> to get an instant budget estimate and branch contact.</p>
 </details>
 </div>
 <!-- /wp:html -->';
@@ -2004,7 +2004,7 @@ $en_home_control_content = '
 </ul>
 <details style="margin:1.25rem 0;background:#f8f9fa;padding:12px 16px;border-radius:8px;">
 <summary style="font-weight:600;color:#1B4D5C;cursor:pointer;">How much does bird netting for a house carport or roof eaves cost?</summary>
-<p style="margin:8px 0 0;color:#555;">Typical residential house/carport projects (20–50 sq.m.) range from 8,500 to 22,000 THB all-inclusive with HDPE 2500D netting, SUS304 hardware, labor, and a 3-year warranty. Check your exact dimensions on our <a href="/en/bird-net-price/">2026 Price Calculator</a>.</p>
+<p style="margin:8px 0 0;color:#555;">Typical residential house/carport projects (20–50 sq.m.) range from 8,500 to 22,000 THB all-inclusive with HDPE 2500D netting, SUS304 hardware, labor, and a 3-year warranty. Check your exact dimensions on our <a href="/en/bird-net-price/">2027 Price Calculator</a>.</p>
 </details>
 <div style="margin:2rem 0;text-align:center;background:#1B4D5C;padding:2rem;border-radius:12px;">
 <h3 style="color:white;margin:0 0 8px;">Free Home &amp; Villa Assessment in Our 3 Core Zones</h3>
@@ -2059,7 +2059,7 @@ $en_pages = array(
     'chiang-mai'     => array('title' => 'Bird Net Installation Chiang Mai', 'content' => $en_chiangmai_content),
     'khon-kaen'      => array('title' => 'Bird Net Installation Khon Kaen',  'content' => $en_khonkaen_content),
     'phuket'         => array('title' => 'Bird Net Installation Phuket',     'content' => $en_phuket_content),
-    'bird-net-price' => array('title' => 'Bird Net Installation Prices 2026', 'content' => $en_price_content),
+    'bird-net-price' => array('title' => 'Bird Net Installation Prices 2027', 'content' => $en_price_content),
     'condo-bird-net' => array('title' => 'Condo Balcony Pigeon Netting Thailand', 'content' => $en_condo_content),
     'factory-bird-net' => array('title' => 'Factory & Warehouse Bird Netting Thailand (GMP/HACCP)', 'content' => $en_factory_content),
     'rayong'         => array('title' => 'Bird Net Installation Rayong & EEC', 'content' => $en_rayong_content),
@@ -2070,11 +2070,21 @@ $en_pages = array(
     'maha-sarakham'  => array('title' => 'Bird Net Installation Maha Sarakham', 'content' => $en_mahasarakham_content),
 );
 
+$sync_en_slugs = array('bird-net-price');
 foreach ($en_pages as $slug => $page_data) {
     $full_path = 'en/' . $slug;
     $existing = get_page_by_path($full_path);
     if ($existing) {
-        echo "Skipped (already exists): {$page_data['title']} (ID: {$existing->ID}) — edit via wp-admin\n";
+        if (in_array($slug, $sync_en_slugs, true)) {
+            wp_update_post(array(
+                'ID'           => $existing->ID,
+                'post_title'   => $page_data['title'],
+                'post_content' => $page_data['content'],
+            ));
+            echo "Synced EN tool page: {$page_data['title']} (ID: {$existing->ID})\n";
+        } else {
+            echo "Skipped (already exists): {$page_data['title']} (ID: {$existing->ID}) — edit via wp-admin\n";
+        }
     } else {
         $id = wp_insert_post(array(
             'post_title'   => $page_data['title'],
@@ -2165,8 +2175,8 @@ $en_seo = array(
         'focus' => 'commercial bird net Phuket',
     ),
     'en/bird-net-price' => array(
-        'title' => 'Bird Net Installation Prices 2026 Thailand — From 350 THB/m² + Calculator | Birds Go Away',
-        'desc'  => 'Check 2026 balcony pigeon netting & bird spike prices in Thailand from 350 THB/sq.m. with our instant calculator. Full service in Khon Kaen, Chiang Mai & Chonburi–Pattaya–Sriracha; 100k+ THB B2B nationwide.',
+        'title' => 'Bird Net Installation Prices 2027 Thailand — From 350 THB/m² + Calculator | Birds Go Away',
+        'desc'  => 'Check 2027 balcony pigeon netting & bird spike prices in Thailand from 350 THB/sq.m. with our instant calculator. Full service in Khon Kaen, Chiang Mai & Chonburi–Pattaya–Sriracha; 100k+ THB B2B nationwide.',
         'focus' => 'pigeon netting price Thailand',
     ),
     'en/sriracha' => array(

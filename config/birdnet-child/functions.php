@@ -625,7 +625,7 @@ function birdnet_schema_jsonld() {
         'condo-bird-net' => array('name' => 'Condo Balcony Pigeon Netting Installation', 'desc' => 'Nearly invisible Transparent Black HDPE balcony bird netting, juristic-approved, installed in 2-4 hours with a 3-year warranty.', 'price' => '350'),
         'factory-bird-net' => array('name' => 'Factory & Warehouse Bird Netting (GMP/HACCP)', 'desc' => 'Industrial 18x18 mm HDPE bird proofing for factories & warehouses compliant with GMP/HACCP audits, SAFESIRI rope-access crew & licensed engineers.', 'price' => '350'),
         'pigeon-control-home' => array('name' => 'House, Villa & Carport Bird Proofing Installation', 'desc' => 'Humane HDPE 2500D bird netting and SUS304 spikes for houses, villas, roof eaves, carports, and AC units with a 3-year warranty.', 'price' => '350'),
-        'bird-net-price' => array('name' => '2026 Bird Netting Prices & Instant Calculator Thailand', 'desc' => 'Transparent 2026 bird net installation pricing starting from 350 THB/sq.m. Full service in Khon Kaen, Chiang Mai & Chonburi-Rayong; 100,000+ THB B2B nationwide.', 'price' => '350'),
+        'bird-net-price' => array('name' => '2027 Bird Netting Prices & Instant Calculator Thailand', 'desc' => 'Transparent 2027 bird net installation pricing starting from 350 THB/sq.m. Full service in Khon Kaen, Chiang Mai & Chonburi-Rayong; 100,000+ THB B2B nationwide.', 'price' => '350'),
     ) : array(
         'service-hdpe' => array('name' => 'บริการติดตั้งตาข่ายกันนก HDPE 2500D', 'desc' => 'ตาข่ายกันนก HDPE สี Transparent Black ทนแดด UV อายุ 6-7 ปี รับประกันงานติดตั้ง 3 ปี เหมาะกับคอนโด โรงงาน บ้าน อาคาร', 'price' => '350'),
         'service-spikes' => array('name' => 'บริการติดตั้งหนามกันนกสแตนเลส SUS304', 'desc' => 'หนามกันนกสแตนเลสแท้ SUS304 90 ขา/เมตร ไม่เป็นสนิม อายุ 10+ ปี ปรับองศาได้ เหมาะกับขอบหน้าต่าง ราวระเบียง ป้าย ชายคา', 'price' => '350'),
@@ -1044,7 +1044,7 @@ function birdnet_custom_footer() {
                     <?php if ($is_en) : ?>
                     <li><a href="/en/home/">Home</a></li>
                     <li><a href="/en/services/">Services</a></li>
-                    <li><a href="/en/bird-net-price/">2026 Prices</a></li>
+                    <li><a href="/en/bird-net-price/">2027 Prices</a></li>
                     <li><a href="/en/portfolio/">Portfolio</a></li>
                     <li><a href="/en/about/">About</a></li>
                     <li><a href="/en/contact/">Contact</a></li>
@@ -1052,7 +1052,7 @@ function birdnet_custom_footer() {
                     <?php else : ?>
                     <li><a href="/">หน้าแรก</a></li>
                     <li><a href="/services/">บริการของเรา</a></li>
-                    <li><a href="/bird-net-price/">ตารางราคา 2026</a></li>
+                    <li><a href="/bird-net-price/">ตารางราคา 2027</a></li>
                     <li><a href="/portfolio/">ผลงาน</a></li>
                     <li><a href="/about/">เกี่ยวกับเรา</a></li>
                     <li><a href="/contact/">ติดต่อเรา</a></li>
@@ -1113,7 +1113,7 @@ function birdnet_custom_footer() {
             </div>
         </div>
         <div class="footer-bottom">
-            <p><?php echo $is_en ? '&copy; 2026 BIRDS GO AWAY — Recheck Building Co., Ltd. | Full-service bird net installation in Khon Kaen, Chiang Mai, Chonburi &amp; nearby provinces (Other provinces: 100,000+ THB commercial projects)' : '&copy; 2026 BIRDS GO AWAY — บริษัท รีเช็ค บิ้วดิ้ง จำกัด | รับติดตั้งตาข่ายกันนก ขอนแก่น (มหาสารคาม) เชียงใหม่ (ลำพูน) ชลบุรี (พัทยา-ระยอง) | จังหวัดอื่นรับเฉพาะงานโครงการ/โรงงาน 100,000 บาทขึ้นไป'; ?></p>
+            <p><?php echo $is_en ? '&copy; ' . date('Y') . ' BIRDS GO AWAY — Recheck Building Co., Ltd. | Full-service bird net installation in Khon Kaen, Chiang Mai, Chonburi &amp; nearby provinces (Other provinces: 100,000+ THB commercial projects)' : '&copy; ' . date('Y') . ' BIRDS GO AWAY — บริษัท รีเช็ค บิ้วดิ้ง จำกัด | รับติดตั้งตาข่ายกันนก ขอนแก่น (มหาสารคาม) เชียงใหม่ (ลำพูน) ชลบุรี (พัทยา-ระยอง) | จังหวัดอื่นรับเฉพาะงานโครงการ/โรงงาน 100,000 บาทขึ้นไป'; ?></p>
         </div>
     </div>
     <?php
@@ -1659,7 +1659,7 @@ function birdnet_llms_txt() {
     echo "- [Condo Balcony Bird Netting — Invisible, juristic-approved]({$site}/condo-bird-net/)\n";
     echo "- [Factory & Warehouse Bird Control — GMP/HACCP compliant]({$site}/factory-bird-net/)\n";
     echo "- [House, Townhome, Roof & Garage Bird Proofing]({$site}/pigeon-control-home/)\n";
-    echo "- [2026 Price Table & Interactive Price Calculator]({$site}/bird-net-price/)\n\n";
+    echo "- [2027 Price Table & Interactive Price Calculator]({$site}/bird-net-price/)\n\n";
     echo "## Regional Service Areas (Thai)\n";
     echo "- [ขอนแก่น (Khon Kaen HQ)]({$site}/khon-kaen/)\n";
     echo "- [กรุงเทพฯ และปริมณฑล (Bangkok)]({$site}/bangkok/)\n";
@@ -1683,7 +1683,7 @@ function birdnet_llms_txt() {
     echo "## English Service Pages (Expats & International Clients)\n";
     echo "- [Bird Net Installation Thailand (EN Home)]({$site}/en/home/)\n";
     echo "- [Service Areas & Scope Policy (EN)]({$site}/en/service-areas/)\n";
-    echo "- [2026 Bird Netting Prices & Calculator (EN)]({$site}/en/bird-net-price/)\n";
+    echo "- [2027 Bird Netting Prices & Calculator (EN)]({$site}/en/bird-net-price/)\n";
     echo "- [Condo Balcony Pigeon Netting Thailand (EN)]({$site}/en/condo-bird-net/)\n";
     echo "- [House, Villa, Roof & Carport Bird Proofing Thailand (EN)]({$site}/en/pigeon-control-home/)\n";
     echo "- [Factory & Warehouse GMP/HACCP Bird Netting Thailand (EN — Nationwide 100k+ THB)]({$site}/en/factory-bird-net/)\n";
@@ -1857,7 +1857,7 @@ function birdnet_enhance_blog_and_posts($content) {
             'khon-kaen'           => 'Khon Kaen & Maha Sarakham',
             'maha-sarakham'       => 'Maha Sarakham & Neighboring Isan',
             'phuket'           => 'Phuket',
-            'bird-net-price'   => 'Thailand (2026 Pricing)',
+            'bird-net-price'   => 'Thailand (2027 Pricing)',
             'condo-bird-net'      => 'Thailand Condo Balconies',
             'pigeon-control-home' => 'Thailand Houses, Villas & Carports',
             'factory-bird-net'    => 'Thailand Factories & Warehouses (GMP)',
@@ -1930,7 +1930,7 @@ function birdnet_enhance_blog_and_posts($content) {
             foreach ($neighbor_mesh[$reg_slug] as $n_url => $n_label) {
                 $mesh_html .= '<a href="' . esc_url($n_url) . '">📍 ตาข่ายกันนก ' . esc_html($n_label) . '</a>';
             }
-            $mesh_html .= '<a href="/bird-net-price/">🧮 ราคาติดตั้งตาข่ายกันนก 2026</a>'
+            $mesh_html .= '<a href="/bird-net-price/">🧮 ราคาติดตั้งตาข่ายกันนก 2027</a>'
                 . '<a href="/condo-bird-net/">🏢 ติดตาข่ายกันนก คอนโด ราคา</a>'
                 . '<a href="/services/">🛠️ ช่างติดตาข่ายกันนก</a>'
                 . '<a href="/factory-bird-net/">🏭 โรงงาน/โกดัง GMP</a>'
@@ -1944,7 +1944,7 @@ function birdnet_enhance_blog_and_posts($content) {
                 . '<h3>เชียงใหม่ไล่นกพิราบ — ราคากลาง &amp; โซนที่ทีมช่างเข้าไวภายใน 24 ชม.</h3>'
                 . '<p style="font-size:0.9rem;color:#475569;line-height:1.75;margin:0 0 0.75rem;">ทีมช่างประจำสาขาเชียงใหม่พร้อมให้บริการ<strong>เชียงใหม่ไล่นกและรับติดตาข่ายกันนกทุกขนาด</strong> (ไม่มีขั้นต่ำ) ครอบคลุม <strong>นิมมานเหมินท์ · ห้วยแก้ว · สันติธรรม · คูเมือง · หางดง · สันทราย · แม่เหียะ · สารภี · ดอยสะเก็ด · แม่ริม · ลำพูน</strong> คอนโด 1 ระเบียงเริ่ม <strong>3,500–6,500 บาท</strong> บ้านเดี่ยว/โรงจอดรถเริ่ม <strong>8,500 บาท</strong> (350.-/ตร.ม. รับประกัน 3 ปี โทรตรงสาขาเชียงใหม่ <a href="tel:0936415623" style="color:#b84e0a;font-weight:700;">093-641-5623</a>)</p>'
                 . '<div class="birdnet-hub-chips">'
-                . '<a href="/chiang-mai-pigeon-control-guide/">📖 คู่มือเชียงใหม่ไล่นกพิราบถาวร 2026</a>'
+                . '<a href="/chiang-mai-pigeon-control-guide/">📖 คู่มือเชียงใหม่ไล่นกพิราบถาวร 2027</a>'
                 . '<a href="/lamphun/">📍 ตาข่ายกันนก ลำพูน นิคมฯ ภาคเหนือ</a>'
                 . '<a href="/bird-net-price/">🧮 คำนวณราคาติดตั้งตาข่ายกันนก</a>'
                 . '</div></section>';
@@ -1972,12 +1972,12 @@ function birdnet_enhance_blog_and_posts($content) {
         );
         if (isset($en_mesh[$en_slug])) {
             $em_html = '<section class="birdnet-seo-hub" aria-label="Nearby Service Areas & Pricing">'
-                . '<h3>Explore Nearby Service Areas &amp; 2026 Pricing</h3>'
+                . '<h3>Explore Nearby Service Areas &amp; 2027 Pricing</h3>'
                 . '<div class="birdnet-hub-chips">';
             foreach ($en_mesh[$en_slug] as $e_url => $e_label) {
                 $em_html .= '<a href="' . esc_url($e_url) . '">📍 ' . esc_html($e_label) . '</a>';
             }
-            $em_html .= '<a href="/en/bird-net-price/">🧮 2026 Price Calculator</a>'
+            $em_html .= '<a href="/en/bird-net-price/">🧮 2027 Price Calculator</a>'
                 . '<a href="/en/service-areas/">🗺️ Full Service Scope</a>'
                 . '</div></section>';
             $content .= $em_html;
@@ -2079,7 +2079,7 @@ function birdnet_enhance_blog_and_posts($content) {
         $home_hub = '<section class="birdnet-seo-hub" style="margin-top:2.5rem;">'
             . '<h3>บริการติดตั้งตาข่ายกันนกตามประเภทอาคาร &amp; เช็กราคา</h3>'
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.25rem;">'
-            . '<a href="/bird-net-price/">🧮 ราคาติดตั้งตาข่ายกันนก 2026 &amp; คำนวณฟรี</a>'
+            . '<a href="/bird-net-price/">🧮 ราคาติดตั้งตาข่ายกันนก 2027 &amp; คำนวณฟรี</a>'
             . '<a href="/services/">🛠️ ช่างติดตาข่ายกันนก &amp; วิธีเลือกบริการ</a>'
             . '<a href="/service-areas/">📍 พื้นที่ให้บริการใกล้ฉัน</a>'
             . '<a href="/video-condo-bird-net/">🎬 วิดีโองานคอนโด</a>'
@@ -2130,7 +2130,7 @@ function birdnet_enhance_blog_and_posts($content) {
         $en_hub = '<section class="birdnet-seo-hub" style="margin-top:2.5rem;">'
             . '<h3>Full-Service Zones (All Job Sizes — Condos, Homes, Factories)</h3>'
             . '<div class="birdnet-hub-chips" style="margin-bottom:1.1rem;">'
-            . '<a href="/en/bird-net-price/">🧮 2026 Price Table &amp; Calculator</a>'
+            . '<a href="/en/bird-net-price/">🧮 2027 Price Table &amp; Calculator</a>'
             . '<a href="/en/service-areas/">🗺️ Service Areas &amp; Coverage</a>'
             . '<a href="/en/khon-kaen/">📍 Khon Kaen HQ</a>'
             . '<a href="/en/maha-sarakham/">📍 Maha Sarakham</a>'
@@ -2516,7 +2516,7 @@ function birdnet_append_service_faqs($content) {
             . '</details>';
     }
     $cta_href = $is_en ? '/en/bird-net-price/' : '/bird-net-price/';
-    $cta_label = $is_en ? '🧮 Calculate Instant 2026 Price & Check Coverage →' : '🧮 ทดลองคำนวณราคา &amp; เช็กพื้นที่ให้บริการฟรี →';
+    $cta_label = $is_en ? '🧮 Calculate Instant 2027 Price & Check Coverage →' : '🧮 ทดลองคำนวณราคา &amp; เช็กพื้นที่ให้บริการฟรี →';
     $html .= '<p style="margin:12px 0 0;font-size:0.9rem;"><a href="' . $cta_href . '" style="color:#c85a12;font-weight:700;">' . $cta_label . '</a></p></section>';
     return $content . $html;
 }
